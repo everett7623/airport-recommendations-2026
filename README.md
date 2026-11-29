@@ -56,7 +56,7 @@
 
 ### 2026-11-25 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整（2026-11-24）：** Bitz Net、Fastlink、FlowerCloud、U1S1、YToo、一翻云、光速云、全球云、可信云、唯兔云、宇宙云、微风网络、快狸、无忧链接、星岛梦、灵猫网络、环球梯、瞬云、边缘节点、速界、飞猫云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** Bitz Net 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）

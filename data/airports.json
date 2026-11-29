@@ -783,7 +783,7 @@
     {
       "name": "Bitz Net",
       "url": "https://go.uukk.de/Bitz",
-      "coupon": "优惠码: 2026BF85（黑五全场85折，至2026-11-28）",
+      "coupon": "",
       "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%231e293b'/%3e%3ctext x='50' y='65' font-size='50' font-weight='bold' text-anchor='middle' fill='white' font-family='Arial'%3eB%3c/text%3e%3c/svg%3e",
       "description": "Bitz Net 新增 2026-11-02 首轮测评，仅进入完整总榜供对比。核心访问 ¥119.99/季400GB（页面写明试用同款，新用户注册可见 1 天 5GB「核心访问-试用」），边缘 ¥69.99/季80GB 不含亚太，深度 ¥199.99/季1000GB；Clash 通用订阅可见广东 IEPL（页面口径）与 Trojan/VLESS。美国样本 Speedtest 约 72Mbps，YouTube 4K 与 Netflix 正片可用；机房 IP、WebRTC 国内地址、Disney+ 失败及提现/客服响应需复查，先试用再决定是否季付。",
       "features": [
@@ -1541,32 +1541,12 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-11-24",
+    "version": "2026-11-25",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "Bitz Net",
-      "Fastlink",
-      "FlowerCloud",
-      "U1S1",
-      "YToo",
-      "一翻云",
-      "光速云",
-      "全球云",
-      "可信云",
-      "唯兔云",
-      "宇宙云",
-      "微风网络",
-      "快狸",
-      "无忧链接",
-      "星岛梦",
-      "灵猫网络",
-      "环球梯",
-      "瞬云",
-      "边缘节点",
-      "速界",
-      "飞猫云"
+      "Bitz Net"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

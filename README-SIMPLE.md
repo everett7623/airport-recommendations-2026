@@ -9,7 +9,7 @@
 >
 > 📖 **完整版（61 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)
 >
-> 🔄 **数据同步：** 2026-11-25 已同步 VPSKnow，当前收录 61 个推荐条目。
+> 🔄 **数据同步：** 2026-11-29 已同步 VPSKnow，当前收录 61 个推荐条目。
 > 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) · [查看已核实下架名单](docs/blacklist.md)
 > ⛔ **下架记录：** SKYLUMO、Sogo云、OneStep（详见 [风险控制指南](docs/blacklist.md)）。
 
@@ -19,7 +19,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-11-25；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-11-29；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -91,7 +91,7 @@
 | **星岛梦** | IEPL/IPLC+BGP页面口径 | 通用订阅 | ¥25/月 150GB起（年付¥96/60GB） | ✅ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/stardream) |
 | **灵猫网络** | IPLC页面口径 | 专用客户端 | ¥85/年 45GB起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [进入](https://go.uukk.de/lmwl) |
 | **微风网络** | IPLC页面口径 | 专用客户端 | ¥137/年 100GB起 | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/wfwl) |
-| **榴莲云** | IEPL页面口径 | 专用客户端 | 约¥5.6/月 60GB | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/liulianyun) |
+| **榴莲云** | IEPL页面口径 | 专用客户端 | ¥8/月 60GB | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/liulianyun) |
 | **九云** | 海外中转 | 通用订阅 | ¥6/月 150GB起 | ✅ | ✅ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/jiuyun) |
 | **闪电鼠** | IPLC页面口径 | 专用客户端 | ¥22/月 120GB起 | ❓ | ✅ | ⭐⭐⭐ · 短期候选 · 证据中 | [进入](https://go.uukk.de/shandianshu) |
 | **神行加速** | IPLC/IEPL页面口径 | 专用客户端 | ¥23/月 120GB起 | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [进入](https://go.uukk.de/shenxingjiasu) |

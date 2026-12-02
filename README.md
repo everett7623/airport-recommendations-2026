@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-01 更新
+### 2026-12-02 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** 星岛梦、环球梯 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 环球梯 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-01；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-02；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -713,7 +713,7 @@
 | **闪电鼠** | IPLC页面口径 | ¥22/月 120GB起 | 流媒体 ❓ · ChatGPT ✅ | `总榜收录` `低价月付` `专用客户端` | ⭐⭐⭐ · 短期候选 · 证据中 | [直达](https://go.uukk.de/shandianshu) |
 | **神行加速** | IPLC/IEPL页面口径 | ¥23/月 120GB起 | 流媒体 ❓ · ChatGPT ❓ | `总榜收录` `专用客户端` `优惠码` | ⭐⭐ · 体验受限 · 证据中 | [直达](https://go.uukk.de/shenxingjiasu) |
 | **ANDY CLOUD** | 海外中转 | ¥5/月 100GB起 | 流媒体 ✅ · ChatGPT ❓ | `总榜收录` `通用订阅` `低价备用` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [直达](https://go.uukk.de/andycloud) |
-| **环球梯** | IPLC页面口径 | ¥23/月 120GB起 | 流媒体 ❓ · ChatGPT ❓ | `总榜收录` `专用客户端` `短周期验证` | ⭐⭐⭐ · 短期候选 · 证据中 | [直达](https://go.uukk.de/huanqiuti) |
+| **环球梯** | IPLC页面口径 | ¥19/月 100GB起 | 流媒体 ❓ · ChatGPT ❓ | `总榜收录` `专用客户端` `短周期验证` | ⭐⭐⭐ · 短期候选 · 证据中 | [直达](https://go.uukk.de/huanqiuti) |
 | **飞猫云** | IPLC/BGP-IEPL页面口径 | ¥8/月 50GB起 | 流媒体 ❓ · ChatGPT ❓ | `总榜收录` `专用客户端` `短周期验证` | ⭐⭐⭐ · 恢复观察 · 证据中 | [直达](https://go.uukk.de/flyingcat) |
 | **FlowerCloud** | BGP/IEPL专线 | ¥39/月起 | 流媒体 ❓ · ChatGPT ❓ | `总榜收录` `老牌` `短周期复查` | 待评 · 证据低 | [直达](https://go.uukk.de/flowercloud) |
 | **影子** | 海外公有云中转 | ¥18.80/月 150GB起 | 流媒体 ✅ · ChatGPT ✅ | `AnyTLS` `多地区` `公有云中转` | ⭐⭐ · 节点差异 · 证据中 | [直达](https://go.uukk.de/yingzi) |

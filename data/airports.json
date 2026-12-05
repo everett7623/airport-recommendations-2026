@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-03
+// 更新时间: 2026-12-05
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-03",
+  "version": "2026-12-05",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -34,6 +34,7 @@
       "VMess/AnyTLS/Hysteria2",
       "Vless/Hysteria2",
       "Vless节点",
+      "专线页面口径",
       "中转专线",
       "优质直连",
       "全 IPLC 页面口径",
@@ -47,6 +48,7 @@
       "线路待重新核对",
       "线路架构待验证",
       "跨境专线",
+      "顶级专线页面口径",
       "高端专线"
     ],
     "access_type": [
@@ -103,6 +105,7 @@
       "专线小包",
       "专线稳定",
       "企业级",
+      "优先专用客户端",
       "优惠码",
       "低价",
       "低价入门",
@@ -164,7 +167,6 @@
       "美国实测",
       "美国视频",
       "老牌",
-      "自研客户端",
       "节点波动",
       "订阅/专用客户端",
       "试用",
@@ -762,6 +764,48 @@
   ],
   "directory_only": [
     {
+      "name": "智连",
+      "url": "https://go.uukk.de/zhilianzl",
+      "coupon": "",
+      "logoSvg": "/logo/airports/zhilian.png",
+      "description": "智连新增 2026-12-04 首轮测评，仅进入完整总榜静默位。商店标价标准 ¥6/月 80GB、专业 ¥17/月 260GB、旗舰 ¥30/月 500GB；Clash/Mihomo 通用订阅可见 VLESS 节点，5X 专线命名延迟好于大量失败的编号 AWS 节点。美国洛杉矶样本 Netflix 正片可播、Claude/ChatGPT/Gemini 可生成，YouTube 本轮登录墙未完成 4K；出口为 AS63150 机房 IP，台湾-5X 另见住宅标签，DNS/WebRTC 与开业日浅需复查，建议先月付短周期验证，暂不进分类精选。",
+      "features": [
+        "完整总榜静默位",
+        "¥6/月80GB起",
+        "VLESS/5X节点",
+        "机房IP/先月付"
+      ],
+      "lineType": "顶级专线页面口径",
+      "accessType": "universal",
+      "pricing": "¥6/月80GB；¥17/月260GB；¥30/月500GB",
+      "tags": [
+        "总榜收录",
+        "通用订阅",
+        "短周期先试"
+      ]
+    },
+    {
+      "name": "BoostNet",
+      "url": "https://go.uukk.de/boostnet",
+      "coupon": "",
+      "logoSvg": "/logo/airports/boostnet.png",
+      "description": "BoostNet 新增 2026-12-04 首轮测评，仅进入完整总榜静默位。商店标价 20G ¥200/年、200G ¥260/半年起，另有 400G/1000G 与团队档；同时提供通用订阅与专用客户端，优先推荐使用专用客户端，本轮 Clash 通用订阅可见港台新日美 AnyTLS 节点。美国圣何塞样本 YouTube 4K60 与 Netflix 正片可播、Claude/ChatGPT 可生成，Gemini 本轮地区限制；出口为 AS138997 机房 IP，DNS/指纹与不退款边界需复查，建议先月付短周期验证，暂不进分类精选。",
+      "features": [
+        "完整总榜静默位",
+        "¥200/年20GB起",
+        "AnyTLS节点",
+        "机房IP/先月付"
+      ],
+      "lineType": "专线页面口径",
+      "accessType": "both",
+      "pricing": "¥200/年20GB；¥260/半年200GB起",
+      "tags": [
+        "总榜收录",
+        "优先专用客户端",
+        "短周期先试"
+      ]
+    },
+    {
       "name": "Forest",
       "url": "https://go.uukk.de/forest",
       "coupon": "",
@@ -1187,10 +1231,10 @@
       "url": "https://go.uukk.de/liulianyun",
       "coupon": "",
       "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%23f5b642'/%3e%3ctext x='50' y='65' font-size='34' font-weight='bold' text-anchor='middle' fill='white'%3e榴%3c/text%3e%3c/svg%3e",
-      "description": "榴莲云新增 2026-10-03 首轮实测，仅进入完整总榜供对比。¥8/月 60GB、自研客户端；美国节点 Speedtest 下载 99.64Mbps、上传 8.33Mbps、Ping 203ms，YouTube 4K 可播放但 4435 帧中丢 1324 帧。出口为 AS54600 PEG TECH INC 机房 IP，IPPure 23、AbuseIPDB 0%，Gemini 页面提示所在地区不支持，建议先最低月付验证。",
+      "description": "榴莲云新增 2026-10-03 首轮实测，仅进入完整总榜供对比。¥8/月 60GB、专用客户端；美国节点 Speedtest 下载 99.64Mbps、上传 8.33Mbps、Ping 203ms，YouTube 4K 可播放但 4435 帧中丢 1324 帧。出口为 AS54600 PEG TECH INC 机房 IP，IPPure 23、AbuseIPDB 0%，Gemini 页面提示所在地区不支持，建议先最低月付验证。",
       "features": [
         "完整总榜收录",
-        "自研客户端",
+        "专用客户端",
         "美国节点4K可播放",
         "机房IP需注意"
       ],
@@ -1200,7 +1244,7 @@
       "tags": [
         "总榜收录",
         "低价月付",
-        "自研客户端",
+        "专用客户端",
         "短周期验证"
       ]
     },
@@ -1253,7 +1297,7 @@
       "url": "https://go.uukk.de/shenxingjiasu",
       "coupon": "优惠码: sx0077（新用户全套餐7折，结账页复核）",
       "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='22' fill='%237c3aed'/%3e%3cpath d='M56 12 25 57h23l-7 31 34-49H52z' fill='%2322d3ee'/%3e%3c/svg%3e",
-      "description": "神行加速新增 2026-09-29 首轮实测，仅进入完整总榜供对比。接入方式为自研专用客户端；套餐从 ¥23/月 120GB 起，产品资料标注 IPLC/IEPL、香港/台湾/日本/新加坡/美国节点和不限设备。美国节点 YouTube 4K 本轮约 5.7Mbps、1119 帧中丢 2 帧；出口为 AS54600 PEG TECH INC 机房 IP，多库风险结果存在差异，建议先月付验证。",
+      "description": "神行加速新增 2026-09-29 首轮实测，仅进入完整总榜供对比。接入方式为专用客户端；套餐从 ¥23/月 120GB 起，产品资料标注 IPLC/IEPL、香港/台湾/日本/新加坡/美国节点和不限设备。美国节点 YouTube 4K 本轮约 5.7Mbps、1119 帧中丢 2 帧；出口为 AS54600 PEG TECH INC 机房 IP，多库风险结果存在差异，建议先月付验证。",
       "features": [
         "完整总榜收录",
         "专用客户端",
@@ -1544,12 +1588,16 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-03",
-    "added": [],
+    "version": "2026-12-05",
+    "added": [
+      "BoostNet",
+      "智连"
+    ],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "微风网络"
+      "榴莲云",
+      "神行加速"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

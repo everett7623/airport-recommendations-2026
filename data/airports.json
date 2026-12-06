@@ -1018,22 +1018,22 @@
     {
       "name": "二猫云",
       "url": "https://go.uukk.de/2maoyun",
-      "coupon": "优惠码: ermao888（8折）",
+      "coupon": "",
       "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%23d946ef'/%3e%3ctext x='50' y='65' font-size='45' font-weight='bold' text-anchor='middle' fill='white' font-family='Arial'%3e猫%3c/text%3e%3c/svg%3e",
-      "description": "二猫云，新晋高品质机场，全线采用 IEPL/IPLC 专线，晚高峰稳定不卡。稳定解锁流媒体与AI服务，不限速、不限制设备数量，仅提供全平台专用客户端，不提供通用订阅。",
+      "description": "2026-12-05 风险更新：海湾情报局 2026-12-03 实测页列为高危风险档，三名用户跨 2026 年 7 月、10 月、12 月独立反馈节点显示正常但连不上、只能用自家客户端、客服/工单无回应；另有单人陈述称年付零使用、节点全 timeout 后账号被拉黑。官网跳转、面板接口与套餐列表当时仍为 HTTP 200 且年付在售，未确诊跑路，也无账号节点实测。现标高危观察、暂停新购与续费提示；两汇总站折扣口径不一致、未核实，站内暂停折扣展示。页面标注全线 IEPL/IPLC 专线、仅提供全平台专用客户端，不提供通用订阅。",
       "features": [
-        "IEPL/IPLC专线",
+        "IEPL/IPLC页面口径",
         "专用客户端",
-        "不限设备数",
-        "抗封锁容灾"
+        "高危观察",
+        "暂停新购与续费"
       ],
       "lineType": "IEPL/IPLC页面口径",
       "accessType": "dedicated",
       "pricing": "¥89/年起",
       "tags": [
         "专用客户端",
-        "不限设备",
-        "新晋推荐"
+        "高危观察",
+        "暂停新购"
       ]
     },
     {
@@ -1589,15 +1589,11 @@
   ],
   "last_sync_changes": {
     "version": "2026-12-05",
-    "added": [
-      "BoostNet",
-      "智连"
-    ],
+    "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "榴莲云",
-      "神行加速"
+      "二猫云"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

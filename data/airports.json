@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-05
+// 更新时间: 2026-12-07
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-05",
+  "version": "2026-12-07",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -1023,9 +1023,9 @@
       "description": "2026-12-05 风险更新：海湾情报局 2026-12-03 实测页列为高危风险档，三名用户跨 2026 年 7 月、10 月、12 月独立反馈节点显示正常但连不上、只能用自家客户端、客服/工单无回应；另有单人陈述称年付零使用、节点全 timeout 后账号被拉黑。官网跳转、面板接口与套餐列表当时仍为 HTTP 200 且年付在售，未确诊跑路，也无账号节点实测。现标高危观察、暂停新购与续费提示；两汇总站折扣口径不一致、未核实，站内暂停折扣展示。页面标注全线 IEPL/IPLC 专线、仅提供全平台专用客户端，不提供通用订阅。",
       "features": [
         "IEPL/IPLC页面口径",
-        "专用客户端",
         "高危观察",
-        "暂停新购与续费"
+        "连接异常待复查",
+        "客服无回应反馈"
       ],
       "lineType": "IEPL/IPLC页面口径",
       "accessType": "dedicated",
@@ -1166,18 +1166,18 @@
       "url": "https://go.uukk.de/stardream",
       "coupon": "优惠码: nmw888（新人9折）",
       "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%237c3aed'/%3e%3cpath d='M50 20 L60 40 L85 45 L65 60 L70 85 L50 75 L30 85 L35 60 L15 45 L40 40 Z' fill='white' stroke='white' stroke-width='2'/%3e%3c/svg%3e",
-      "description": "星岛梦已补 2026-09-13 首轮复测：通用订阅可见多地区 VLESS 节点，套餐含 ¥25/月 150GB、¥50/月 300GB 与 ¥96/年 60GB；美国 Netflix 可访问、YouTube 4K 可播放，但单次 Speedtest 下载 9.57Mbps、YouTube 连接约 1.1Mbps 且有丢帧，出口为 AS401243 机房 IP，Claude 信任分 77，DNS/WebRTC 仍需注意。测速偏慢，不作为主推，仅建议先月付。",
+      "description": "星岛梦已补 2026-09-13 首轮复测：只支持专用客户端，不提供通用订阅；节点列表可见多地区 VLESS 节点，套餐含 ¥25/月 150GB、¥50/月 300GB 与 ¥96/年 60GB；美国 Netflix 可访问、YouTube 4K 可播放，但单次 Speedtest 下载 9.57Mbps、YouTube 连接约 1.1Mbps 且有丢帧，出口为 AS401243 机房 IP，Claude 信任分 77，DNS/WebRTC 仍需注意。测速偏慢，不作为主推，仅建议先月付。2026-12-07 按读者更正接入方式，未新增实测。",
       "features": [
         "首轮测评已补",
-        "通用订阅多地区节点",
+        "专用客户端",
         "Netflix/YouTube首轮可用",
         "测速偏慢需短周期验证"
       ],
       "lineType": "IEPL/IPLC+BGP页面口径",
-      "accessType": "universal",
+      "accessType": "dedicated",
       "pricing": "¥25/月 150GB起（年付¥96/60GB）",
       "tags": [
-        "通用订阅",
+        "专用客户端",
         "流媒体首轮可用",
         "不主推",
         "短周期先试"
@@ -1588,12 +1588,13 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-05",
+    "version": "2026-12-07",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "二猫云"
+      "二猫云",
+      "星岛梦"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

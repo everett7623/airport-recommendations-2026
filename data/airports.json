@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-07
+// 更新时间: 2026-12-08
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-07",
+  "version": "2026-12-08",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -19,7 +19,6 @@
       "IEPL/BGP",
       "IEPL/IPLC+BGP页面口径",
       "IEPL/IPLC专线",
-      "IEPL/IPLC页面口径",
       "IEPL专线",
       "IEPL页面口径",
       "IPLC/BGP-IEPL页面口径",
@@ -1016,27 +1015,6 @@
       ]
     },
     {
-      "name": "二猫云",
-      "url": "https://go.uukk.de/2maoyun",
-      "coupon": "",
-      "logoSvg": "data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3crect width='100' height='100' rx='20' fill='%23d946ef'/%3e%3ctext x='50' y='65' font-size='45' font-weight='bold' text-anchor='middle' fill='white' font-family='Arial'%3e猫%3c/text%3e%3c/svg%3e",
-      "description": "2026-12-05 风险更新：海湾情报局 2026-12-03 实测页列为高危风险档，三名用户跨 2026 年 7 月、10 月、12 月独立反馈节点显示正常但连不上、只能用自家客户端、客服/工单无回应；另有单人陈述称年付零使用、节点全 timeout 后账号被拉黑。官网跳转、面板接口与套餐列表当时仍为 HTTP 200 且年付在售，未确诊跑路，也无账号节点实测。现标高危观察、暂停新购与续费提示；两汇总站折扣口径不一致、未核实，站内暂停折扣展示。页面标注全线 IEPL/IPLC 专线、仅提供全平台专用客户端，不提供通用订阅。",
-      "features": [
-        "IEPL/IPLC页面口径",
-        "高危观察",
-        "连接异常待复查",
-        "客服无回应反馈"
-      ],
-      "lineType": "IEPL/IPLC页面口径",
-      "accessType": "dedicated",
-      "pricing": "¥89/年起",
-      "tags": [
-        "专用客户端",
-        "高危观察",
-        "暂停新购"
-      ]
-    },
-    {
       "name": "U1S1",
       "url": "https://go.uukk.de/u1s1",
       "coupon": "优惠码: U1S1（85折，¥96年包不适用）",
@@ -1566,6 +1544,13 @@
   ],
   "defunct": [
     {
+      "name": "二猫云",
+      "defunctDate": "2026-12-08",
+      "lineType": "IEPL/IPLC页面口径",
+      "note": "2026-12-08 海湾机场评测证据页列为已确认跑路（挂站收款）：7 人以上用户跨 2026-07-22 至 12-04 反馈节点持续全超时、面板绿点为假、工单与机器人无回应；12-03 新购 96 元年付用户全节点 timeout 后账号被拉黑，12-02 与 12-04 跟进称仍用不了、账号仍封禁，期间无恢复反馈。12-08 凌晨复核官方入口只剩 945 字节线路检测页，8 个候选面板全部可开、七档套餐在售、收款正常。形态为交付停摆 + 渠道失联 + 收款照旧，官网与面板未下线；本站未做账号内节点实测。不要再充值续费。",
+      "pricingWas": "¥89/年起"
+    },
+    {
       "name": "SKYLUMO",
       "defunctDate": "2026-11-18",
       "lineType": "公网中转（历史）",
@@ -1588,15 +1573,16 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-07",
+    "version": "2026-12-08",
     "added": [],
-    "removed": [],
-    "renamed": [],
-    "adjusted": [
-      "二猫云",
-      "星岛梦"
+    "removed": [
+      "二猫云"
     ],
-    "defunctAdded": [],
+    "renamed": [],
+    "adjusted": [],
+    "defunctAdded": [
+      "二猫云"
+    ],
     "defunctRemoved": [],
     "notes": []
   }

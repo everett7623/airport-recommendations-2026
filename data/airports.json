@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-09
+// 更新时间: 2026-12-10
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-09",
+  "version": "2026-12-10",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -262,7 +262,7 @@
           "name": "轻语机场",
           "url": "https://go.uukk.de/qingyu",
           "coupon": "",
-          "logoSvg": "",
+          "logoSvg": "/logo/airports/qingyu.png",
           "description": "轻语机场已补首轮测评，¥10/月起，并提供 Emby 影音权益；具体开通方式、片库和套餐范围需在下单前核对。截图显示 28 个节点，主打 AnyTLS / Shadowsocks、专线 IEPL 和中转线路。YouTube 4K、ChatGPT、Claude、Gemini、Netflix 等首轮可用，但 BAGE CLOUD 机房 IP 风险中等，建议先月付验证晚高峰。",
           "features": [
             "Emby影音权益",
@@ -550,7 +550,7 @@
           "name": "TAG",
           "url": "https://go.uukk.de/tag",
           "coupon": "",
-          "logoSvg": "",
+          "logoSvg": "/logo/airports/tag.png",
           "description": "TAG 已补首轮实测：美国两节点可见 YouTube 4K 播放，夏威夷出口多库标记住宅；节点表现有差异，家宽 5x / 星链 10x 倍率及 DNS/WebRTC 风险需注意。年付 ¥162 为全年共 200GB。",
           "features": [
             "已补首轮测评",
@@ -592,7 +592,7 @@
           "name": "ImmTelecom",
           "url": "https://go.uukk.de/immtele",
           "coupon": "",
-          "logoSvg": "",
+          "logoSvg": "/logo/airports/immtelecom.png",
           "description": "ImmTelecom 已补首轮实测：108 项多地区 AnyTLS 节点，AI、流媒体与 YouTube 4K 表现可用；但机房 IP、DNS 与少量节点超时仍需复查。",
           "features": [
             "已补首轮测评",
@@ -829,7 +829,7 @@
       "name": "Bitz Net",
       "url": "https://go.uukk.de/Bitz",
       "coupon": "",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/bitz-net.png",
       "description": "Bitz Net 新增 2026-11-02 首轮测评，仅进入完整总榜供对比。核心访问 ¥119.99/季400GB（页面写明试用同款，新用户注册可见 1 天 5GB「核心访问-试用」），边缘 ¥69.99/季80GB 不含亚太，深度 ¥199.99/季1000GB；Clash 通用订阅可见广东 IEPL（页面口径）与 Trojan/VLESS。美国样本 Speedtest 约 72Mbps，YouTube 4K 与 Netflix 正片可用；机房 IP、WebRTC 国内地址、Disney+ 失败及提现/客服响应需复查，先试用再决定是否季付。",
       "features": [
         "完整总榜收录",
@@ -1060,7 +1060,7 @@
       "name": "顺畅网络",
       "url": "https://go.uukk.de/scl168",
       "coupon": "优惠码: 9999（宣传页截图，结账页复核）",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/shunchang.png",
       "description": "顺畅网络在 2026-12-31（北京时间）前占用完整总榜赞助展示位，这是商业展示，不等于实测排名；到期后的下一次构建释放该位，并回到其他正常机场。2026-10-20 首轮实测：套餐从 ¥11/月 500GB、¥20.99/年 128GB/月起，Clash 通用订阅可见 VLESS / AnyTLS / Hysteria2；美国样本 Speedtest 下载 97.79Mbps、上传 3.72Mbps，YouTube 4K 可播放。出口 AS174 Cogent，IPPure 与 Scamalytics 对住宅/服务器属性结论分歧，并观察到 DNS 泄漏嫌疑，建议先月付验证。",
       "features": [
         "完整总榜收录",
@@ -1143,7 +1143,7 @@
       "name": "星岛梦",
       "url": "https://go.uukk.de/stardream",
       "coupon": "优惠码: nmw888（新人9折）",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/stardream.png",
       "description": "星岛梦已补 2026-09-13 首轮复测：只支持专用客户端，不提供通用订阅；节点列表可见多地区 VLESS 节点，套餐含 ¥25/月 150GB、¥50/月 300GB 与 ¥96/年 60GB；美国 Netflix 可访问、YouTube 4K 可播放，但单次 Speedtest 下载 9.57Mbps、YouTube 连接约 1.1Mbps 且有丢帧，出口为 AS401243 机房 IP，Claude 信任分 77，DNS/WebRTC 仍需注意。测速偏慢，不作为主推，仅建议先月付。2026-12-07 按读者更正接入方式，未新增实测。",
       "features": [
         "首轮测评已补",
@@ -1481,7 +1481,7 @@
       "name": "TNTCloud",
       "url": "https://go.uukk.de/tnt",
       "coupon": "",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/tntcloud.png",
       "description": "TNTCloud 已补 2026-08-13 首轮测评：当前仅可使用 TNTCloud 提供的专用客户端，不提供通用订阅；套餐包含 ¥98/年 60GB/月、¥30/季 60GB/月及 ¥20/月 110GB 起，客户端可见日本、美国等多节点，美国节点单次 YouTube 4K 可播放。限制更重要：美国出口为 AS23470 ReliableSite.Net 机房 IP，YouTube 另出现登录验证，Claude 环境存在 DNS、WebRTC 和时区不一致；结合近期用户反馈的节点不稳定、客服失联与活动停更，继续保留在完整榜单风险尾部，仅建议小额短周期验证。",
       "features": [
         "首轮测评已补",

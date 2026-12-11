@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-10
+// 更新时间: 2026-12-11
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-10",
+  "version": "2026-12-11",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -36,7 +36,6 @@
       "专线页面口径",
       "中转专线",
       "优质直连",
-      "全 IPLC 页面口径",
       "全隧道中转页面口径",
       "公网中转/中继",
       "南北双通道专线",
@@ -47,6 +46,7 @@
       "线路待重新核对",
       "线路架构待验证",
       "跨境专线",
+      "页面标注全 IPLC",
       "顶级专线页面口径",
       "高端专线"
     ],
@@ -305,16 +305,16 @@
           "url": "https://go.uukk.de/jinyun",
           "coupon": "优惠券: 2026888（8折）",
           "logoSvg": "/logo/airports/jinyun.png",
-          "description": "锦云当前面板提供可复制的通用订阅，未确认品牌专用客户端；套餐含 ¥4.8/月 50GB、¥7.2/月 100GB、¥99/年 128GB/月和不限时流量包。Clash 显示 AnyTLS 节点与故障转移，主流 AI/流媒体及 YouTube 4K 首轮可用；美国出口为机房 IP，长期晚高峰仍待复查。",
+          "description": "锦云当前面板提供可复制的通用订阅，未确认品牌专用客户端；套餐原价 ¥6/月 50GB（8折券后 ¥4.8）、¥9/月 100GB（8折后 ¥7.2）、¥99/年 128GB/月和不限时流量包。Clash 显示 AnyTLS 节点与故障转移，主流 AI/流媒体及 YouTube 4K 首轮可用；美国出口为机房 IP，长期晚高峰仍待复查。",
           "features": [
             "首轮测评已补",
             "Vless节点",
-            "¥4.8/月起",
+            "¥6/月起（8折¥4.8）",
             "AI/4K首轮可用"
           ],
           "lineType": "Vless节点",
           "accessType": "universal",
-          "pricing": "¥4.8/月 50GB起",
+          "pricing": "¥6/月 50GB起（8折后 ¥4.8）",
           "tags": [
             "AI解锁",
             "低价入门",
@@ -354,9 +354,9 @@
             "本地联通下载8.56Mbps",
             "电信5G下载129Mbps"
           ],
-          "lineType": "全 IPLC 页面口径",
+          "lineType": "页面标注全 IPLC",
           "accessType": "dedicated",
-          "pricing": "¥90/年起（折前）",
+          "pricing": "¥15/月起 / ¥90/年起（折前）",
           "tags": [
             "线路差异明显",
             "不限设备",
@@ -682,7 +682,7 @@
           "name": "Gatern",
           "url": "https://go.uukk.de/Gatern",
           "coupon": "",
-          "logoSvg": "",
+          "logoSvg": "/logo/airports/gatern.png",
           "description": "Gatern 固定收录在按量计费分类末位，官方帮助中心确认可复制通用订阅地址导入 FlClash 等第三方客户端。它提供周期与一年期一次性套餐，覆盖常用和小众地区；一次性套餐有效期为一年，并非永久流量。",
           "features": [
             "通用订阅",
@@ -1208,7 +1208,7 @@
       "name": "榴莲云",
       "url": "https://go.uukk.de/liulianyun",
       "coupon": "",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/liulianyun.png",
       "description": "榴莲云新增 2026-10-03 首轮实测，仅进入完整总榜供对比。¥8/月 60GB、专用客户端；美国节点 Speedtest 下载 99.64Mbps、上传 8.33Mbps、Ping 203ms，YouTube 4K 可播放但 4435 帧中丢 1324 帧。出口为 AS54600 PEG TECH INC 机房 IP，IPPure 23、AbuseIPDB 0%，Gemini 页面提示所在地区不支持，建议先最低月付验证。",
       "features": [
         "完整总榜收录",
@@ -1252,7 +1252,7 @@
       "name": "闪电鼠",
       "url": "https://go.uukk.de/shandianshu",
       "coupon": "",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/shandianshu.png",
       "description": "闪电鼠新增 2026-09-28 首轮实测，仅进入完整总榜供对比。套餐从 ¥22/月 120GB 起，面板显示 IPLC 专线口径、香港/台湾/日本/新加坡/美国节点和不限设备；美国节点下载 81.6Mbps、上传 3.3Mbps、Ping 203.5ms，ChatGPT、Claude、YouTube 等连通性本轮可用。出口为 AS54600 PEG TECH INC 机房 IP，IPPure 风险分 49、Claude trust score 67，并出现中国 DNS / WebRTC 可能泄漏，建议先最低月付验证。",
       "features": [
         "完整总榜收录",
@@ -1274,7 +1274,7 @@
       "name": "神行加速",
       "url": "https://go.uukk.de/shenxingjiasu",
       "coupon": "优惠码: sx0077（新用户全套餐7折，结账页复核）",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/shenxingjiasu.png",
       "description": "神行加速新增 2026-09-29 首轮实测，仅进入完整总榜供对比。接入方式为专用客户端；套餐从 ¥23/月 120GB 起，产品资料标注 IPLC/IEPL、香港/台湾/日本/新加坡/美国节点和不限设备。美国节点 YouTube 4K 本轮约 5.7Mbps、1119 帧中丢 2 帧；出口为 AS54600 PEG TECH INC 机房 IP，多库风险结果存在差异，建议先月付验证。",
       "features": [
         "完整总榜收录",
@@ -1400,7 +1400,7 @@
       "name": "可信云",
       "url": "https://go.uukk.de/kexinyun",
       "coupon": "优惠码: kxy80（8折）；kexinyun330（套餐加量不加价）",
-      "logoSvg": "",
+      "logoSvg": "/logo/airports/kexinyun.png",
       "description": "可信云 2026-10-08 第二轮美日节点恢复响应，美国节点 Speedtest 下载 116.69Mbps、上传 7.64Mbps，YouTube 4K 与 Netflix 实际播放可见，AI 页面可打开；已移出风险观察并保留 9 月故障历史。当前仍为专用客户端，IP 属性存在分歧，DNS/WebRTC 国内信号和长期稳定性待复查，建议先短期验证。",
       "features": [
         "第二轮复测可用",
@@ -1573,12 +1573,13 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-09",
+    "version": "2026-12-11",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "宇宙云"
+      "速界",
+      "锦云"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

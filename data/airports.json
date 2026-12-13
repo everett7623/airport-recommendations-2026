@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-12
+// 更新时间: 2026-12-13
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-12",
+  "version": "2026-12-13",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -94,6 +94,7 @@
       "不主推",
       "不差钱",
       "不建议长期付费",
+      "不要新购",
       "不限时可选",
       "不限时流量",
       "不限设备",
@@ -131,6 +132,7 @@
       "多地区节点",
       "套餐已核对",
       "套餐涨价",
+      "完全不能用",
       "客户端",
       "客户端接入",
       "家庭共享",
@@ -432,16 +434,16 @@
           "url": "https://go.uukk.de/miaomiaoyun",
           "coupon": "优惠券: j4u5eVFw（8折）",
           "logoSvg": "/logo/airports/miaomiaoyun.png",
-          "description": "秒秒云 2026-11-09 首轮测评按商店截图展示探花 ¥9/月128GB、榜眼 ¥15/月256GB、状元 ¥29/月512GB，另有 ¥18/季64GB/月、¥29.9/365天100G 与 ¥88 不限时100G；Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。",
+          "description": "秒秒云 2026-12-13 官网商店截图确认三档月付：探花 ¥6/月128G（3 台设备）、榜眼 ¥9/月256G（4 台）、状元 ¥16/月512G（5 台），每 30 天刷新流量，年付约 85 折；另有福气包 365天100G ¥16、200G ¥26，64G/月特惠 ¥18/季，不限时100G ¥88。2026-11-09 首轮测评 Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。",
           "features": [
             "首轮实测已补",
-            "¥9/月128GB起",
+            "¥6/月128G起",
             "Clash VLESS节点",
             "同晚4K吞吐波动"
           ],
           "lineType": "海外中转",
           "accessType": "universal",
-          "pricing": "¥9/月 128GB起",
+          "pricing": "¥6/月 128G起（三档 ¥6/¥9/¥16）",
           "tags": [
             "低价入门",
             "通用订阅",
@@ -452,7 +454,7 @@
             "url": "https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/",
             "status": "首轮实测",
             "verdict": "首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查",
-            "updated": "2026-11-09",
+            "updated": "2026-12-13",
             "reviewCount": 1
           }
         },
@@ -629,27 +631,6 @@
             "updated": "2026-11-24",
             "reviewCount": 2
           }
-        },
-        {
-          "name": "全球云",
-          "url": "https://go.uukk.de/globalyun",
-          "coupon": "优惠码: qq88（新人8折）；ygjc（8折全场，长期有效）",
-          "logoSvg": "",
-          "description": "全球云，采用企业级 IPLC/IEPL 专线，结合智能负载均衡与三网入口优化，2Gbps+ 带宽接入，晚高峰稳定。原生节点完美解锁 Netflix、Disney+、TikTok 及 ChatGPT。",
-          "features": [
-            "IPLC/IEPL专线",
-            "原生节点流媒体全解锁",
-            "晚高峰高冗余不卡顿",
-            "轻量版年付99元起"
-          ],
-          "lineType": "IPLC/IEPL页面口径",
-          "accessType": "dedicated",
-          "pricing": "¥20/月起（年付¥99起）",
-          "tags": [
-            "流媒体",
-            "专线",
-            "高性价比"
-          ]
         }
       ]
     },
@@ -1170,6 +1151,28 @@
         "专用客户端",
         "高危观察",
         "暂停新购"
+      ]
+    },
+    {
+      "name": "全球云",
+      "url": "https://go.uukk.de/globalyun",
+      "coupon": "",
+      "logoSvg": "",
+      "description": "2026-12-13 风险观察：站长实测专用客户端登录报「无法连接到 API，所有主机均不可用」，站内入口跳转的官网现仅剩线路检测页，正常面板进不去，当前完全不能用。现下分类推荐卡并移入风险观察区，不要新购与续费，站内暂停折扣展示，待服务恢复后复查；现有证据只支持风险观察，不定性为已确认跑路。页面标注 IPLC/IEPL 专线、仅提供专用客户端，不提供通用订阅，历史套餐口径 ¥20/月起（年付¥99起）。",
+      "features": [
+        "IPLC/IEPL页面口径",
+        "专用客户端",
+        "风险观察",
+        "完全不能用"
+      ],
+      "lineType": "IPLC/IEPL页面口径",
+      "accessType": "dedicated",
+      "pricing": "¥20/月起（年付¥99起）",
+      "tags": [
+        "专用客户端",
+        "风险观察",
+        "完全不能用",
+        "不要新购"
       ]
     },
     {
@@ -1933,55 +1936,13 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-12",
+    "version": "2026-12-13",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "ANDY CLOUD",
-      "Bitz Net",
-      "BoostNet",
-      "Bywave",
-      "COCODUCK VPN",
-      "Fastlink",
-      "Forest",
-      "Happy Vless",
-      "ImmTelecom",
-      "MESL",
-      "Nice加速专线机场",
-      "TAG",
-      "TNTCloud",
-      "九云",
-      "光速云",
-      "可信云",
-      "唯兔云",
-      "喵喵网络",
-      "山水云",
-      "影子",
-      "微风网络",
-      "拼好连",
-      "无忧链接",
-      "星岛梦",
-      "智连",
-      "极速Cloud",
-      "榴莲云",
-      "灵猫网络",
-      "熊猫cloud",
-      "环球梯",
-      "瞬云",
-      "神行加速",
-      "秒秒云",
-      "网际快车",
-      "轻语机场",
-      "边缘节点",
-      "速界",
-      "锦云",
-      "闪电鼠",
-      "顺畅网络",
-      "飞猫云",
-      "魔戒",
-      "鲤云",
-      "龙猫云"
+      "全球云",
+      "秒秒云"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

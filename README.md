@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-12 更新
+### 2026-12-13 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** ANDY CLOUD、Bitz Net、BoostNet、Bywave、COCODUCK VPN、Fastlink、Forest、Happy Vless、ImmTelecom、MESL、Nice加速专线机场、TAG、TNTCloud、九云、光速云、可信云、唯兔云、喵喵网络、山水云、影子、微风网络、拼好连、无忧链接、星岛梦、智连、极速Cloud、榴莲云、灵猫网络、熊猫cloud、环球梯、瞬云、神行加速、秒秒云、网际快车、轻语机场、边缘节点、速界、锦云、闪电鼠、顺畅网络、飞猫云、魔戒、鲤云、龙猫云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 全球云、秒秒云 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-12；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-13；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -110,6 +110,7 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **秒秒云** | 首轮实测 | 首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查 | 2026-12-13 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
 | **星岛梦** | 复测可用 | 恢复可用，先月付验证 | 2026-12-07 | [看测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **智连** | 首轮实测 | 首轮晚间实测可连，先月付短周期验证；开业日浅、美国机房与 DNS/WebRTC 需复查 | 2026-12-04 | [看测评](https://www.vpsknow.com/reviews/airports/zhilian-airport-review/) | [直达](https://go.uukk.de/zhilianzl) |
 | **BoostNet** | 首轮实测 | 首轮晚间实测可连，先月付短周期验证；美国机房出口、DNS/指纹与 Gemini 限制需复查 | 2026-12-04 | [看测评](https://www.vpsknow.com/reviews/airports/boostnet-airport-review/) | [直达](https://go.uukk.de/boostnet) |
@@ -128,7 +129,6 @@
 | **飞猫云** | 首轮实测 | 专线月付谨慎推荐 | 2026-11-24 | [看测评](https://www.vpsknow.com/reviews/airports/feimaoyun-airport-review/) | [直达](https://go.uukk.de/flyingcat) |
 | **可信云** | 复测可用 | 复测可用，先短期验证 | 2026-11-24 | [看测评](https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/) | [直达](https://go.uukk.de/kexinyun) |
 | **Forest** | 首轮实测 | 首轮晚间实测可连，先月付短周期验证；4K/测速偏弱与机房 IP 需复查 | 2026-11-11 | [看测评](https://www.vpsknow.com/reviews/airports/forest-airport-review/) | [直达](https://go.uukk.de/forest) |
-| **秒秒云** | 首轮实测 | 首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查 | 2026-11-09 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
 | **Bywave** | 首轮实测 | 首轮晚间实测可用，已对照原入观察原因移出风险观察；先月付短周期验证，不建议年付 | 2026-11-07 | [看测评](https://www.vpsknow.com/reviews/airports/bywave-airport-review/) | [直达](https://go.uukk.de/ByWave) |
 | **魔戒** | 首轮实测 | 小额按量备用，注意 IP 与泄漏风险 | 2026-10-25 | [看测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/) | [直达](https://go.uukk.de/mojie) |
 | **顺畅网络** | 首轮实测 | 低价备用，先月付 | 2026-10-20 | [看测评](https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/) | [直达](https://go.uukk.de/scl168) |
@@ -339,15 +339,15 @@
 
 | 参数 | 说明 |
 |:---|:---|
-| **价格** | ¥9/月 128GB起 |
+| **价格** | ¥6/月 128G起（三档 ¥6/¥9/¥16） |
 | **线路** | 海外中转 |
 | **接入** | 通用订阅 |
 | **优惠** | `优惠券: j4u5eVFw（8折）` |
-| **特点** | 首轮实测已补，¥9/月128GB起，Clash VLESS节点，同晚4K吞吐波动 |
+| **特点** | 首轮实测已补，¥6/月128G起，Clash VLESS节点，同晚4K吞吐波动 |
 | **推荐** | 待评 · 证据低 |
-| **测评** | [秒秒云机场测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/)（首轮实测 · 更新 2026-11-09） |
+| **测评** | [秒秒云机场测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/)（首轮实测 · 更新 2026-12-13） |
 
-**简介：** 秒秒云 2026-11-09 首轮测评按商店截图展示探花 ¥9/月128GB、榜眼 ¥15/月256GB、状元 ¥29/月512GB，另有 ¥18/季64GB/月、¥29.9/365天100G 与 ¥88 不限时100G；Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。
+**简介：** 秒秒云 2026-12-13 官网商店截图确认三档月付：探花 ¥6/月128G（3 台设备）、榜眼 ¥9/月256G（4 台）、状元 ¥16/月512G（5 台），每 30 天刷新流量，年付约 85 折；另有福气包 365天100G ¥16、200G ¥26，64G/月特惠 ¥18/季，不限时100G ¥88。2026-11-09 首轮测评 Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。
 
 **标签：** `低价入门` `通用订阅` `短周期先试`
 
@@ -479,25 +479,6 @@
 **简介：** 光速云 2026-10-31 首轮及补测已核对套餐与节点：截图显示 ¥25/月168GB、¥99/年69GB/月及一次性 ¥147/247GB；20:48 复测所见日本05–10、美国01–10全部 Timeout，当前可用性需复查。
 
 **标签：** `套餐已核对` `节点波动` `短周期验证`
-
----
-
-### 6. 全球云
-
-**🔗 官网：** [直达](https://go.uukk.de/globalyun)
-
-| 参数 | 说明 |
-|:---|:---|
-| **价格** | ¥20/月起（年付¥99起） |
-| **线路** | IPLC/IEPL页面口径 |
-| **接入** | 专用客户端 |
-| **优惠** | `优惠码: qq88（新人8折）；ygjc（8折全场，长期有效）` |
-| **特点** | IPLC/IEPL专线，原生节点流媒体全解锁，晚高峰高冗余不卡顿，轻量版年付99元起 |
-| **推荐** | ⭐⭐ · 争议待核 · 证据低 |
-
-**简介：** 全球云，采用企业级 IPLC/IEPL 专线，结合智能负载均衡与三网入口优化，2Gbps+ 带宽接入，晚高峰稳定。原生节点完美解锁 Netflix、Disney+、TikTok 及 ChatGPT。
-
-**标签：** `流媒体` `专线` `高性价比`
 
 ---
 
@@ -743,14 +724,13 @@
 | **锦云** | Vless节点 | ¥6/月 50GB起（8折后 ¥4.8） | 流媒体 ✅ · ChatGPT ✅ | `AI解锁` `低价入门` `短周期先试` | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
 | **鲤云** | VLESS节点 | ¥7/月 50GB起 | 流媒体 ✅ · ChatGPT ✅ | `AI解锁` `低价入门` `短周期先试` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liyun-airport-review/) | [直达](https://go.uukk.de/liyun) |
 | **速界** | 页面标注全 IPLC | ¥15/月起 / ¥90/年起（折前） | 流媒体 ❓ · ChatGPT ❓ | `线路差异明显` `不限设备` `全节点x1` | ⭐⭐ · 线路差异 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [直达](https://go.uukk.de/speedworld) |
-| **秒秒云** | 海外中转 | ¥9/月 128GB起 | 流媒体 ❓ · ChatGPT ✅ | `低价入门` `通用订阅` `短周期先试` | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
+| **秒秒云** | 海外中转 | ¥6/月 128G起（三档 ¥6/¥9/¥16） | 流媒体 ❓ · ChatGPT ✅ | `低价入门` `通用订阅` `短周期先试` | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
 | **山水云** | VLESS/通用订阅 | ¥12/月 100GB起（年付¥77起） | 流媒体 ❓ · ChatGPT ✅ | `低价入门` `通用订阅` `短周期先试` | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/) | [直达](https://go.uukk.de/shanshuiyun) |
 | **Fastlink** | BGP/IPLC页面口径 | ¥20/月起 | 流媒体 ❓ · ChatGPT ❓ | `专用客户端` `约30项节点` `短周期先试` | ⭐⭐⭐ · 恢复观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/fastlink-airport-review/) | [直达](https://go.uukk.de/fastlink) |
 | **极速Cloud** | CN2 GIA/AS9929/CMIN2 | ¥15/月起 | 流媒体 ❓ · ChatGPT ❓ | `VLESS` `多地区` `隐私待查` | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/) | [直达](https://go.uukk.de/jscloud) |
 | **Nice加速专线机场** | 南北双通道专线 | ¥15/月 50GB起 | 流媒体 ✅ · ChatGPT ✅ | `AI解锁` `美国台湾家宽` `短周期先试` | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/nicecc-airport-review/) | [直达](https://go.uukk.de/nicecc) |
 | **极连云** | IPLC/IEPL专线 | ¥14.4/月起 | 流媒体 ✅ · ChatGPT ✅ | `专线` `流媒体` `高性价比` | ⭐⭐ · 争议待核 · 证据低 | - | [直达](https://go.uukk.de/jly) |
 | **光速云** | IPLC页面口径 | ¥25/月168GB；年付¥99 | 流媒体 ❓ · ChatGPT ❓ | `套餐已核对` `节点波动` `短周期验证` | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/guangsu-airport-review/) | [直达](https://go.uukk.de/lightspeed) |
-| **全球云** | IPLC/IEPL页面口径 | ¥20/月起（年付¥99起） | 流媒体 ✅ · ChatGPT ✅ | `流媒体` `专线` `高性价比` | ⭐⭐ · 争议待核 · 证据低 | - | [直达](https://go.uukk.de/globalyun) |
 | **TAG** | 线路架构待验证 | ¥114/月 500GB | 流媒体 ❓ · ChatGPT ❓ | `全球节点` `美国视频` `注意倍率` | ⭐⭐⭐⭐ · 优先短测 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/tag-airport-review/) | [直达](https://go.uukk.de/tag) |
 | **MESL** | IEPL专线 | ¥50/月起 | 流媒体 ✅ · ChatGPT ✅ | `低调` `高端线路` `AI友好` | ⭐⭐⭐⭐ · 升级待核 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [直达](https://go.uukk.de/mesl) |
 | **ImmTelecom** | IEPL/IPLC专线 | ¥72.45/月起 | 流媒体 ✅ · ChatGPT ✅ | `AnyTLS` `多地区节点` `高端` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [直达](https://go.uukk.de/immtele) |
@@ -770,6 +750,7 @@
 | **光年梯** | IEPL页面口径 | ¥18/月起 | 流媒体 ❓ · ChatGPT ✅ | `SS协议` `稳定` `新加坡背景` | 待评 · 证据低 | - | [直达](https://go.uukk.de/lightyearti) |
 | **快狸** | IEPL页面口径 | ¥96/年起（折后） | 流媒体 ✅ · ChatGPT ✅ | `专用客户端` `IEPL专线` `流媒体解锁` | 待评 · 证据低 | - | [直达](https://go.uukk.de/kuaili) |
 | **宇宙云** | IEPL页面口径 | ¥12.5/月起（年付¥96/年） | 流媒体 ❓ · ChatGPT ❓ | `专用客户端` `高危观察` `暂停新购` | ⭐ · 暂停推荐 · 证据中 | - | [直达](https://go.uukk.de/yuzhoucloud) |
+| **全球云** | IPLC/IEPL页面口径 | ¥20/月起（年付¥99起） | 流媒体 ❓ · ChatGPT ❓ | `专用客户端` `风险观察` `完全不能用` | ⭐⭐ · 争议待核 · 证据低 | - | [直达](https://go.uukk.de/globalyun) |
 | **瞬云** | ANYCAST页面口径 | ¥18/月150GB；¥99/年59GB/月 | 流媒体 ❓ · ChatGPT ✅ | `先月付验证` `通用订阅` `晚间实测` | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/shunyun-airport-review/) | [直达](https://go.uukk.de/sy) |
 | **边缘节点** | IPLC页面口径 | ¥15/月50GB；¥98/年45GB/月 | 流媒体 ✅ · ChatGPT ❓ | `短周期先试` `专用客户端` `美国实测` | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/edgenova-airport-review/) | [直达](https://go.uukk.de/edgenova) |
 | **U1S1** | 中转专线 | ¥18.8/月起 | 流媒体 ✅ · ChatGPT ✅ | `不限设备` `千兆带宽` `流媒体全解锁` | 待评 · 证据低 | - | [直达](https://go.uukk.de/u1s1) |

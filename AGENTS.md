@@ -51,7 +51,15 @@ Each category contains an `airports` array. Each airport object:
   "tags": ["tag", "list"],
   "isNew": true/false,        // optional — marks recently added
   "isEditorPick": true/false,  // optional — editor's pick badge
-  "isUnderMaintenance": true/false // optional — marks temporarily unavailable
+  "isUnderMaintenance": true/false, // optional — marks temporarily unavailable
+  "review": {                      // optional — VPSKnow airport review, synced from upstream src/data/reviews.ts
+    "title": "Review title",
+    "url": "https://www.vpsknow.com/reviews/airports/<slug>/",
+    "status": "首轮实测 / 复测可用 / ...",
+    "verdict": "One-line review verdict",
+    "updated": "YYYY-MM-DD",
+    "reviewCount": 1
+  }
 }
 ```
 

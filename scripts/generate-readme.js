@@ -199,6 +199,10 @@ function generateAirportDetails(airport) {
   lines.push(`| **优惠** | ${airport.coupon ? `\`${markdownCell(airport.coupon)}\`` : '未提供'} |`);
   lines.push(`| **特点** | ${markdownCell(airport.features?.length ? airport.features.join('，') : '未提供')} |`);
   lines.push(`| **推荐** | ${recommendationRating(airport)} |`);
+  if (airport.review?.url) {
+    const meta = [airport.review.status, airport.review.updated ? `更新 ${airport.review.updated}` : ''].filter(Boolean).join(' · ');
+    lines.push(`| **测评** | [${markdownCell(airport.review.title || '查看测评')}](${airport.review.url})${meta ? `（${markdownCell(meta)}）` : ''} |`);
+  }
   if (airport.description) {
     lines.push('');
     lines.push(`**简介：** ${airport.description}`);
@@ -207,6 +211,33 @@ function generateAirportDetails(airport) {
     lines.push('');
     lines.push(`**标签：** ${airport.tags.map(tag => `\`${tag}\``).join(' ')}`);
   }
+  return lines;
+}
+
+function reviewLink(airport, label = '测评') {
+  return airport.review?.url ? `[${label}](${airport.review.url})` : '-';
+}
+
+// 已测评机场索引：有 VPSKnow 测评的机场按测评更新日期倒序，方便先看结论再选。
+function generateReviewIndex(data) {
+  const reviewed = getAllAirports(data).filter(a => a.review?.url);
+  if (!reviewed.length) return [];
+  const sorted = [...reviewed].sort((a, b) => String(b.review.updated || '').localeCompare(String(a.review.updated || '')));
+  const lines = [
+    '## 📝 已测评机场索引',
+    '',
+    `> 收录 ${getAllAirports(data).length} 家中已有 ${reviewed.length} 家完成 VPSKnow 实测并发布测评（随每日同步更新）。先看测评结论与注意事项，再决定是否购买；未测评不等于不推荐，只是暂无实测记录。`,
+    '',
+    '| 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |',
+    '|---|---|---|---|---|---|',
+  ];
+  for (const a of sorted) {
+    const official = a.url ? `[直达](${a.url})` : '-';
+    lines.push(`| **${markdownCell(a.name)}** | ${markdownCell(a.review.status || '已测评')} | ${markdownCell(a.review.verdict || '-')} | ${markdownCell(a.review.updated || '-')} | ${reviewLink(a, '看测评')} | ${official} |`);
+  }
+  lines.push('');
+  lines.push('---');
+  lines.push('');
   return lines;
 }
 
@@ -358,6 +389,8 @@ function generateFullReadme(data) {
   lines.push('---');
   lines.push('');
 
+  lines.push(...generateReviewIndex(data));
+
   // Per-category detailed sections
   for (const [key, cat] of Object.entries(cats)) {
     lines.push(`<a id="${categoryAnchor(key)}"></a>`);
@@ -422,8 +455,8 @@ function generateFullReadme(data) {
   lines.push('');
   lines.push('**按表格快速筛选所有机场，支持 Ctrl+F 页面精准搜索**');
   lines.push('');
-  lines.push('| 机场名称 | 线路类型 | 最低价格 | 流媒体 / ChatGPT | 核心特色 | 推荐度 | 官网 |');
-  lines.push('|---|---|---|---|---|---|---|');
+  lines.push('| 机场名称 | 线路类型 | 最低价格 | 流媒体 / ChatGPT | 核心特色 | 推荐度 | 测评 | 官网 |');
+  lines.push('|---|---|---|---|---|---|---|---|');
 
   const indexAirports = getAllAirports(data);
 
@@ -435,7 +468,7 @@ function generateFullReadme(data) {
     const stars = recommendationRating(a);
     const link = a.url ? `[直达](${a.url})` : '-';
 
-    lines.push(`| **${name}** | ${a.lineType || '-'} | ${a.pricing || '-'} | 流媒体 ${streamOk} · ChatGPT ${chatGptOk} | ${tags} | ${stars} | ${link} |`);
+    lines.push(`| **${name}** | ${a.lineType || '-'} | ${a.pricing || '-'} | 流媒体 ${streamOk} · ChatGPT ${chatGptOk} | ${tags} | ${stars} | ${reviewLink(a)} | ${link} |`);
   }
 
   lines.push('');
@@ -593,15 +626,15 @@ function generateSimpleReadme(data) {
   lines.push('## 📊 完整索引（Ctrl+F 搜索）');
   lines.push(`> 星级复核：${ratingReviewDate}；公开证据评分，非本次节点实测。逐家理由见 [评分复核](docs/ratings-review.md)。`);
   lines.push('');
-  lines.push('| 机场名称 | 线路类型 | 接入方式 | 最低价格 | 流媒体 | ChatGPT | 推荐度 | 直达 |');
-  lines.push('|---------|---------|---------|---------|-------|---------|-------|------|');
+  lines.push('| 机场名称 | 线路类型 | 接入方式 | 最低价格 | 流媒体 | ChatGPT | 推荐度 | 测评 | 直达 |');
+  lines.push('|---------|---------|---------|---------|-------|---------|-------|------|------|');
   for (const a of [...allAirports].sort((a, b) => Number(b.isEditorPick) - Number(a.isEditorPick))) {
     const name = a.isUnderMaintenance ? `${a.name} ⚠️` : a.name;
     const streamOk = a.tags?.some(t => /流媒体|解锁|原生|Netflix/i.test(t)) || a.features?.some(f => /流媒体|解锁|原生|Netflix/i.test(f)) ? '✅' : '❓';
     const chatOk = a.tags?.some(t => /AI|ChatGPT|GPT/i.test(t)) || a.features?.some(f => /AI|ChatGPT|GPT/i.test(f)) || a.description?.includes('ChatGPT') ? '✅' : '❓';
     const stars = recommendationRating(a);
     const link = a.url ? `[进入](${a.url})` : '-';
-    lines.push(`| **${name}** | ${a.lineType || '-'} | ${accessTypeLabel(a.accessType)} | ${a.pricing || '-'} | ${streamOk} | ${chatOk} | ${stars} | ${link} |`);
+    lines.push(`| **${name}** | ${a.lineType || '-'} | ${accessTypeLabel(a.accessType)} | ${a.pricing || '-'} | ${streamOk} | ${chatOk} | ${stars} | ${reviewLink(a)} | ${link} |`);
   }
   lines.push('');
 

@@ -83,6 +83,7 @@ function collectAirportSnapshot(data) {
       isNew: Boolean(airport.isNew),
       isEditorPick: Boolean(airport.isEditorPick),
       isUnderMaintenance: Boolean(airport.isUnderMaintenance),
+      review: airport.review || null,
     });
   };
 
@@ -399,6 +400,96 @@ function mapAirport(astroAirport) {
   };
 }
 
+
+// ─── Airport Reviews (VPSKnow src/data/reviews.ts) ─────────────────────────
+
+/**
+ * Locates reviews.ts next to the resolved upstream data source by walking
+ * up parent directories and checking src/data/reviews.ts at each level.
+ */
+function findReviewsSource(sourcePath) {
+  if (!sourcePath) return null;
+  let dir = dirname(sourcePath);
+  for (let i = 0; i < 6; i++) {
+    for (const candidate of [join(dir, 'reviews.ts'), join(dir, 'src', 'data', 'reviews.ts'), join(dir, 'data', 'reviews.ts')]) {
+      if (existsSync(candidate)) return candidate;
+    }
+    const parent = dirname(dir);
+    if (parent === dir) break;
+    dir = parent;
+  }
+  return null;
+}
+
+/**
+ * Extracts airport review metadata (provider, slug, status, verdict,
+ * updated, reviewCount) from the airportReviews array in reviews.ts.
+ * Field-level regex parsing avoids evaluating the whole upstream literal.
+ */
+function parseAirportReviews(reviewsPath) {
+  const source = readFileSync(reviewsPath, 'utf-8');
+  const start = source.indexOf('export const airportReviews');
+  if (start < 0) return [];
+  const rest = source.slice(start);
+  const endMarkers = ['export const residentialProxyReviews', 'export const getOldestReviews'];
+  let end = rest.length;
+  for (const marker of endMarkers) {
+    const idx = rest.indexOf(marker);
+    if (idx > 0) end = Math.min(end, idx);
+  }
+  const section = rest.slice(0, end);
+  const entryPattern = /title:\s*['"]([^'"]+)['"],\s*slug:\s*['"]([^'"]+)['"],\s*provider:\s*['"]([^'"]+)['"]/g;
+  const reviews = [];
+  let match;
+  while ((match = entryPattern.exec(section)) !== null) {
+    const [, title, slug, provider] = match;
+    const windowText = section.slice(match.index, match.index + 1200);
+    const field = (name) => {
+      const m = windowText.match(new RegExp(`${name}:\\s*['"]([^'"]*)['"]`));
+      return m ? m[1] : '';
+    };
+    const countMatch = windowText.match(/reviewCount:\s*(\d+)/);
+    reviews.push({
+      title,
+      provider,
+      url: `https://www.vpsknow.com${slug}`,
+      status: field('status'),
+      verdict: field('verdict'),
+      updated: field('updated'),
+      reviewCount: countMatch ? Number(countMatch[1]) : 1,
+    });
+  }
+  return reviews;
+}
+
+/**
+ * Attaches review metadata to airports whose name matches a review provider.
+ * Returns { matched, unmatchedProviders } for logging.
+ */
+function attachReviews(airportLists, reviews) {
+  const byProvider = new Map(reviews.map(r => [r.provider.trim().toLowerCase(), r]));
+  const matchedProviders = new Set();
+  let matched = 0;
+  for (const list of airportLists) {
+    for (const airport of list) {
+      const review = byProvider.get(String(airport.name || '').trim().toLowerCase());
+      if (!review) continue;
+      airport.review = {
+        title: review.title,
+        url: review.url,
+        status: review.status,
+        verdict: review.verdict,
+        updated: review.updated,
+        reviewCount: review.reviewCount,
+      };
+      matchedProviders.add(review.provider);
+      matched++;
+    }
+  }
+  const unmatchedProviders = reviews.filter(r => !matchedProviders.has(r.provider)).map(r => r.provider);
+  return { matched, unmatchedProviders };
+}
+
 // ─── Main Sync Logic ─────────────────────────────────────────────────────────
 
 async function main() {
@@ -548,6 +639,19 @@ async function main() {
   }
   log(`  📋 完整目录补充: ${directoryOnly.length} airports`);
   totalAirports += directoryOnly.length;
+
+  // 7b. Attach VPSKnow airport review metadata (测评) when reviews.ts is
+  // available next to the upstream source. Missing reviews never fail sync.
+  const reviewsPath = findReviewsSource(sourcePath) || findReviewsSource(loaded.sourcePath);
+  if (reviewsPath) {
+    const reviews = parseAirportReviews(reviewsPath);
+    const lists = [...Object.values(categories).map(c => c.airports), noAffAirports, directoryOnly];
+    const { matched, unmatchedProviders } = attachReviews(lists, reviews);
+    log(`  📝 机场测评: ${reviews.length} 篇，匹配到 ${matched} 个条目`);
+    if (unmatchedProviders.length) log(`  ⚠️ 测评未匹配到榜单条目: ${unmatchedProviders.join('、')}`, 'warn');
+  } else {
+    log('  ⚠️ 未找到 upstream reviews.ts，本次同步不带测评信息', 'warn');
+  }
 
   // 8. Build output
   const output = {

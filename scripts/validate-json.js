@@ -16,7 +16,7 @@ const ROOT = join(__dirname, '..');
 const JSON_PATH = join(ROOT, 'data', 'airports.json');
 
 const REQUIRED_FIELDS = ['name', 'url', 'lineType', 'pricing', 'tags'];
-const OPTIONAL_FIELDS = ['coupon', 'logoSvg', 'description', 'features', 'accessType', 'isNew', 'isEditorPick', 'isUnderMaintenance'];
+const OPTIONAL_FIELDS = ['coupon', 'logoSvg', 'description', 'features', 'accessType', 'isNew', 'isEditorPick', 'isUnderMaintenance', 'review'];
 const EXPECTED_CATEGORY_KEYS = ['free_trial', 'budget', 'balanced', 'premium', 'payAsYouGo'];
 const FORBIDDEN_CATEGORY_KEYS = ['payg', 'no_aff'];
 const DEFUNCT_FIELDS = ['name', 'defunctDate', 'lineType', 'note', 'pricingWas'];
@@ -45,6 +45,15 @@ function validateAirportFields(a, scope) {
   }
   if (a.accessType !== undefined && !ACCESS_TYPES.has(a.accessType)) {
     err(`${scope}/${a.name || 'UNNAMED'}: invalid accessType '${a.accessType}'`);
+  }
+  if (a.review !== undefined) {
+    const r = a.review;
+    if (!r || typeof r !== 'object' || !isNonEmptyString(r.url) || !r.url.startsWith('https://www.vpsknow.com/reviews/airports/')) {
+      err(`${scope}/${a.name || 'UNNAMED'}: review.url must be a VPSKnow airport review URL`);
+    }
+    if (r?.updated && !/^\d{4}-\d{2}-\d{2}$/.test(r.updated)) {
+      err(`${scope}/${a.name || 'UNNAMED'}: review.updated must be YYYY-MM-DD`);
+    }
   }
 }
 

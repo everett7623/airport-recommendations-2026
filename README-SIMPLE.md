@@ -2,14 +2,14 @@
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations-2026)
 ![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations-2026?style=social)
-![Included](https://img.shields.io/badge/Included-63%20Airports-informational)
+![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 
 > **⚠️ 前言：** 本项目为科研、外贸、开发人员提供网络加速服务推荐。请遵守当地法律法规。**机场有跑路风险，建议优先月付。**
 >
-> 📖 **完整版（63 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)
+> 📖 **完整版（62 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)
 >
-> 🔄 **数据同步：** 2026-12-14 已同步 VPSKnow，当前收录 63 个推荐条目。
+> 🔄 **数据同步：** 2026-12-16 已同步 VPSKnow，当前收录 62 个推荐条目。
 > 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) · [查看已核实下架名单](docs/blacklist.md)
 > ⛔ **下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep（详见 [风险控制指南](docs/blacklist.md)）。
 
@@ -19,7 +19,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-14；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-16；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -60,7 +60,6 @@
 | **极速Cloud** | CN2 GIA/AS9929/CMIN2 | 通用订阅 | ¥15/月起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/) | [进入](https://go.uukk.de/jscloud) |
 | **Nice加速专线机场** | 南北双通道专线 | 通用订阅 + 专用客户端 | ¥15/月 50GB起 | ✅ | ✅ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/nicecc-airport-review/) | [进入](https://go.uukk.de/nicecc) |
 | **极连云** | IPLC/IEPL专线 | 专用客户端 | ¥14.4/月起 | ✅ | ✅ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/jly) |
-| **光速云** | IPLC页面口径 | 专用客户端 | ¥25/月168GB；年付¥99 | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/guangsu-airport-review/) | [进入](https://go.uukk.de/lightspeed) |
 | **TAG** | 线路架构待验证 | 通用订阅 + 专用客户端 | ¥114/月 500GB | ❓ | ❓ | ⭐⭐⭐⭐ · 优先短测 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/tag-airport-review/) | [进入](https://go.uukk.de/tag) |
 | **MESL** | IEPL专线 | 通用订阅 + 专用客户端 | ¥50/月起 | ✅ | ✅ | ⭐⭐⭐⭐ · 升级待核 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [进入](https://go.uukk.de/mesl) |
 | **ImmTelecom** | IEPL/IPLC专线 | 通用订阅 | ¥72.45/月起 | ✅ | ✅ | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [进入](https://go.uukk.de/immtele) |
@@ -78,13 +77,14 @@
 | **无忧链接** | IPLC页面口径 | 通用订阅 + 专用客户端 | ¥79/年40GB；¥19/月100GB起 | ❓ | ✅ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/wuyoulink-airport-review/) | [进入](https://go.uukk.de/wylj) |
 | **唯兔云** | IPLC页面口径 | 专用客户端 | ¥19.90/月150GB；¥79.90/年45GB/月 | ❓ | ❓ | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/weituyun-airport-review/) | [进入](https://go.uukk.de/wty) |
 | **一翻云** | IEPL页面口径 | 专用客户端 | ¥25/月起（年付¥100/年） | ✅ | ❓ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/1flyun) |
-| **光年梯** | IEPL页面口径 | 专用客户端 | ¥18/月起 | ❓ | ✅ | 待评 · 证据低 | - | [进入](https://go.uukk.de/lightyearti) |
-| **快狸** | IEPL页面口径 | 专用客户端 | ¥96/年起（折后） | ✅ | ✅ | 待评 · 证据低 | - | [进入](https://go.uukk.de/kuaili) |
+| **光年梯** | IEPL页面口径 | 专用客户端 | ¥18/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/lightyearti) |
+| **快狸** | IEPL页面口径 | 专用客户端 | ¥96/年起（折后） | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/kuaili) |
 | **宇宙云** | IEPL页面口径 | 专用客户端 | ¥12.5/月起（年付¥96/年） | ❓ | ❓ | ⭐ · 暂停推荐 · 证据中 | - | [进入](https://go.uukk.de/yuzhoucloud) |
 | **全球云** | IPLC/IEPL页面口径 | 专用客户端 | ¥20/月起（年付¥99起） | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/globalyun) |
+| **光速云** | IPLC页面口径 | 专用客户端 | ¥25/月168GB；年付¥99 | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/guangsu-airport-review/) | [进入](https://go.uukk.de/lightspeed) |
 | **瞬云** | ANYCAST页面口径 | 通用订阅 + 专用客户端 | ¥18/月150GB；¥99/年59GB/月 | ❓ | ✅ | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/shunyun-airport-review/) | [进入](https://go.uukk.de/sy) |
-| **边缘节点** | IPLC页面口径 | 专用客户端 | ¥15/月50GB；¥98/年45GB/月 | ✅ | ❓ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/edgenova-airport-review/) | [进入](https://go.uukk.de/edgenova) |
-| **U1S1** | 中转专线 | 专用客户端 | ¥18.8/月起 | ✅ | ✅ | 待评 · 证据低 | - | [进入](https://go.uukk.de/u1s1) |
+| **边缘节点** | IPLC页面口径 | 专用客户端 | ¥15/月50GB；¥98/年45GB/月 | ❓ | ❓ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/edgenova-airport-review/) | [进入](https://go.uukk.de/edgenova) |
+| **U1S1** | 中转专线 | 专用客户端 | ¥18.8/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/u1s1) |
 | **Happy Vless** | VLESS + XHTTP | 通用订阅 | 0元1GB试用；¥9.9/月起 | ❓ | ❓ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [进入](https://go.uukk.de/happyvless) |
 | **顺畅网络** | 全隧道中转页面口径 | 通用订阅 | ¥11/月 500GB起 | ❓ | ❓ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/) | [进入](https://go.uukk.de/scl168) |
 | **Nexitally** | 高端专线 | 通用订阅 + 专用客户端 | ¥74.55/月起 | ✅ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/naiixi) |
@@ -95,7 +95,7 @@
 | **微风网络** | IPLC页面口径 | 专用客户端 | ¥137/年 100GB起 | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/weifeng-network-airport-review/) | [进入](https://go.uukk.de/wfwl) |
 | **榴莲云** | IEPL页面口径 | 专用客户端 | ¥8/月 60GB | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [进入](https://go.uukk.de/liulianyun) |
 | **九云** | 海外中转 | 通用订阅 | ¥6/月 150GB起 | ✅ | ✅ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [进入](https://go.uukk.de/jiuyun) |
-| **闪电鼠** | IPLC页面口径 | 专用客户端 | ¥22/月 120GB起 | ❓ | ✅ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [进入](https://go.uukk.de/shandianshu) |
+| **闪电鼠** | IPLC页面口径 | 专用客户端 | ¥22/月 120GB起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [进入](https://go.uukk.de/shandianshu) |
 | **神行加速** | IPLC/IEPL页面口径 | 专用客户端 | ¥23/月 120GB起 | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shenxingjiasu-airport-review/) | [进入](https://go.uukk.de/shenxingjiasu) |
 | **ANDY CLOUD** | 海外中转 | 通用订阅 | ¥5/月 100GB起 | ✅ | ❓ | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [进入](https://go.uukk.de/andycloud) |
 | **环球梯** | IPLC页面口径 | 专用客户端 | ¥19/月 100GB起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/) | [进入](https://go.uukk.de/huanqiuti) |
@@ -104,10 +104,9 @@
 | **影子** | 海外公有云中转 | 通用订阅 + 专用客户端 | ¥18.80/月 150GB起 | ✅ | ✅ | ⭐⭐ · 节点差异 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [进入](https://go.uukk.de/yingzi) |
 | **可信云** | IPLC/IEPL专线 | 专用客户端 | ¥96/年 60GB/月起 | ✅ | ✅ | ⭐ · 暂停推荐 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/) | [进入](https://go.uukk.de/kexinyun) |
 | **69云** | 公网中转/中继 | 待核对 | ¥13.36/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/69yun) |
-| **SsrDog** | IPLC/IEPL专线 | 待核对 | ¥45/月 季付起 | ✅ | ❓ | ⭐⭐ · 风险观察 · 证据中 | - | [进入](https://go.uukk.de/ssrdog) |
+| **SsrDog** | IPLC/IEPL专线 | 待核对 | ¥45/月 季付起 | ❓ | ❓ | ⭐⭐ · 风险观察 · 证据中 | - | [进入](https://go.uukk.de/ssrdog) |
 | **Bywave** | IEPL页面口径 | 通用订阅 + 专用客户端 | ¥30/月 150GB起 | ❓ | ✅ | ⭐⭐ · 风险观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/bywave-airport-review/) | [进入](https://go.uukk.de/ByWave) |
 | **TNTCloud** | IPLC页面口径 | 专用客户端 | ¥20/月 110GB起 | ❓ | ❓ | ⭐ · 暂停推荐 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/tntcloud-airport-review/) | [进入](https://go.uukk.de/tnt) |
-| **龙猫云** | IPLC专线 | 专用客户端 | ¥15/月 100GB起 | ❓ | ❓ | ⭐⭐ · 证据有限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/longmaoyun-airport-review/) | [进入](https://go.uukk.de/longmaoyun) |
 | **拼好连** | BGP/IEPL口径 | 通用订阅 + 专用客户端 | ¥19.90/月 50GB起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [进入](https://go.uukk.de/runway) |
 
 
@@ -148,7 +147,7 @@ VPSKnow 上游机场数据、第三方 Logo/商标、机场名称与外部链接
 
 <p align="center">
   ⭐ 如果对你有帮助，请点亮 Star！<br>
-  📖 <a href="README.md">查看完整版（63机场详细评测）</a> | 🌐 <a href="https://www.vpsknow.com/airport-recommendations">VPSKnow 实时榜单</a>
+  📖 <a href="README.md">查看完整版（62机场详细评测）</a> | 🌐 <a href="https://www.vpsknow.com/airport-recommendations">VPSKnow 实时榜单</a>
 </p>
 
 **关键词：** `机场推荐` `VPN推荐` `科学上网` `梯子` `SS机场` `V2Ray` `Trojan` `IPLC专线` `流媒体解锁` `Netflix` `ChatGPT` `2026`

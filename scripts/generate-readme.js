@@ -13,7 +13,11 @@ import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import { appendLicenseAndDisclosure, LICENSE_ANCHOR } from './license-disclosure.js';
 
-import { recommendationRating, ratingReviewDate } from './airport-ratings.js';
+import { recommendationRating, ratingReview, ratingReviewDate } from './airport-ratings.js';
+
+const RISK_WATCH_ANCHOR = 'risk-watch';
+const DEFUNCT_ANCHOR = 'defunct-list';
+const RISK_WATCH_TOKEN = /暂停推荐|高危观察|风险观察|观察中|不要新购|连带观察|停续费观察|维持暂缓|完全不能用|谨慎新购|升级维护|^观察$|^观察[·・]/;
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -135,6 +139,143 @@ function getDefunctAirports(data) {
   return Array.isArray(data.defunct) ? data.defunct : [];
 }
 
+function isRiskWatchAirport(airport) {
+  const tokens = [...(airport.tags || []), ...(airport.features || [])];
+  return tokens.some(token => RISK_WATCH_TOKEN.test(String(token || '').trim()));
+}
+
+function riskWatchPriority(airport) {
+  const tokens = [...(airport.tags || []), ...(airport.features || [])].map(token => String(token || '').trim());
+  if (tokens.some(token => /高危观察|不要新购|完全不能用/.test(token))) return 0;
+  if (tokens.some(token => /暂停推荐|停续费观察|维持暂缓|升级维护/.test(token))) return 1;
+  if (tokens.some(token => token === '观察' || /风险观察|观察中|连带观察|观察[·・]|谨慎新购/.test(token))) return 2;
+  const review = ratingReview(airport);
+  if (review?.status === '暂停推荐') return 1;
+  if (review?.status === '观察中') return 2;
+  return 3;
+}
+
+function effectiveStars(airport) {
+  const review = ratingReview(airport);
+  if (!review || review.stars === null) return -1;
+  const stars = airport.isUnderMaintenance ? Math.min(review.stars, 2) : review.stars;
+  return Number.isInteger(stars) ? stars : -1;
+}
+
+/** 口碑优先：非风险 > 星级高 > 编辑精选 > 名称。风险条目在混排列表中一律置后。 */
+function compareByReputation(left, right) {
+  const leftRisk = Number(isRiskWatchAirport(left));
+  const rightRisk = Number(isRiskWatchAirport(right));
+  if (leftRisk !== rightRisk) return leftRisk - rightRisk;
+  const starDiff = effectiveStars(right) - effectiveStars(left);
+  if (starDiff) return starDiff;
+  const pickDiff = Number(Boolean(right.isEditorPick)) - Number(Boolean(left.isEditorPick));
+  if (pickDiff) return pickDiff;
+  return String(left.name || '').localeCompare(String(right.name || ''), 'zh-CN');
+}
+
+function sortByReputation(airports = []) {
+  return [...airports].sort(compareByReputation);
+}
+
+function getRiskWatchAirports(data) {
+  return getAllAirports(data)
+    .filter(isRiskWatchAirport)
+    .sort((left, right) => (
+      effectiveStars(right) - effectiveStars(left)
+      || riskWatchPriority(right) - riskWatchPriority(left)
+      || String(left.name).localeCompare(String(right.name), 'zh-CN')
+    ));
+}
+
+function getNormalIndexAirports(data) {
+  return sortByReputation(getAllAirports(data).filter(airport => !isRiskWatchAirport(airport)));
+}
+
+function riskWatchSummary(airport) {
+  const review = ratingReview(airport);
+  if (review?.reason) return review.reason;
+  if (airport.review?.verdict) return airport.review.verdict;
+  const description = String(airport.description || '').trim();
+  if (!description) return '暂无摘要';
+  return description.length > 80 ? `${description.slice(0, 80)}…` : description;
+}
+
+function appendIndexRow(lines, airport) {
+  const name = airport.isUnderMaintenance ? `${airport.name} ⚠️` : airport.name;
+  const streamOk = airport.tags?.some(t => /流媒体|解锁|原生|Netflix/i.test(t)) || airport.features?.some(f => /流媒体|解锁|原生|Netflix/i.test(f)) ? '✅' : '❓';
+  const chatGptOk = airport.tags?.some(t => /AI|ChatGPT|GPT/i.test(t)) || airport.features?.some(f => /AI|ChatGPT|GPT/i.test(f)) || airport.description?.includes('ChatGPT') ? '✅' : '❓';
+  const tags = (airport.tags || []).slice(0, 3).map(t => `\`${t}\``).join(' ');
+  const stars = recommendationRating(airport);
+  const link = airport.url ? `[直达](${airport.url})` : '-';
+  lines.push(`| **${name}** | ${airport.lineType || '-'} | ${airport.pricing || '-'} | 流媒体 ${streamOk} · ChatGPT ${chatGptOk} | ${tags} | ${stars} | ${reviewLink(airport)} | ${link} |`);
+}
+
+function generateRiskWatchSection(data) {
+  const riskAirports = getRiskWatchAirports(data);
+  const lines = [
+    `<a id="${RISK_WATCH_ANCHOR}"></a>`,
+    '',
+    '## ⚠️ 风险观察与暂停推荐',
+    '',
+    '> 从完整索引拆出的独立风险区。条目仍可能保留官网入口供核对，**不等于推荐购买**；观察记录也不能直接写成已确认跑路。恢复需人工复查订阅、节点和售后，不会因官网可访问自动回正。',
+    '',
+  ];
+  if (!riskAirports.length) {
+    lines.push('当前同步数据没有进入风险观察或暂停推荐的服务商。');
+    lines.push('');
+    lines.push('---');
+    lines.push('');
+    return lines;
+  }
+  lines.push(`当前 ${riskAirports.length} 家：本区已后置；区内仍按相对口碑（星级）优先，同星级再按风险轻重排列。观察记录不等于已确认跑路。`);
+  lines.push('');
+  lines.push('| 机场 | 推荐度 | 风险摘要 | 测评 | 官网 |');
+  lines.push('|---|---|---|---|---|');
+  for (const airport of riskAirports) {
+    const link = airport.url ? `[直达](${airport.url})` : '-';
+    lines.push(`| **${markdownCell(airport.name)}** | ${recommendationRating(airport)} | ${markdownCell(riskWatchSummary(airport))} | ${reviewLink(airport)} | ${link} |`);
+  }
+  lines.push('');
+  lines.push('---');
+  lines.push('');
+  return lines;
+}
+
+function generateDefunctSection(data, { detailed = true } = {}) {
+  const defunctAirports = getDefunctAirports(data);
+  const lines = [
+    `<a id="${DEFUNCT_ANCHOR}"></a>`,
+    '',
+    '## ⛔ 下架与跑路记录',
+    '',
+    '> 来自 VPSKnow 同步的正式 `defunct` 名单。已确认跑路、停止导流或明确不再推荐的服务商列在这里；**不要再充值续费**。完整说明与自查建议见 [风险控制指南](docs/blacklist.md)。',
+    '',
+  ];
+  if (!defunctAirports.length) {
+    lines.push('当前同步数据未标记正式下架服务商。');
+    lines.push('');
+    lines.push('---');
+    lines.push('');
+    return lines;
+  }
+  if (detailed) {
+    lines.push('| 名称 | 下架时间 | 线路类型 | 原价 | 原因 |');
+    lines.push('|---|---|---|---|---|');
+    for (const item of defunctAirports) {
+      lines.push(`| **${markdownCell(item.name)}** | ${markdownCell(item.defunctDate)} | ${markdownCell(item.lineType)} | ${markdownCell(item.pricingWas)} | ${markdownCell(item.note)} |`);
+    }
+  } else {
+    lines.push(defunctAirports.map(item => `**${item.name}**（${item.defunctDate || '日期待核'}）`).join(' · '));
+    lines.push('');
+    lines.push(`详情见 [docs/blacklist.md](docs/blacklist.md)。`);
+  }
+  lines.push('');
+  lines.push('---');
+  lines.push('');
+  return lines;
+}
+
 const ACCESS_TYPE_LABELS = {
   universal: '通用订阅',
   dedicated: '专用客户端',
@@ -173,7 +314,9 @@ function generateQuickSelectionGuide(data, detailPath = '') {
     '|---------|---------|---------|---------|---------|',
   ];
   for (const group of groups) {
-    const airports = (group.airports || []).filter(a => !a.isUnderMaintenance).slice(0, group.count);
+    const airports = sortByReputation(group.airports || [])
+      .filter(a => !a.isUnderMaintenance && !isRiskWatchAirport(a))
+      .slice(0, group.count);
     if (!airports.length) continue;
     const prices = airports.map(a => `${markdownCell(a.name)}：${markdownCell(a.pricing || '见详情')}`).join('<br>');
     const names = airports.map(a => markdownCell(a.name)).join('<br>');
@@ -218,15 +361,19 @@ function reviewLink(airport, label = '测评') {
   return airport.review?.url ? `[${label}](${airport.review.url})` : '-';
 }
 
-// 已测评机场索引：有 VPSKnow 测评的机场按测评更新日期倒序，方便先看结论再选。
+// 已测评机场索引：后置于推荐正文；口碑（星级）优先，风险观察条目排在表尾。
 function generateReviewIndex(data) {
   const reviewed = getAllAirports(data).filter(a => a.review?.url);
   if (!reviewed.length) return [];
-  const sorted = [...reviewed].sort((a, b) => String(b.review.updated || '').localeCompare(String(a.review.updated || '')));
+  const sorted = [...reviewed].sort((left, right) => {
+    const reputation = compareByReputation(left, right);
+    if (reputation) return reputation;
+    return String(right.review?.updated || '').localeCompare(String(left.review?.updated || ''));
+  });
   const lines = [
     '## 📝 已测评机场索引',
     '',
-    `> 收录 ${getAllAirports(data).length} 家中已有 ${reviewed.length} 家完成 VPSKnow 实测并发布测评（随每日同步更新）。先看测评结论与注意事项，再决定是否购买；未测评不等于不推荐，只是暂无实测记录。`,
+    `> 收录 ${getAllAirports(data).length} 家中已有 ${reviewed.length} 家完成 VPSKnow 实测并发布测评（随每日同步更新）。本表后置展示，并按口碑星级优先；风险观察条目排在表尾。未测评不等于不推荐，只是暂无实测记录。`,
     '',
     '| 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |',
     '|---|---|---|---|---|---|',
@@ -239,6 +386,25 @@ function generateReviewIndex(data) {
   lines.push('---');
   lines.push('');
   return lines;
+}
+
+function generateRiskFeedbackEntry() {
+  return [
+    '## 🛡️ 风险反馈入口',
+    '',
+    '遇到具体节点、订阅或客户端故障，请提交 [🛠️ 机场问题 / 故障反馈](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)；官网失联、退款失败或疑似停止运营，请提交 [🚨 疑似跑路 / 下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)。一次超时不等于跑路，未核实的 Issue 不代表项目结论。',
+    '',
+    '- [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)',
+    '- [提交疑似跑路/下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)',
+    '- [查看风险反馈 Issue](https://github.com/everett7623/airport-recommendations-2026/issues?q=is%3Aissue+label%3A%22%E2%9A%A0%EF%B8%8F+%E9%A3%8E%E9%99%A9%E5%8F%8D%E9%A6%88%22)',
+    `- [查看风险观察区](#${RISK_WATCH_ANCHOR})`,
+    `- [查看下架与跑路记录](#${DEFUNCT_ANCHOR})`,
+    '- [查看已核实下架名单](docs/blacklist.md)',
+    '- [查看评分与证据规则](docs/methodology.md)',
+    '',
+    '---',
+    '',
+  ];
 }
 
 // ─── Data Loading ────────────────────────────────────────────────────────────
@@ -286,7 +452,7 @@ function generateFullReadme(data) {
   lines.push('---');
   lines.push('');
 
-  // TOC
+  // TOC — 推荐正文在前；已测评、风险观察、下架与反馈入口后置。
   lines.push('## 📋 目录导航');
   lines.push('');
   lines.push('- [📢 最新活动与公告](#-最新活动与公告)');
@@ -297,27 +463,20 @@ function generateFullReadme(data) {
   }
   if (data.no_aff?.length) lines.push(`- [🔗 无AFF / 纯净推荐](#${NO_AFF_ANCHOR})`);
   lines.push('- [📊 完整服务商索引](#-完整服务商索引)');
+  lines.push('- [📝 已测评机场索引](#-已测评机场索引)');
+  lines.push(`- [⚠️ 风险观察与暂停推荐](#${RISK_WATCH_ANCHOR})`);
+  lines.push(`- [⛔ 下架与跑路记录](#${DEFUNCT_ANCHOR})`);
+  lines.push('- [🛡️ 风险反馈入口](#-风险反馈入口)');
   lines.push('- [📚 使用教程](#-使用教程)');
   lines.push('- [❓ 常见问题](#-常见问题)');
   lines.push(`- [📄 许可与利益披露](#${LICENSE_ANCHOR})`);
   lines.push('- [⚠️ 免责声明](#disclaimer)');
-  lines.push('- [🛡️ 风险反馈与下架记录](#-风险反馈与下架记录)');
   lines.push('');
   lines.push('---');
   lines.push('');
 
-  // Risk warning
-  lines.push('> ⚠️ **风险提示：** 机场行业存在停服/跑路风险，建议**优先月付**，避免大额年付。同时备用 2–3 个机场互为容灾。详见 [免责声明](#disclaimer) 与 [风险控制指南](docs/blacklist.md)。');
-  lines.push('');
-  lines.push('## 🛡️ 风险反馈与下架记录');
-  lines.push('');
-  lines.push('遇到具体节点、订阅或客户端故障，请提交 [🛠️ 机场问题 / 故障反馈](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)；官网失联、退款失败或疑似停止运营，请提交 [🚨 疑似跑路 / 下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)。一次超时不等于跑路，未核实的 Issue 不代表项目结论。');
-  lines.push('');
-  lines.push('- [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)');
-  lines.push('- [提交疑似跑路/下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)');
-  lines.push('- [查看风险反馈 Issue](https://github.com/everett7623/airport-recommendations-2026/issues?q=is%3Aissue+label%3A%22%E2%9A%A0%EF%B8%8F+%E9%A3%8E%E9%99%A9%E5%8F%8D%E9%A6%88%22)');
-  lines.push('- [查看已核实下架名单](docs/blacklist.md)');
-  lines.push('- [查看评分与证据规则](docs/methodology.md)');
+  // Keep only a short tip up front; detailed risk entry is deferred.
+  lines.push('> ⚠️ **风险提示：** 机场行业存在停服/跑路风险，建议**优先月付**，避免大额年付。同时备用 2–3 个机场互为容灾。详见后置的 [风险观察](#' + RISK_WATCH_ANCHOR + ')、[下架记录](#' + DEFUNCT_ANCHOR + ') 与 [风险控制指南](docs/blacklist.md)。');
   lines.push('');
   lines.push('---');
   lines.push('');
@@ -389,8 +548,6 @@ function generateFullReadme(data) {
   lines.push('---');
   lines.push('');
 
-  lines.push(...generateReviewIndex(data));
-
   // Per-category detailed sections
   for (const [key, cat] of Object.entries(cats)) {
     lines.push(`<a id="${categoryAnchor(key)}"></a>`);
@@ -400,7 +557,7 @@ function generateFullReadme(data) {
     lines.push(`**${cat.description}**`);
     lines.push('');
 
-    [...cat.airports].sort((a, b) => Number(b.isEditorPick) - Number(a.isEditorPick)).forEach((a, i) => {
+    sortByReputation(cat.airports).forEach((a, i) => {
       const badges = [];
       if (a.isNew) badges.push('🆕');
       if (a.isEditorPick) badges.push('🏆');
@@ -439,7 +596,7 @@ function generateFullReadme(data) {
     lines.push('> 以下机场均为独立收录，点击链接**不含任何返利代码**，适合关注隐私或希望自行评估的用户。');
     lines.push('');
 
-    for (const a of data.no_aff) {
+    for (const a of sortByReputation(data.no_aff)) {
       lines.push(`### ${a.name}`);
       lines.push('');
       lines.push(...generateAirportDetails(a));
@@ -449,31 +606,25 @@ function generateFullReadme(data) {
     }
   }
 
-  // Full index table
+  // Full index + deferred review / risk / defunct blocks.
+  const normalIndexAirports = getNormalIndexAirports(data);
+  const riskWatchAirports = getRiskWatchAirports(data);
   lines.push('## 📊 完整服务商索引');
   lines.push(`> 星级复核：${ratingReviewDate}；公开证据评分，非本次节点实测。无AFF不加分。逐家理由与来源见 [评分复核](docs/ratings-review.md)。`);
   lines.push('');
-  lines.push('**按表格快速筛选所有机场，支持 Ctrl+F 页面精准搜索**');
+  lines.push(`**正常收录 ${normalIndexAirports.length} 家，按口碑星级优先排列。** 已测评索引、风险观察 ${riskWatchAirports.length} 家与正式下架 ${defunctAirports.length} 家已后置到下方独立板块，支持 Ctrl+F 页面搜索。`);
   lines.push('');
   lines.push('| 机场名称 | 线路类型 | 最低价格 | 流媒体 / ChatGPT | 核心特色 | 推荐度 | 测评 | 官网 |');
   lines.push('|---|---|---|---|---|---|---|---|');
-
-  const indexAirports = getAllAirports(data);
-
-  for (const a of indexAirports) {
-    const name = a.isUnderMaintenance ? `${a.name} ⚠️` : a.name;
-    const streamOk = a.tags?.some(t => /流媒体|解锁|原生|Netflix/i.test(t)) || a.features?.some(f => /流媒体|解锁|原生|Netflix/i.test(f)) ? '✅' : '❓';
-    const chatGptOk = a.tags?.some(t => /AI|ChatGPT|GPT/i.test(t)) || a.features?.some(f => /AI|ChatGPT|GPT/i.test(f)) || a.description?.includes('ChatGPT') ? '✅' : '❓';
-    const tags = (a.tags || []).slice(0, 3).map(t => `\`${t}\``).join(' ');
-    const stars = recommendationRating(a);
-    const link = a.url ? `[直达](${a.url})` : '-';
-
-    lines.push(`| **${name}** | ${a.lineType || '-'} | ${a.pricing || '-'} | 流媒体 ${streamOk} · ChatGPT ${chatGptOk} | ${tags} | ${stars} | ${reviewLink(a)} | ${link} |`);
-  }
+  for (const airport of normalIndexAirports) appendIndexRow(lines, airport);
 
   lines.push('');
   lines.push('---');
   lines.push('');
+  lines.push(...generateReviewIndex(data));
+  lines.push(...generateRiskWatchSection(data));
+  lines.push(...generateDefunctSection(data, { detailed: true }));
+  lines.push(...generateRiskFeedbackEntry());
 
   // Client download section
   lines.push('## 📚 使用教程');
@@ -498,11 +649,12 @@ function generateFullReadme(data) {
   // FAQ section
   lines.push('## ❓ 常见问题');
   lines.push('');
-  const freeTrialNames = listNames(cats.free_trial?.airports, 2, '免费试用区机场');
-  const budgetNames = listNames(cats.budget?.airports, 2, '入门经济型机场');
-  const balancedNames = listNames(cats.balanced?.airports, 2, '性价比均衡机场');
-  const premiumNames = listNames(cats.premium?.airports, 3, '高端专线机场');
-  const payAsYouGoNames = listNames(cats.payAsYouGo?.airports, 2, '按量计费机场');
+  const faqPool = (airports = []) => sortByReputation(airports).filter(a => !isRiskWatchAirport(a));
+  const freeTrialNames = listNames(faqPool(cats.free_trial?.airports), 2, '免费试用区机场');
+  const budgetNames = listNames(faqPool(cats.budget?.airports), 2, '入门经济型机场');
+  const balancedNames = listNames(faqPool(cats.balanced?.airports), 2, '性价比均衡机场');
+  const premiumNames = listNames(faqPool(cats.premium?.airports), 3, '高端专线机场');
+  const payAsYouGoNames = listNames(faqPool(cats.payAsYouGo?.airports), 2, '按量计费机场');
   const faqs = [
     ['Q1: 如何选择适合自己的机场？', `根据使用场景选择：新手先试用${freeTrialNames}；预算有限选${budgetNames}；日常主力选${balancedNames}；商务办公选${premiumNames}；轻度使用或备用选${payAsYouGoNames}。`],
     ['Q2: IPLC/IEPL 专线是什么？', 'IPLC/IEPL 是线路服务术语，机场标签不能单独证明端到端专线或性能保障；BGP 是路由协议。实际稳定性和速度应在自己的网络与时间段验证，详见 FAQ。'],
@@ -592,11 +744,10 @@ function generateSimpleReadme(data) {
   lines.push('>');
   lines.push(`> 📖 **完整版（${allAirports.length} 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)`);
   lines.push('>');
-  lines.push(`> 🔄 **数据同步：** ${data.version || '未知日期'} 已同步 VPSKnow，当前收录 ${allAirports.length} 个推荐条目。`);
-  lines.push('> 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) · [查看已核实下架名单](docs/blacklist.md)');
-  if (defunctAirports.length) {
-    lines.push(`> ⛔ **下架记录：** ${defunctAirports.map(d => d.name).join('、')}（详见 [风险控制指南](docs/blacklist.md)）。`);
-  }
+  const riskWatchAirports = getRiskWatchAirports(data);
+  const normalIndexAirports = getNormalIndexAirports(data);
+  lines.push(`> 🔄 **数据同步：** ${data.version || '未知日期'} 已同步 VPSKnow，当前正常收录 ${normalIndexAirports.length} 家；风险观察 ${riskWatchAirports.length} 家；正式下架 ${defunctAirports.length} 家。`);
+  lines.push(`> 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) · [风险观察](#${RISK_WATCH_ANCHOR}) · [下架记录](#${DEFUNCT_ANCHOR}) · [完整名单](docs/blacklist.md)`);
   lines.push('');
   lines.push('---');
   lines.push('');
@@ -612,7 +763,7 @@ function generateSimpleReadme(data) {
   lines.push('');
   lines.push('| 机场 | 线路 | 接入方式 | 价格 | 一句话总结 | 直达 |');
   lines.push('| --- | --- | --- | --- | --- | --- |');
-  const picks = getAllAirports(data).filter(a => a.isEditorPick);
+  const picks = sortByReputation(getAllAirports(data).filter(a => a.isEditorPick && !isRiskWatchAirport(a)));
   for (const a of picks) {
     const shortDesc = (a.description || '').slice(0, 40);
     const link = a.url ? `[官网](${a.url})` : '-';
@@ -622,13 +773,15 @@ function generateSimpleReadme(data) {
   lines.push('---');
   lines.push('');
 
-  // Full index
+  // Full index — risk-watch airports move to the dedicated section below.
   lines.push('## 📊 完整索引（Ctrl+F 搜索）');
   lines.push(`> 星级复核：${ratingReviewDate}；公开证据评分，非本次节点实测。逐家理由见 [评分复核](docs/ratings-review.md)。`);
   lines.push('');
+  lines.push(`正常收录 ${normalIndexAirports.length} 家，按口碑星级优先；风险观察与下架名单后置。`);
+  lines.push('');
   lines.push('| 机场名称 | 线路类型 | 接入方式 | 最低价格 | 流媒体 | ChatGPT | 推荐度 | 测评 | 直达 |');
   lines.push('|---------|---------|---------|---------|-------|---------|-------|------|------|');
-  for (const a of [...allAirports].sort((a, b) => Number(b.isEditorPick) - Number(a.isEditorPick))) {
+  for (const a of normalIndexAirports) {
     const name = a.isUnderMaintenance ? `${a.name} ⚠️` : a.name;
     const streamOk = a.tags?.some(t => /流媒体|解锁|原生|Netflix/i.test(t)) || a.features?.some(f => /流媒体|解锁|原生|Netflix/i.test(f)) ? '✅' : '❓';
     const chatOk = a.tags?.some(t => /AI|ChatGPT|GPT/i.test(t)) || a.features?.some(f => /AI|ChatGPT|GPT/i.test(f)) || a.description?.includes('ChatGPT') ? '✅' : '❓';
@@ -639,7 +792,7 @@ function generateSimpleReadme(data) {
   lines.push('');
 
   // Maintenance warnings
-  const maintAirports = allAirports.filter(a => a.isUnderMaintenance);
+  const maintAirports = normalIndexAirports.filter(a => a.isUnderMaintenance);
   if (maintAirports.length) {
     const warnings = maintAirports.map(a => `${a.name} 部分节点维护中`).join('；');
     lines.push(`> ⚠️ **注意：** ${warnings}。详见 [完整 README](README.md)。`);
@@ -647,6 +800,8 @@ function generateSimpleReadme(data) {
   lines.push('');
   lines.push('---');
   lines.push('');
+  lines.push(...generateRiskWatchSection(data));
+  lines.push(...generateDefunctSection(data, { detailed: false }));
 
   // Clients
   lines.push('## 📚 客户端与教程');
@@ -708,6 +863,7 @@ function generateBlacklist(data) {
   lines.push('> **说明：**');
   lines.push('> 本页面用于记录 VPSKnow 当前同步数据中标记为 `defunct` 的服务商。');
   lines.push('> 机场行业变化快，部分服务商可能因停止运营、长期不可用、口碑下降等原因被移出榜单。');
+  lines.push('> README 另有独立的 [下架与跑路记录](../README.md#defunct-list)；仍在观察、尚未写入本名单的条目见 [风险观察与暂停推荐](../README.md#risk-watch)。');
   lines.push('>');
   lines.push('> ⚠️ 本页面不构成任何法律意义上的指控，仅为公开信息整理与用户风险提示。');
   lines.push('');

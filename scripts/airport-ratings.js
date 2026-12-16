@@ -3,8 +3,12 @@ import { readFileSync } from 'fs';
 const audit = JSON.parse(readFileSync(new URL('../data/ratings.json', import.meta.url), 'utf8'));
 export const ratingReviewDate = audit.reviewedAt;
 
+export function ratingReview(airport) {
+  return audit.airports[airport.name] || null;
+}
+
 export function recommendationRating(airport) {
-  const review = audit.airports[airport.name];
+  const review = ratingReview(airport);
   if (!review) return '待评（新收录）';
   if (review.stars === null && review.status === '待评') return '待评 · 证据低';
   if (!['高', '中', '低'].includes(review.confidence)) throw new Error(`Invalid confidence: ${airport.name}`);

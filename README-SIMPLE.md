@@ -59,7 +59,6 @@
 | **Fastlink** | BGP/IPLC页面口径 | 专用客户端 | ¥20/月起 | ❓ | ❓ | ⭐⭐⭐ · 恢复观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/fastlink-airport-review/) | [进入](https://go.uukk.de/fastlink) |
 | **极速Cloud** | CN2 GIA/AS9929/CMIN2 | 通用订阅 | ¥15/月起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/) | [进入](https://go.uukk.de/jscloud) |
 | **Nice加速专线机场** | 南北双通道专线 | 通用订阅 + 专用客户端 | ¥15/月 50GB起 | ✅ | ✅ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/nicecc-airport-review/) | [进入](https://go.uukk.de/nicecc) |
-| **极连云** | IPLC/IEPL专线 | 专用客户端 | ¥14.4/月起 | ✅ | ✅ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/jly) |
 | **TAG** | 线路架构待验证 | 通用订阅 + 专用客户端 | ¥114/月 500GB | ❓ | ❓ | ⭐⭐⭐⭐ · 优先短测 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/tag-airport-review/) | [进入](https://go.uukk.de/tag) |
 | **MESL** | IEPL专线 | 通用订阅 + 专用客户端 | ¥50/月起 | ✅ | ✅ | ⭐⭐⭐⭐ · 升级待核 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [进入](https://go.uukk.de/mesl) |
 | **ImmTelecom** | IEPL/IPLC专线 | 通用订阅 | ¥72.45/月起 | ✅ | ✅ | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [进入](https://go.uukk.de/immtele) |
@@ -82,6 +81,7 @@
 | **宇宙云** | IEPL页面口径 | 专用客户端 | ¥12.5/月起（年付¥96/年） | ❓ | ❓ | ⭐ · 暂停推荐 · 证据中 | - | [进入](https://go.uukk.de/yuzhoucloud) |
 | **全球云** | IPLC/IEPL页面口径 | 专用客户端 | ¥20/月起（年付¥99起） | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/globalyun) |
 | **光速云** | IPLC页面口径 | 专用客户端 | ¥25/月168GB；年付¥99 | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/guangsu-airport-review/) | [进入](https://go.uukk.de/lightspeed) |
+| **极连云** | 线路待实际验证 | 专用客户端 | 当前套餐待复核 | ❓ | ❓ | ⭐⭐ · 争议待核 · 证据低 | - | [进入](https://go.uukk.de/jly) |
 | **瞬云** | ANYCAST页面口径 | 通用订阅 + 专用客户端 | ¥18/月150GB；¥99/年59GB/月 | ❓ | ✅ | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/shunyun-airport-review/) | [进入](https://go.uukk.de/sy) |
 | **边缘节点** | IPLC页面口径 | 专用客户端 | ¥15/月50GB；¥98/年45GB/月 | ❓ | ❓ | 待评（新收录） | [测评](https://www.vpsknow.com/reviews/airports/edgenova-airport-review/) | [进入](https://go.uukk.de/edgenova) |
 | **U1S1** | 中转专线 | 专用客户端 | ¥18.8/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/u1s1) |

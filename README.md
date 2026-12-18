@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-16 更新
+### 2026-12-18 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** 极连云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 榴莲云、环球梯、闪电鼠 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-16；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-18；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -110,16 +110,16 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **榴莲云** | 观察，暂停推荐 | 观察，入口可达、恢复与双倍补偿未核实，暂停推荐（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
+| **闪电鼠** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，入口前端可达、服务恢复未核实，停续费观察（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [直达](https://go.uukk.de/shandianshu) |
+| **环球梯** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，入口前端可达、服务恢复未核实，停续费观察（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/) | [直达](https://go.uukk.de/huanqiuti) |
 | **无忧链接** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/wuyoulink-airport-review/) | [直达](https://go.uukk.de/wylj) |
 | **唯兔云** | 观察，暂停推荐 | 观察（维持暂缓，多条不可用与不退费投诉，不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/weituyun-airport-review/) | [直达](https://go.uukk.de/wty) |
 | **光速云** | 高危观察，暂停推荐 | 高危观察，疑似挂站收款，暂停新购与续费 | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/guangsu-airport-review/) | [直达](https://go.uukk.de/lightspeed) |
 | **边缘节点** | 观察，暂停推荐 | 观察（频发全失效单源反馈未核实，不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/edgenova-airport-review/) | [直达](https://go.uukk.de/edgenova) |
 | **灵猫网络** | 连带观察，暂停推荐 | 暂未见跑路证据（面板/API正常，同簇连带暂停推荐） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/lingmao-network-airport-review/) | [直达](https://go.uukk.de/lmwl) |
 | **微风网络** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/weifeng-network-airport-review/) | [直达](https://go.uukk.de/wfwl) |
-| **榴莲云** | 观察，暂停推荐 | 观察（12-15 公告升级暂停、预计 12-17 恢复，不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
-| **闪电鼠** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，接口异常停续费观察（未满72h不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [直达](https://go.uukk.de/shandianshu) |
 | **神行加速** | 连带观察，暂停推荐 | 暂未见跑路证据（面板在售/短链正常，同簇连带暂停推荐） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/shenxingjiasu-airport-review/) | [直达](https://go.uukk.de/shenxingjiasu) |
-| **环球梯** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，公开 API 502，停续费观察（未满72h不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/) | [直达](https://go.uukk.de/huanqiuti) |
 | **飞猫云** | 观察，暂停推荐 | 观察（充值不到账单源反馈未核实，不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/feimaoyun-airport-review/) | [直达](https://go.uukk.de/flyingcat) |
 | **百变小樱** | 双时段实测 | 主力 IEPL 昼夜速度与香港家宽 A01 验纯可用，先月付短周期验证；全量高峰收缩、常规机房高风控与 1.5x–2x 倍率需留意 | 2026-12-14 | [看测评](https://www.vpsknow.com/reviews/airports/baibianxiaoying-airport-review/) | [直达](https://go.uukk.de/bbxy) |
 | **秒秒云** | 首轮实测 | 首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查 | 2026-12-13 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
@@ -724,7 +724,7 @@
 | **星岛梦** | IEPL/IPLC+BGP页面口径 | ¥25/月 150GB起（年付¥96/60GB） | 流媒体 ✅ · ChatGPT ❓ | `专用客户端` `流媒体首轮可用` `不主推` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **灵猫网络** | IPLC页面口径 | ¥85/年 45GB起 | 流媒体 ❓ · ChatGPT ❓ | `暂未见跑路证据` `连带观察` `暂停推荐` | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/lingmao-network-airport-review/) | [直达](https://go.uukk.de/lmwl) |
 | **微风网络** | IPLC页面口径 | ¥137/年 100GB起 | 流媒体 ❓ · ChatGPT ❓ | `高危观察` `暂停推荐` `不要新购` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/weifeng-network-airport-review/) | [直达](https://go.uukk.de/wfwl) |
-| **榴莲云** | IEPL页面口径 | ¥8/月 60GB | 流媒体 ❓ · ChatGPT ❓ | `观察` `升级维护` `12-17验证` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
+| **榴莲云** | IEPL页面口径 | ¥8/月 60GB | 流媒体 ❓ · ChatGPT ❓ | `观察` `恢复未核实` `停续费` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
 | **九云** | 海外中转 | ¥6/月 150GB起 | 流媒体 ✅ · ChatGPT ✅ | `总榜收录` `低价月付` `AI页面可访问` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
 | **闪电鼠** | IPLC页面口径 | ¥22/月 120GB起 | 流媒体 ❓ · ChatGPT ❓ | `观察·高危倾向` `接口异常` `停续费观察` | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [直达](https://go.uukk.de/shandianshu) |
 | **神行加速** | IPLC/IEPL页面口径 | ¥23/月 120GB起 | 流媒体 ❓ · ChatGPT ❓ | `暂未见跑路证据` `连带观察` `暂停推荐` | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shenxingjiasu-airport-review/) | [直达](https://go.uukk.de/shenxingjiasu) |

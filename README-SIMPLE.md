@@ -53,7 +53,6 @@
 | **熊猫cloud** | VLESS节点 | 通用订阅 | ¥8试用；¥7/月50GB | ❓ | ❓ | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/cailuyun-airport-review/) | [进入](https://go.uukk.de/cly) |
 | **锦云** | Vless节点 | 通用订阅 | ¥6/月 50GB起（8折后 ¥4.8） | ✅ | ✅ | ⭐⭐ · 争议待核 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [进入](https://go.uukk.de/jinyun) |
 | **鲤云** | VLESS节点 | 通用订阅 | ¥7/月 50GB起 | ✅ | ✅ | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liyun-airport-review/) | [进入](https://go.uukk.de/liyun) |
-| **速界** | 页面标注全 IPLC | 专用客户端 | ¥15/月起 / ¥90/年起（折前） | ❓ | ❓ | ⭐⭐ · 线路差异 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [进入](https://go.uukk.de/speedworld) |
 | **秒秒云** | 海外中转 | 通用订阅 | ¥6/月 128G起（三档 ¥6/¥9/¥16） | ❓ | ✅ | 待评 · 证据低 | [测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [进入](https://go.uukk.de/miaomiaoyun) |
 | **山水云** | VLESS/通用订阅 | 通用订阅 | ¥12/月 100GB起（年付¥77起） | ❓ | ✅ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/) | [进入](https://go.uukk.de/shanshuiyun) |
 | **Fastlink** | BGP/IPLC页面口径 | 专用客户端 | ¥20/月起 | ❓ | ❓ | ⭐⭐⭐ · 恢复观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/fastlink-airport-review/) | [进入](https://go.uukk.de/fastlink) |
@@ -90,7 +89,8 @@
 | **Nexitally** | 高端专线 | 通用订阅 + 专用客户端 | ¥74.55/月起 | ✅ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/naiixi) |
 | **寰宇云** | 线路待重新核对 | 待核对 | 当前套餐待复核 | ❓ | ❓ | ⭐⭐ · 运营待核 · 证据中 | - | [进入](https://go.uukk.de/huanyuyunvip) |
 | **YToo** | 多线国际加速 | 待核对 | ¥98/年起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/ytoo) |
-| **星岛梦** | IEPL/IPLC+BGP页面口径 | 专用客户端 | ¥25/月 150GB起（年付¥96/60GB） | ✅ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [进入](https://go.uukk.de/stardream) |
+| **星岛梦** | IEPL/IPLC+BGP页面口径 | 专用客户端 | ¥25/月 150GB起（年付¥96/60GB） | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [进入](https://go.uukk.de/stardream) |
+| **速界** | 页面标注全 IPLC | 专用客户端 | ¥15/月起 / ¥90/年起（折前） | ❓ | ❓ | ⭐⭐ · 线路差异 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [进入](https://go.uukk.de/speedworld) |
 | **灵猫网络** | IPLC页面口径 | 专用客户端 | ¥85/年 45GB起 | ❓ | ❓ | ⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/lingmao-network-airport-review/) | [进入](https://go.uukk.de/lmwl) |
 | **微风网络** | IPLC页面口径 | 专用客户端 | ¥137/年 100GB起 | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/weifeng-network-airport-review/) | [进入](https://go.uukk.de/wfwl) |
 | **榴莲云** | IEPL页面口径 | 专用客户端 | ¥8/月 60GB | ❓ | ❓ | ⭐⭐ · 体验受限 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [进入](https://go.uukk.de/liulianyun) |
@@ -102,7 +102,7 @@
 | **飞猫云** | IPLC/BGP-IEPL页面口径 | 专用客户端 | ¥8/月 50GB起 | ❓ | ❓ | ⭐⭐⭐ · 恢复观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/feimaoyun-airport-review/) | [进入](https://go.uukk.de/flyingcat) |
 | **FlowerCloud** | BGP/IEPL专线 | 待核对 | ¥39/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/flowercloud) |
 | **影子** | 海外公有云中转 | 通用订阅 + 专用客户端 | ¥18.80/月 150GB起 | ✅ | ✅ | ⭐⭐ · 节点差异 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [进入](https://go.uukk.de/yingzi) |
-| **可信云** | IPLC/IEPL专线 | 专用客户端 | ¥96/年 60GB/月起 | ✅ | ✅ | ⭐ · 暂停推荐 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/) | [进入](https://go.uukk.de/kexinyun) |
+| **可信云** | IPLC/IEPL专线 | 专用客户端 | ¥96/年 60GB/月起 | ❓ | ❓ | ⭐ · 暂停推荐 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/) | [进入](https://go.uukk.de/kexinyun) |
 | **69云** | 公网中转/中继 | 待核对 | ¥13.36/月起 | ❓ | ❓ | 待评 · 证据低 | - | [进入](https://go.uukk.de/69yun) |
 | **SsrDog** | IPLC/IEPL专线 | 待核对 | ¥45/月 季付起 | ❓ | ❓ | ⭐⭐ · 风险观察 · 证据中 | - | [进入](https://go.uukk.de/ssrdog) |
 | **Bywave** | IEPL页面口径 | 通用订阅 + 专用客户端 | ¥30/月 150GB起 | ❓ | ✅ | ⭐⭐ · 风险观察 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/bywave-airport-review/) | [进入](https://go.uukk.de/ByWave) |

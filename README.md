@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-18 更新
+### 2026-12-21 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** 可信云、星岛梦、百变小樱、速界 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 轻语机场 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-18；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-21；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -110,6 +110,7 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **轻语机场** | 复测已更新 | 入门月付谨慎推荐（已补复测） | 2026-12-20 | [看测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 | **星岛梦** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **速界** | 观察，暂停推荐 | 观察，暂停新购与续费（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [直达](https://go.uukk.de/speedworld) |
 | **榴莲云** | 观察，暂停推荐 | 观察，入口可达、恢复与双倍补偿未核实，暂停推荐（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
@@ -153,7 +154,6 @@
 | **COCODUCK VPN** | 首轮实测 | 短周期观察候选 | 2026-08-04 | [看测评](https://www.vpsknow.com/reviews/airports/cocoduck-vpn-review/) | [直达](https://go.uukk.de/cocoduck) |
 | **ImmTelecom** | 首轮实测 | 高端主力候选，短周期谨慎推荐 | 2026-07-14 | [看测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [直达](https://go.uukk.de/immtele) |
 | **网际快车** | 首轮实测 | 按量备用谨慎推荐 | 2026-06-27 | [看测评](https://www.vpsknow.com/reviews/airports/wangji-express-airport-review/) | [直达](https://go.uukk.de/wjkc) |
-| **轻语机场** | 首轮实测 | 入门月付谨慎推荐 | 2026-06-25 | [看测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 
 ---
 
@@ -245,7 +245,7 @@
 | **优惠** | 未提供 |
 | **特点** | Emby影音权益，¥10/月起，AnyTLS/IEPL，4K/AI首轮可用 |
 | **推荐** | ⭐⭐⭐⭐ · 短期候选 · 证据中 |
-| **测评** | [轻语机场测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/)（首轮实测 · 更新 2026-06-25） |
+| **测评** | [轻语机场测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/)（复测已更新 · 更新 2026-12-20） |
 
 **简介：** 轻语机场已补首轮测评，¥10/月起，并提供 Emby 影音权益；具体开通方式、片库和套餐范围需在下单前核对。截图显示 28 个节点，主打 AnyTLS / Shadowsocks、专线 IEPL 和中转线路。YouTube 4K、ChatGPT、Claude、Gemini、Netflix 等首轮可用，但 BAGE CLOUD 机房 IP 风险中等，建议先月付验证晚高峰。
 

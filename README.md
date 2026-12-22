@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-21 更新
+### 2026-12-22 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** 轻语机场 的资料、分类或运营状态已更新。
+- 🔄 **调整：** U1S1、光年梯、光速云、全球云、唯兔云、喵喵网络、宇宙云、微风网络、快狸、无忧链接、灵猫网络、神行加速、边缘节点、飞猫云 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-21；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-22；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -110,6 +110,7 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **喵喵网络** | 复测已更新 | 入门备用谨慎推荐（已补复测） | 2026-12-21 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
 | **轻语机场** | 复测已更新 | 入门月付谨慎推荐（已补复测） | 2026-12-20 | [看测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 | **星岛梦** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **速界** | 观察，暂停推荐 | 观察，暂停新购与续费（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [直达](https://go.uukk.de/speedworld) |
@@ -138,7 +139,6 @@
 | **顺畅网络** | 首轮实测 | 低价备用，先月付 | 2026-10-20 | [看测评](https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/) | [直达](https://go.uukk.de/scl168) |
 | **拼好连** | 复测与套餐更新 | 价格优势不足，优先比较替代 | 2026-10-16 | [看测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [直达](https://go.uukk.de/runway) |
 | **Happy Vless** | 首轮实测 | 可用性已见，先试用再月付 | 2026-10-11 | [看测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [直达](https://go.uukk.de/happyvless) |
-| **喵喵网络** | 首轮实测 | 入门备用谨慎推荐 | 2026-10-08 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
 | **MESL** | 首轮实测 | 主力机场谨慎推荐 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [直达](https://go.uukk.de/mesl) |
 | **九云** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
 | **ANDY CLOUD** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [直达](https://go.uukk.de/andycloud) |
@@ -195,7 +195,7 @@
 | **优惠** | `优惠券: vpsknow` |
 | **特点** | 免费试用+¥8/月起，Emby影音权益，Hysteria2/美国0.1x，IP风险需注意 |
 | **推荐** | ⭐⭐⭐ · 备用候选 · 证据中 |
-| **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（首轮实测 · 更新 2026-10-08） |
+| **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（复测已更新 · 更新 2026-12-21） |
 
 **简介：** 喵喵网络已补首轮测评，免费试用和 ¥8/月起入口降低试错成本，并提供 Emby 影音权益；具体开通方式、片库和套餐范围需在下单前核对。Hysteria2 节点、美国 0.1x 节点、AI/部分流媒体解锁和 YouTube 4K 首轮可用，但 HostPapa 机房 IP 风险较高，建议先短周期试用。
 
@@ -534,7 +534,7 @@
 | **优惠** | `优惠券: vpsknow` |
 | **特点** | ¥20/100GB起，流量永久有效，Hysteria2约20节点，最多3台设备 |
 | **推荐** | ⭐⭐⭐ · 备用候选 · 证据中 |
-| **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（首轮实测 · 更新 2026-10-08） |
+| **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（复测已更新 · 更新 2026-12-21） |
 
 **简介：** 喵喵网络已补首轮测评。2026-08-16 套餐包含 ¥20/100GB、¥78/500GB 与 ¥128/1TB 一次性流量包，流量永久有效且不按月重置；基础包为全线 Hysteria2、约 20 个节点并支持最多 3 台设备，适合轻量使用或补充主力套餐。实际速度与节点范围以订阅下发和本地网络为准，既有机房 IP 风险仍需注意。
 

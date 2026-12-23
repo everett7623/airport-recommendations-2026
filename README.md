@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-22 更新
+### 2026-12-23 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** U1S1、光年梯、光速云、全球云、唯兔云、喵喵网络、宇宙云、微风网络、快狸、无忧链接、灵猫网络、神行加速、边缘节点、飞猫云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 一翻云、喵喵网络、闪电鼠 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,15 +67,15 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-22；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-23；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
-| 🆓 先测试后购买 | 免费试用 | 网际快车：免费试用，¥6.8/20GB起<br>喵喵网络：免费试用，¥8/月起 | 网际快车<br>喵喵网络 | [查看](#category-free-trial) |
+| 🆓 先测试后购买 | 免费试用 | 网际快车：免费试用，¥6.8/20GB起<br>喵喵网络：免费试用，¥8/月起（季9折/半年买5送1/年买9送3） | 网际快车<br>喵喵网络 | [查看](#category-free-trial) |
 | 💰 预算有限（学生党） | 入门经济 | COCODUCK VPN：¥17/月 100GB起<br>轻语机场：¥10/月起<br>熊猫cloud：¥8试用；¥7/月50GB | COCODUCK VPN<br>轻语机场<br>熊猫cloud | [查看](#category-budget) |
 | ⚡ 日常使用（看剧、办公） | 性价比均衡 | Fastlink：¥20/月起<br>极速Cloud：¥15/月起<br>Nice加速专线机场：¥15/月 50GB起 | Fastlink<br>极速Cloud<br>Nice加速专线机场 | [查看](#category-balanced) |
 | 👔 商务办公（专线候选） | 高端专线 | TAG：¥114/月 500GB<br>MESL：¥50/月起 | TAG<br>MESL | [查看](#category-premium) |
-| 📦 轻度使用（备用） | 按量计费 | 喵喵网络：¥20/100GB起（一次性）<br>魔戒：¥19.9/130GB（一次性） | 喵喵网络<br>魔戒 | [查看](#category-pay-as-you-go) |
+| 📦 轻度使用（备用） | 按量计费 | 喵喵网络：¥20/100GB起（一次性）；周期¥8/月起<br>魔戒：¥19.9/130GB（一次性） | 喵喵网络<br>魔戒 | [查看](#category-pay-as-you-go) |
 | 🔗 无AFF / 低AFF备选 | 无AFF / 低AFF | AmyTelecom：¥273/年起<br>Kuromis：¥34/月起 | AmyTelecom<br>Kuromis | [查看](#category-no-aff) |
 
 > 一次性购买不等于永久有效，请核对对应套餐的有效期与流量重置规则。游戏用途需另测目标区服延迟和丢包。
@@ -110,12 +110,12 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **闪电鼠** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，部分恢复但连接仍超时，停续费观察（不定性跑路） | 2026-12-23 | [看测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [直达](https://go.uukk.de/shandianshu) |
 | **喵喵网络** | 复测已更新 | 入门备用谨慎推荐（已补复测） | 2026-12-21 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
 | **轻语机场** | 复测已更新 | 入门月付谨慎推荐（已补复测） | 2026-12-20 | [看测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 | **星岛梦** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **速界** | 观察，暂停推荐 | 观察，暂停新购与续费（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [直达](https://go.uukk.de/speedworld) |
 | **榴莲云** | 观察，暂停推荐 | 观察，入口可达、恢复与双倍补偿未核实，暂停推荐（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
-| **闪电鼠** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，入口前端可达、服务恢复未核实，停续费观察（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/) | [直达](https://go.uukk.de/shandianshu) |
 | **环球梯** | 观察·高危倾向，暂停推荐 | 观察·高危倾向，入口前端可达、服务恢复未核实，停续费观察（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/) | [直达](https://go.uukk.de/huanqiuti) |
 | **可信云** | 观察，暂停推荐 | 观察，暂停新购与续费（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/kexinyun-airport-review/) | [直达](https://go.uukk.de/kexinyun) |
 | **无忧链接** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/wuyoulink-airport-review/) | [直达](https://go.uukk.de/wylj) |
@@ -189,15 +189,15 @@
 
 | 参数 | 说明 |
 |:---|:---|
-| **价格** | 免费试用，¥8/月起 |
+| **价格** | 免费试用，¥8/月起（季9折/半年买5送1/年买9送3） |
 | **线路** | 优质直连 |
 | **接入** | 通用订阅 + 专用客户端 |
 | **优惠** | `优惠券: vpsknow` |
-| **特点** | 免费试用+¥8/月起，Emby影音权益，Hysteria2/美国0.1x，IP风险需注意 |
+| **特点** | 免费试用+¥8/月起，季9折/半年买5送1/年买9送3，Reality/HY2与0.1x低倍，Emby影音/先短周期试 |
 | **推荐** | ⭐⭐⭐ · 备用候选 · 证据中 |
 | **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（复测已更新 · 更新 2026-12-21） |
 
-**简介：** 喵喵网络已补首轮测评，免费试用和 ¥8/月起入口降低试错成本，并提供 Emby 影音权益；具体开通方式、片库和套餐范围需在下单前核对。Hysteria2 节点、美国 0.1x 节点、AI/部分流媒体解锁和 YouTube 4K 首轮可用，但 HostPapa 机房 IP 风险较高，建议先短周期试用。
+**简介：** 喵喵网络已补 2026-12 复测，免费试用与 ¥8/月起入口降低试错成本，并提供 Emby 影音权益（开通方式与范围下单前核对）。2026-12-22 通知主力周期套餐升级为季付 9 折、半年付买 5 送 1、年付买 9 送 3；因 12-20 晚高峰曾突发断流且存在机房 IP 风险，仍建议先短周期验证。
 
 **标签：** `4K秒开` `Emby影音` `免费试用`
 
@@ -528,7 +528,7 @@
 
 | 参数 | 说明 |
 |:---|:---|
-| **价格** | ¥20/100GB起（一次性） |
+| **价格** | ¥20/100GB起（一次性）；周期¥8/月起 |
 | **线路** | Hysteria2直连 |
 | **接入** | 通用订阅 + 专用客户端 |
 | **优惠** | `优惠券: vpsknow` |
@@ -536,7 +536,7 @@
 | **推荐** | ⭐⭐⭐ · 备用候选 · 证据中 |
 | **测评** | [喵喵网络机场测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/)（复测已更新 · 更新 2026-12-21） |
 
-**简介：** 喵喵网络已补首轮测评。2026-08-16 套餐包含 ¥20/100GB、¥78/500GB 与 ¥128/1TB 一次性流量包，流量永久有效且不按月重置；基础包为全线 Hysteria2、约 20 个节点并支持最多 3 台设备，适合轻量使用或补充主力套餐。实际速度与节点范围以订阅下发和本地网络为准，既有机房 IP 风险仍需注意。
+**简介：** 喵喵网络已补 2026-12 复测。2026-08-16 套餐包含 ¥20/100GB、¥78/500GB 与 ¥128/1TB 一次性流量包，流量永久有效且不按月重置；基础包为全线 Hysteria2、约 20 个节点并支持最多 3 台设备，适合轻量使用或补充主力套餐。2026-12-22 通知主力周期套餐升级为季付 9 折、半年付买 5 送 1、年付买 9 送 3；实际速度与节点范围以订阅下发和本地网络为准，既有机房 IP 与偶发断流风险仍需注意。
 
 **标签：** `Hysteria2` `不限时流量` `按量备用`
 
@@ -658,7 +658,7 @@
 | 机场名称 | 线路类型 | 最低价格 | 流媒体 / ChatGPT | 核心特色 | 推荐度 | 测评 | 官网 |
 |---|---|---|---|---|---|---|---|
 | **网际快车** | Vless/Hysteria2 | 免费试用，¥6.8/20GB起 | 流媒体 ❓ · ChatGPT ✅ | `白嫖` `试用` `按量备用` | ⭐⭐⭐⭐ · 备用候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/wangji-express-airport-review/) | [直达](https://go.uukk.de/wjkc) |
-| **喵喵网络** | Hysteria2直连 | ¥20/100GB起（一次性） | 流媒体 ❓ · ChatGPT ❓ | `Hysteria2` `不限时流量` `按量备用` | ⭐⭐⭐ · 备用候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
+| **喵喵网络** | Hysteria2直连 | ¥20/100GB起（一次性）；周期¥8/月起 | 流媒体 ❓ · ChatGPT ❓ | `Hysteria2` `不限时流量` `按量备用` | ⭐⭐⭐ · 备用候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
 | **COCODUCK VPN** | IEPL/BGP | ¥17/月 100GB起 | 流媒体 ❓ · ChatGPT ✅ | `VLESS` `性价比` `短周期先试` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/cocoduck-vpn-review/) | [直达](https://go.uukk.de/cocoduck) |
 | **轻语机场** | AnyTLS/IEPL | ¥10/月起 | 流媒体 ✅ · ChatGPT ✅ | `AI解锁` `Emby影音` `低价入门` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 | **熊猫cloud** | VLESS节点 | ¥8试用；¥7/月50GB | 流媒体 ❓ · ChatGPT ❓ | `VLESS` `低价入门` `短周期先试` | ⭐⭐⭐⭐ · 短期候选 · 证据中 | [测评](https://www.vpsknow.com/reviews/airports/cailuyun-airport-review/) | [直达](https://go.uukk.de/cly) |

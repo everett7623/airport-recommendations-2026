@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-24
+// 更新时间: 2026-12-25
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-24",
+  "version": "2026-12-25",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -165,6 +165,7 @@
       "观察",
       "观察·高危倾向",
       "观察中",
+      "观察备注",
       "试用",
       "谨慎新购",
       "贵族机场",
@@ -211,10 +212,10 @@
           "review": {
             "title": "网际快车机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/wangji-express-airport-review/",
-            "status": "首轮实测",
-            "verdict": "按量备用谨慎推荐",
-            "updated": "2026-06-27",
-            "reviewCount": 1
+            "status": "复测已更新",
+            "verdict": "按量备用与港台日家宽谨慎推荐（已补复测）",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         },
         {
@@ -276,10 +277,10 @@
           "review": {
             "title": "COCODUCK VPN 机场评测",
             "url": "https://www.vpsknow.com/reviews/airports/cocoduck-vpn-review/",
-            "status": "首轮实测",
-            "verdict": "短周期观察候选",
-            "updated": "2026-08-04",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "月付及小额年付主力候选",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         },
         {
@@ -334,10 +335,10 @@
           "review": {
             "title": "熊猫cloud机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/cailuyun-airport-review/",
-            "status": "首轮实测",
-            "verdict": "入门月付谨慎推荐",
-            "updated": "2026-09-15",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "入门月付谨慎观察",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         },
         {
@@ -392,10 +393,10 @@
           "review": {
             "title": "鲤云机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/liyun-airport-review/",
-            "status": "首轮实测",
-            "verdict": "低价月付谨慎推荐",
-            "updated": "2026-08-26",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "低价备选谨慎观察",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         },
         {
@@ -450,10 +451,10 @@
           "review": {
             "title": "山水云机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/",
-            "status": "首轮实测",
-            "verdict": "低价可用，先月付验证",
-            "updated": "2026-09-13",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "低价闲时可用、晚高峰谨慎观察",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         }
       ]
@@ -516,10 +517,10 @@
           "review": {
             "title": "极速Cloud 机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/",
-            "status": "首轮实测 + 补测",
+            "status": "昼夜复测",
             "verdict": "多地区月付谨慎推荐",
-            "updated": "2026-08-26",
-            "reviewCount": 2
+            "updated": "2026-12-24",
+            "reviewCount": 3
           }
         },
         {
@@ -545,10 +546,10 @@
           "review": {
             "title": "Nice加速专线机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/nicecc-airport-review/",
-            "status": "首轮实测",
-            "verdict": "专线月付谨慎推荐",
-            "updated": "2026-08-26",
-            "reviewCount": 2
+            "status": "昼夜复测",
+            "verdict": "家宽与 AI 场景主力候选",
+            "updated": "2026-12-24",
+            "reviewCount": 3
           }
         }
       ]
@@ -581,10 +582,10 @@
           "review": {
             "title": "TAG 机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/tag-airport-review/",
-            "status": "首轮实测",
-            "verdict": "按节点验证，注意倍率",
-            "updated": "2026-09-08",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "进阶多地区与家宽主力（严控倍率与大陆使用边界）",
+            "updated": "2026-12-24",
+            "reviewCount": 2
           }
         },
         {
@@ -877,10 +878,10 @@
       "url": "https://go.uukk.de/boostnet",
       "coupon": "",
       "logoSvg": "/logo/airports/boostnet.png",
-      "description": "BoostNet 新增 2026-12-04 首轮测评，仅收入完整总榜（首月靠前展示，满月后回到常规口碑位置）。商店标价 20G ¥200/年、200G ¥260/半年起，另有 400G/1000G 与团队档；同时提供通用订阅与专用客户端，优先推荐使用专用客户端，本轮 Clash 通用订阅可见港台新日美 AnyTLS 节点。美国圣何塞样本 YouTube 4K60 与 Netflix 正片可播、Claude/ChatGPT 可生成，Gemini 本轮地区限制；出口为 AS138997 机房 IP，DNS/指纹与不退款边界需复查，建议先月付短周期验证，暂不进分类精选。",
+      "description": "2026-12-25 观察备注：公开平台用户反馈与本站入口复核显示，12-24 单源反馈称多地区节点反复全线超时、切换热点后可连，入口收敛及客服、拒退说法均为单源未核实；本站未做账号内复测，不升级风险区，建议先别年付或加钱，购买前核对入口并短周期验证。BoostNet 新增 2026-12-04 首轮测评，仅收入完整总榜（首月靠前展示，满月后回到常规口碑位置）。商店标价 20G ¥200/年、200G ¥260/半年起，另有 400G/1000G 与团队档；同时提供通用订阅与专用客户端，优先推荐使用专用客户端，本轮 Clash 通用订阅可见港台新日美 AnyTLS 节点。美国圣何塞样本 YouTube 4K60 与 Netflix 正片可播、Claude/ChatGPT 可生成，Gemini 本轮地区限制；出口为 AS138997 机房 IP，DNS/指纹与不退款边界需复查，建议先月付短周期验证，暂不进分类精选。",
       "features": [
         "完整榜单新收录",
-        "¥200/年20GB起",
+        "观察备注·先别年付",
         "AnyTLS节点",
         "机房IP/先月付"
       ],
@@ -890,14 +891,15 @@
       "tags": [
         "总榜收录",
         "优先专用客户端",
-        "短周期先试"
+        "短周期先试",
+        "观察备注"
       ],
       "review": {
         "title": "BoostNet 机场测评",
         "url": "https://www.vpsknow.com/reviews/airports/boostnet-airport-review/",
-        "status": "首轮实测",
-        "verdict": "首轮晚间实测可连，先月付短周期验证；美国机房出口、DNS/指纹与 Gemini 限制需复查",
-        "updated": "2026-12-04",
+        "status": "首轮实测，单源观察备注",
+        "verdict": "首轮晚间实测可连，先月付短周期验证；12-24 单源全线超时反馈未核实，先别年付或加钱",
+        "updated": "2026-12-25",
         "reviewCount": 1
       }
     },
@@ -1337,11 +1339,11 @@
       "url": "https://go.uukk.de/huanyuyunvip",
       "coupon": "",
       "logoSvg": "",
-      "description": "寰宇云近期已更换运营方，历史运营年限、线路、倍率、解锁和稳定性口径不再直接沿用。现仅保留在完整总榜供用户核对，建议等待新运营阶段的套餐与实测证据补齐后，再用短周期套餐自行验证。",
+      "description": "寰宇云近期已更换运营方，历史运营年限、线路、倍率、解锁和稳定性口径不再直接沿用。2026-12-25 观察备注：公开平台单源反馈称节点高频断联、客服不回并有群内移除说法，时段疑为旧帖，未核实、不升级风险区；现仅保留在完整总榜供用户核对，建议等待新运营阶段的套餐与实测证据补齐后，再用短周期套餐自行验证，先别长周期预付。",
       "features": [
         "完整总榜保留",
         "已更换运营方",
-        "历史结论不沿用",
+        "单源观察备注",
         "等待重新复查"
       ],
       "lineType": "线路待重新核对",
@@ -1377,10 +1379,10 @@
       "url": "https://go.uukk.de/stardream",
       "coupon": "",
       "logoSvg": "/logo/airports/stardream.png",
-      "description": "2026-12-18 高危观察：读者反馈 2026-12-17 晚仍可付款购买不限时流量包，但官方专用客户端与第三方客户端共 19 个节点全部连接超时，多地网络与公开检测均超时，客服先称 DNS 问题后长期不回复；本站未做账号内复测，不定性为跑路。现移入风险观察与暂停推荐区，暂停新购、续费与折扣展示，购买入口禁用，约 2026-12-25 复查。此前 2026-09-13 复测节点可用、测速偏慢，仅作历史记录。",
+      "description": "2026-12-25 复查顺延：公开平台用户反馈与本站入口复核显示，12-24 新证据为大段时间离线、客服极少回应，老域名跳导航站、配置官网无解析、套餐接口 404/403，新入口前端可打开；维持高危观察暂停推荐，暂停新购、续费与折扣展示，购买入口禁用，复查顺延至约 2026-12-31，不定性为跑路。2026-12-18 高危观察：读者反馈 2026-12-17 晚仍可付款购买不限时流量包，但官方专用客户端与第三方客户端共 19 个节点全部连接超时，多地网络与公开检测均超时，客服先称 DNS 问题后长期不回复；本站未做账号内复测，不定性为跑路。现移入风险观察与暂停推荐区，暂停新购、续费与折扣展示，购买入口禁用，约 2026-12-25 复查。此前 2026-09-13 复测节点可用、测速偏慢，仅作历史记录。",
       "features": [
-        "高危观察·19节点全超时",
-        "12-17仍收款/客服失联",
+        "高危观察·大段时间离线",
+        "老域名跳导航/接口异常",
         "暂停新购与续费"
       ],
       "lineType": "IEPL/IPLC+BGP页面口径",
@@ -1396,7 +1398,7 @@
         "url": "https://www.vpsknow.com/reviews/airports/stardream-airport-review/",
         "status": "高危观察，暂停推荐",
         "verdict": "高危观察，暂停新购与续费",
-        "updated": "2026-12-18",
+        "updated": "2026-12-25",
         "reviewCount": 1
       }
     },
@@ -1491,7 +1493,7 @@
       "url": "https://go.uukk.de/liulianyun",
       "coupon": "",
       "logoSvg": "/logo/airports/liulianyun.png",
-      "description": "2026-12-18 复查：入口可达，但商家 2026-12-15 公告的升级恢复与双倍补偿均未核实（当前不定性为跑路）；继续留在风险观察与暂停推荐区，暂停推荐、暂停新购与续费、折扣不展示，购买入口禁用，约 2026-12-25 再复查。历史实测（2026-10-03）¥8/月 60GB、专用客户端；美国节点 Speedtest 下载 99.64Mbps、YouTube 4K 可播放但丢帧较多，出口为 AS54600 PEG TECH INC 机房 IP。",
+      "description": "2026-12-25 复查顺延：公开平台用户反馈与本站入口复核未见恢复或双倍补偿的新独立证据，商家 2026-12-15 公告的升级恢复与双倍补偿仍未核实（当前不定性为跑路）；继续留在风险观察与暂停推荐区，暂停推荐、暂停新购与续费、折扣不展示，购买入口禁用，复查顺延至约 2026-12-31。2026-12-18 复查：入口可达，恢复与补偿未核实。历史实测（2026-10-03）¥8/月 60GB、专用客户端；美国节点 Speedtest 下载 99.64Mbps、YouTube 4K 可播放但丢帧较多，出口为 AS54600 PEG TECH INC 机房 IP。",
       "features": [
         "观察·恢复未核实",
         "入口可达/补偿未核实",
@@ -1511,7 +1513,7 @@
         "url": "https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/",
         "status": "观察，暂停推荐",
         "verdict": "观察，入口可达、恢复与双倍补偿未核实，暂停推荐（不定性跑路）",
-        "updated": "2026-12-18",
+        "updated": "2026-12-25",
         "reviewCount": 1
       }
     },
@@ -1550,7 +1552,7 @@
       "url": "https://go.uukk.de/shandianshu",
       "coupon": "",
       "logoSvg": "/logo/airports/shandianshu.png",
-      "description": "2026-12-23 部分恢复证据：公开平台用户 12-22 补充官网约 12-17 已恢复访问、初期客服未回复后已回复，但连接仍超时/断线，其他账号线路不明；不提前恢复推广，约 2026-12-25 再复查。2026-12-18 复查：入口前端可达，服务恢复未核实。2026-12-14 起单源反馈接口全挂、客户端无法使用且客服无回复，本站此前实测公开接口异常，与环球梯共用基础设施疑同源故障；不定性为跑路。继续留在风险观察与暂停推荐区，观察·高危倾向停续费，暂停新购与折扣展示，购买入口禁用，约 2026-12-25 再复查。历史实测（2026-09-28）套餐 ¥22/月 120GB 起，出口为 AS54600 PEG TECH INC 机房 IP。",
+      "description": "2026-12-25 复查顺延：公开平台用户反馈与本站入口复核未见全面恢复的新独立证据，维持暂停推荐，复查顺延至约 2026-12-31。2026-12-23 部分恢复证据：公开平台用户 12-22 补充官网约 12-17 已恢复访问、初期客服未回复后已回复，但连接仍超时/断线，其他账号线路不明；不提前恢复推广。2026-12-18 复查：入口前端可达，服务恢复未核实。2026-12-14 起单源反馈接口全挂、客户端无法使用且客服无回复，本站此前实测公开接口异常，与环球梯共用基础设施疑同源故障；不定性为跑路。继续留在风险观察与暂停推荐区，观察·高危倾向停续费，暂停新购与折扣展示，购买入口禁用。历史实测（2026-09-28）套餐 ¥22/月 120GB 起，出口为 AS54600 PEG TECH INC 机房 IP。",
       "features": [
         "观察·高危倾向",
         "部分恢复/连接仍超时",
@@ -1570,7 +1572,7 @@
         "url": "https://www.vpsknow.com/reviews/airports/shandianshu-airport-review/",
         "status": "观察·高危倾向，暂停推荐",
         "verdict": "观察·高危倾向，部分恢复但连接仍超时，停续费观察（不定性跑路）",
-        "updated": "2026-12-23",
+        "updated": "2026-12-25",
         "reviewCount": 1
       }
     },
@@ -1637,7 +1639,7 @@
       "url": "https://go.uukk.de/huanqiuti",
       "coupon": "",
       "logoSvg": "/logo/airports/huanqiuti.svg",
-      "description": "2026-12-18 复查：入口前端可达，服务恢复未核实。此前 6 个面板前端可打开但公开 API 实测返回 502，与闪电鼠共用基础设施疑同源故障，暂无跑路投诉，不定性为跑路。继续留在风险观察与暂停推荐区，观察·高危倾向停续费，暂停新购与折扣展示，购买入口禁用，约 2026-12-25 再复查。历史实测（2026-09-27；12-02 同步标价 ¥19/月 100GB 起）出口为 AS54600 PEG TECH INC 机房 IP。",
+      "description": "2026-12-25 复查顺延：公开平台用户反馈与本站入口复核未见服务恢复的新独立证据；此前 6 个面板前端可打开但公开 API 实测返回 502，与闪电鼠共用基础设施疑同源故障，暂无跑路投诉，不定性为跑路。继续留在风险观察与暂停推荐区，观察·高危倾向停续费，暂停新购与折扣展示，购买入口禁用，复查顺延至约 2026-12-31。历史实测（2026-09-27；12-02 同步标价 ¥19/月 100GB 起）出口为 AS54600 PEG TECH INC 机房 IP。",
       "features": [
         "观察·高危倾向",
         "入口前端可达/恢复未核实",
@@ -1657,7 +1659,7 @@
         "url": "https://www.vpsknow.com/reviews/airports/huanqiuti-airport-review/",
         "status": "观察·高危倾向，暂停推荐",
         "verdict": "观察·高危倾向，入口前端可达、服务恢复未核实，停续费观察（不定性跑路）",
-        "updated": "2026-12-18",
+        "updated": "2026-12-25",
         "reviewCount": 1
       }
     },
@@ -1926,14 +1928,25 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-23",
+    "version": "2026-12-25",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "一翻云",
-      "喵喵网络",
-      "闪电鼠"
+      "BoostNet",
+      "COCODUCK VPN",
+      "Nice加速专线机场",
+      "TAG",
+      "寰宇云",
+      "山水云",
+      "星岛梦",
+      "极速Cloud",
+      "榴莲云",
+      "熊猫cloud",
+      "环球梯",
+      "网际快车",
+      "闪电鼠",
+      "鲤云"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

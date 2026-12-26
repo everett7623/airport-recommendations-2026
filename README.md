@@ -56,7 +56,7 @@
 
 ### 2026-12-25 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** BoostNet、COCODUCK VPN、Nice加速专线机场、TAG、寰宇云、山水云、星岛梦、极速Cloud、榴莲云、熊猫cloud、环球梯、网际快车、闪电鼠、鲤云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** MESL 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -123,6 +123,7 @@
 | **极速Cloud** | 昼夜复测 | 多地区月付谨慎推荐 | 2026-12-24 | [看测评](https://www.vpsknow.com/reviews/airports/jisucloud-airport-review/) | [直达](https://go.uukk.de/jscloud) |
 | **Nice加速专线机场** | 昼夜复测 | 家宽与 AI 场景主力候选 | 2026-12-24 | [看测评](https://www.vpsknow.com/reviews/airports/nicecc-airport-review/) | [直达](https://go.uukk.de/nicecc) |
 | **TAG** | 昼夜复测 | 进阶多地区与家宽主力（严控倍率与大陆使用边界） | 2026-12-24 | [看测评](https://www.vpsknow.com/reviews/airports/tag-airport-review/) | [直达](https://go.uukk.de/tag) |
+| **MESL** | 昼夜复测 | 多地区家宽主力（按节点挑纯净出口） | 2026-12-24 | [看测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [直达](https://go.uukk.de/mesl) |
 | **喵喵网络** | 复测已更新 | 入门备用谨慎推荐（已补复测） | 2026-12-21 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiao-vpn-review/) | [直达](https://go.uukk.de/vpnmiao) |
 | **轻语机场** | 复测已更新 | 入门月付谨慎推荐（已补复测） | 2026-12-20 | [看测评](https://www.vpsknow.com/reviews/airports/qingyu-airport-review/) | [直达](https://go.uukk.de/qingyu) |
 | **速界** | 观察，暂停推荐 | 观察，暂停新购与续费（不定性跑路） | 2026-12-18 | [看测评](https://www.vpsknow.com/reviews/airports/speedworld-airport-review/) | [直达](https://go.uukk.de/speedworld) |
@@ -147,7 +148,6 @@
 | **顺畅网络** | 首轮实测 | 低价备用，先月付 | 2026-10-20 | [看测评](https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/) | [直达](https://go.uukk.de/scl168) |
 | **拼好连** | 复测与套餐更新 | 价格优势不足，优先比较替代 | 2026-10-16 | [看测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [直达](https://go.uukk.de/runway) |
 | **Happy Vless** | 首轮实测 | 可用性已见，先试用再月付 | 2026-10-11 | [看测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [直达](https://go.uukk.de/happyvless) |
-| **MESL** | 首轮实测 | 主力机场谨慎推荐 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/) | [直达](https://go.uukk.de/mesl) |
 | **九云** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
 | **ANDY CLOUD** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [直达](https://go.uukk.de/andycloud) |
 | **锦云** | 首轮实测 | 低价月付谨慎推荐 | 2026-08-26 | [看测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
@@ -465,7 +465,7 @@
 | **优惠** | 未提供 |
 | **特点** | 已补首轮测评，官方客户端或更新订阅，家宽/商宽节点，流媒体与AI友好 |
 | **推荐** | ⭐⭐⭐⭐ · 升级待核 · 证据中 |
-| **测评** | [MESL 机场测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/)（首轮实测 · 更新 2026-09-23） |
+| **测评** | [MESL 机场测评](https://www.vpsknow.com/reviews/airports/mesl-airport-review/)（昼夜复测 · 更新 2026-12-24） |
 
 **简介：** MESL 已补首轮测评。2026-09-23 用户通知：9 月 24–25 日节点升级后，需使用官方客户端，或更新内置专用 DNS 的最新订阅并关闭客户端 DNS 覆写；旧订阅可能无法连接。iOS 官方客户端仍在审核。家宽/商宽、流媒体和 AI 的首轮结论不变，仍建议短周期测试。
 

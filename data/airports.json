@@ -611,10 +611,10 @@
           "review": {
             "title": "MESL 机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/mesl-airport-review/",
-            "status": "首轮实测",
-            "verdict": "主力机场谨慎推荐",
-            "updated": "2026-09-23",
-            "reviewCount": 2
+            "status": "昼夜复测",
+            "verdict": "多地区家宽主力（按节点挑纯净出口）",
+            "updated": "2026-12-24",
+            "reviewCount": 3
           }
         },
         {
@@ -1933,20 +1933,7 @@
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "BoostNet",
-      "COCODUCK VPN",
-      "Nice加速专线机场",
-      "TAG",
-      "寰宇云",
-      "山水云",
-      "星岛梦",
-      "极速Cloud",
-      "榴莲云",
-      "熊猫cloud",
-      "环球梯",
-      "网际快车",
-      "闪电鼠",
-      "鲤云"
+      "MESL"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

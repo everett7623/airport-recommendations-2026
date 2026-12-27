@@ -54,9 +54,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-25 更新
+### 2026-12-26 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** MESL 的资料、分类或运营状态已更新。
+- 🔄 **调整：** ANDY CLOUD、影子、锦云 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -67,7 +67,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-25；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2026-12-26；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
@@ -110,6 +110,9 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **锦云** | 昼夜复测 | 低价月付谨慎推荐 | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
+| **ANDY CLOUD** | 昼夜复测 | 低价高速备用，先月付 | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [直达](https://go.uukk.de/andycloud) |
+| **影子** | 昼夜复测 | 月付主力候选（按普通 / 家宽分层选点） | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [直达](https://go.uukk.de/yingzi) |
 | **BoostNet** | 首轮实测，单源观察备注 | 首轮晚间实测可连，先月付短周期验证；12-24 单源全线超时反馈未核实，先别年付或加钱 | 2026-12-25 | [看测评](https://www.vpsknow.com/reviews/airports/boostnet-airport-review/) | [直达](https://go.uukk.de/boostnet) |
 | **星岛梦** | 高危观察，暂停推荐 | 高危观察，暂停新购与续费 | 2026-12-25 | [看测评](https://www.vpsknow.com/reviews/airports/stardream-airport-review/) | [直达](https://go.uukk.de/stardream) |
 | **榴莲云** | 观察，暂停推荐 | 观察，入口可达、恢复与双倍补偿未核实，暂停推荐（不定性跑路） | 2026-12-25 | [看测评](https://www.vpsknow.com/reviews/airports/liulianyun-airport-review/) | [直达](https://go.uukk.de/liulianyun) |
@@ -149,9 +152,6 @@
 | **拼好连** | 复测与套餐更新 | 价格优势不足，优先比较替代 | 2026-10-16 | [看测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [直达](https://go.uukk.de/runway) |
 | **Happy Vless** | 首轮实测 | 可用性已见，先试用再月付 | 2026-10-11 | [看测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [直达](https://go.uukk.de/happyvless) |
 | **九云** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
-| **ANDY CLOUD** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [直达](https://go.uukk.de/andycloud) |
-| **锦云** | 首轮实测 | 低价月付谨慎推荐 | 2026-08-26 | [看测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
-| **影子** | 首轮实测 | 月付短周期谨慎推荐 | 2026-08-26 | [看测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [直达](https://go.uukk.de/yingzi) |
 | **TNTCloud** | 首轮实测 + 风险观察 | 仅短周期验证，不建议长期付费 | 2026-08-13 | [看测评](https://www.vpsknow.com/reviews/airports/tntcloud-airport-review/) | [直达](https://go.uukk.de/tnt) |
 | **ImmTelecom** | 首轮实测 | 高端主力候选，短周期谨慎推荐 | 2026-07-14 | [看测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [直达](https://go.uukk.de/immtele) |
 
@@ -285,7 +285,7 @@
 | **优惠** | `优惠券: 2026888（8折）` |
 | **特点** | 首轮测评已补，Vless节点，¥6/月起（8折¥4.8），AI/4K首轮可用 |
 | **推荐** | ⭐⭐ · 争议待核 · 证据低 |
-| **测评** | [锦云机场测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/)（首轮实测 · 更新 2026-08-26） |
+| **测评** | [锦云机场测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/)（昼夜复测 · 更新 2026-12-26） |
 
 **简介：** 锦云当前面板提供可复制的通用订阅，未确认品牌专用客户端；套餐原价 ¥6/月 50GB（8折券后 ¥4.8）、¥9/月 100GB（8折后 ¥7.2）、¥99/年 128GB/月和不限时流量包。Clash 显示 AnyTLS 节点与故障转移，主流 AI/流媒体及 YouTube 4K 首轮可用；美国出口为机房 IP，长期晚高峰仍待复查。
 

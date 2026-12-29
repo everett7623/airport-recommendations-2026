@@ -422,10 +422,10 @@
           "review": {
             "title": "秒秒云机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/",
-            "status": "首轮实测",
-            "verdict": "首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查",
-            "updated": "2026-12-13",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "低价月付谨慎验证（晚高峰存活降半但存活节点稳 20M）",
+            "updated": "2026-12-28",
+            "reviewCount": 2
           }
         },
         {
@@ -725,10 +725,10 @@
           "review": {
             "title": "魔戒机场测评",
             "url": "https://www.vpsknow.com/reviews/airports/mojie-airport-review/",
-            "status": "首轮实测",
-            "verdict": "小额按量备用，注意 IP 与泄漏风险",
-            "updated": "2026-10-25",
-            "reviewCount": 1
+            "status": "昼夜复测",
+            "verdict": "小额按量备用（晚高峰稳速 21.6M，注意 34% 跳校验与弱加密）",
+            "updated": "2026-12-28",
+            "reviewCount": 2
           }
         },
         {
@@ -1277,10 +1277,10 @@
       "review": {
         "title": "Happy Vless 机场测评",
         "url": "https://www.vpsknow.com/reviews/airports/happyvless-airport-review/",
-        "status": "首轮实测",
-        "verdict": "可用性已见，先试用再月付",
-        "updated": "2026-10-11",
-        "reviewCount": 1
+        "status": "昼夜复测",
+        "verdict": "欧美日台稳健备选，先试用控倍率",
+        "updated": "2026-12-28",
+        "reviewCount": 2
       }
     },
     {
@@ -1890,10 +1890,10 @@
       "review": {
         "title": "拼好连机场测评",
         "url": "https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/",
-        "status": "复测与套餐更新",
+        "status": "昼夜复测",
         "verdict": "价格优势不足，优先比较替代",
-        "updated": "2026-10-16",
-        "reviewCount": 4
+        "updated": "2026-12-28",
+        "reviewCount": 5
       }
     }
   ],
@@ -1928,14 +1928,15 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-26",
+    "version": "2026-12-28",
     "added": [],
     "removed": [],
     "renamed": [],
     "adjusted": [
-      "ANDY CLOUD",
-      "影子",
-      "锦云"
+      "Happy Vless",
+      "拼好连",
+      "秒秒云",
+      "魔戒"
     ],
     "defunctAdded": [],
     "defunctRemoved": [],

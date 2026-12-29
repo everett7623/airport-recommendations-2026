@@ -56,7 +56,7 @@
 
 ### 2026-12-28 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整（2026-12-26）：** ANDY CLOUD、影子、锦云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** Happy Vless、拼好连、秒秒云、魔戒 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -110,6 +110,10 @@
 
 | 机场 | 测评状态 | 测评结论 | 测评更新 | 测评 | 官网 |
 |---|---|---|---|---|---|
+| **秒秒云** | 昼夜复测 | 低价月付谨慎验证（晚高峰存活降半但存活节点稳 20M） | 2026-12-28 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
+| **魔戒** | 昼夜复测 | 小额按量备用（晚高峰稳速 21.6M，注意 34% 跳校验与弱加密） | 2026-12-28 | [看测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/) | [直达](https://go.uukk.de/mojie) |
+| **Happy Vless** | 昼夜复测 | 欧美日台稳健备选，先试用控倍率 | 2026-12-28 | [看测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [直达](https://go.uukk.de/happyvless) |
+| **拼好连** | 昼夜复测 | 价格优势不足，优先比较替代 | 2026-12-28 | [看测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [直达](https://go.uukk.de/runway) |
 | **锦云** | 昼夜复测 | 低价月付谨慎推荐 | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
 | **ANDY CLOUD** | 昼夜复测 | 低价高速备用，先月付 | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/andycloud-airport-review/) | [直达](https://go.uukk.de/andycloud) |
 | **影子** | 昼夜复测 | 月付主力候选（按普通 / 家宽分层选点） | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [直达](https://go.uukk.de/yingzi) |
@@ -140,17 +144,13 @@
 | **神行加速** | 连带观察，暂停推荐 | 暂未见跑路证据（面板在售/短链正常，同簇连带暂停推荐） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/shenxingjiasu-airport-review/) | [直达](https://go.uukk.de/shenxingjiasu) |
 | **飞猫云** | 观察，暂停推荐 | 观察（充值不到账单源反馈未核实，不判跑路） | 2026-12-15 | [看测评](https://www.vpsknow.com/reviews/airports/feimaoyun-airport-review/) | [直达](https://go.uukk.de/flyingcat) |
 | **百变小樱** | 双时段实测 | 主力 IEPL 昼夜稳破百兆且港/台真家宽验纯通过，先月付短周期验证；常规机房高风控、马来家宽代理复用与 1.5x–2x 倍率需留意 | 2026-12-14 | [看测评](https://www.vpsknow.com/reviews/airports/baibianxiaoying-airport-review/) | [直达](https://go.uukk.de/bbxy) |
-| **秒秒云** | 首轮实测 | 首轮晚间实测可用，先月付短周期验证；同晚 4K 吞吐波动与机房 IP 需复查 | 2026-12-13 | [看测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/) | [直达](https://go.uukk.de/miaomiaoyun) |
 | **智连** | 首轮实测 | 首轮晚间实测可连，先月付短周期验证；开业日浅、美国机房与 DNS/WebRTC 需复查 | 2026-12-04 | [看测评](https://www.vpsknow.com/reviews/airports/zhilian-airport-review/) | [直达](https://go.uukk.de/zhilianzl) |
 | **Bitz Net** | 首轮实测 | 首轮晚间实测可用，先试用或短周期验证；机房 IP 与 WebRTC 国内地址需复查 | 2026-11-25 | [看测评](https://www.vpsknow.com/reviews/airports/bitz-net-airport-review/) | [直达](https://go.uukk.de/Bitz) |
 | **Fastlink** | 首轮实测 | 短周期验证后可用 | 2026-11-24 | [看测评](https://www.vpsknow.com/reviews/airports/fastlink-airport-review/) | [直达](https://go.uukk.de/fastlink) |
 | **瞬云** | 首轮实测 | 先月付验证，晚间波动与 IP 风险需复查 | 2026-11-24 | [看测评](https://www.vpsknow.com/reviews/airports/shunyun-airport-review/) | [直达](https://go.uukk.de/sy) |
 | **Forest** | 首轮实测 | 首轮晚间实测可连，先月付短周期验证；4K/测速偏弱与机房 IP 需复查 | 2026-11-11 | [看测评](https://www.vpsknow.com/reviews/airports/forest-airport-review/) | [直达](https://go.uukk.de/forest) |
 | **Bywave** | 首轮实测 | 首轮晚间实测可用，已对照原入观察原因移出风险观察；先月付短周期验证，不建议年付 | 2026-11-07 | [看测评](https://www.vpsknow.com/reviews/airports/bywave-airport-review/) | [直达](https://go.uukk.de/ByWave) |
-| **魔戒** | 首轮实测 | 小额按量备用，注意 IP 与泄漏风险 | 2026-10-25 | [看测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/) | [直达](https://go.uukk.de/mojie) |
 | **顺畅网络** | 首轮实测 | 低价备用，先月付 | 2026-10-20 | [看测评](https://www.vpsknow.com/reviews/airports/shunchang-network-airport-review/) | [直达](https://go.uukk.de/scl168) |
-| **拼好连** | 复测与套餐更新 | 价格优势不足，优先比较替代 | 2026-10-16 | [看测评](https://www.vpsknow.com/reviews/airports/pinhaolian-airport-review/) | [直达](https://go.uukk.de/runway) |
-| **Happy Vless** | 首轮实测 | 可用性已见，先试用再月付 | 2026-10-11 | [看测评](https://www.vpsknow.com/reviews/airports/happyvless-airport-review/) | [直达](https://go.uukk.de/happyvless) |
 | **九云** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
 | **TNTCloud** | 首轮实测 + 风险观察 | 仅短周期验证，不建议长期付费 | 2026-08-13 | [看测评](https://www.vpsknow.com/reviews/airports/tntcloud-airport-review/) | [直达](https://go.uukk.de/tnt) |
 | **ImmTelecom** | 首轮实测 | 高端主力候选，短周期谨慎推荐 | 2026-07-14 | [看测评](https://www.vpsknow.com/reviews/airports/immtelecom-airport-review/) | [直达](https://go.uukk.de/immtele) |
@@ -325,7 +325,7 @@
 | **优惠** | `优惠券: j4u5eVFw（8折）` |
 | **特点** | 首轮实测已补，¥6/月128G起，Clash VLESS节点，同晚4K吞吐波动 |
 | **推荐** | 待评 · 证据低 |
-| **测评** | [秒秒云机场测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/)（首轮实测 · 更新 2026-12-13） |
+| **测评** | [秒秒云机场测评](https://www.vpsknow.com/reviews/airports/miaomiaoyun-airport-review/)（昼夜复测 · 更新 2026-12-28） |
 
 **简介：** 秒秒云 2026-12-13 官网商店截图确认三档月付：探花 ¥6/月128G（3 台设备）、榜眼 ¥9/月256G（4 台）、状元 ¥16/月512G（5 台），每 30 天刷新流量，年付约 85 折；另有福气包 365天100G ¥16、200G ¥26，64G/月特惠 ¥18/季，不限时100G ¥88。2026-11-09 首轮测评 Clash 通用订阅可见 VLESS。洛杉矶样本同晚 YouTube 4K 高低连接并存，ChatGPT/Gemini 可生成，出口为 AS38136 机房 IP，DNS/WebRTC 与测速失败需复查，建议先月付短周期验证。
 
@@ -554,7 +554,7 @@
 | **优惠** | 未提供 |
 | **特点** | ¥1/1GB试用，不限时流量包，通用订阅，4K/Netflix首轮可用 |
 | **推荐** | ⭐⭐ · 可用待核 · 证据低 |
-| **测评** | [魔戒机场测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/)（首轮实测 · 更新 2026-10-25） |
+| **测评** | [魔戒机场测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/)（昼夜复测 · 更新 2026-12-28） |
 
 **简介：** 魔戒已补首轮实测：¥1/1GB 试用（不可续费）、¥19.9/130GB 起不限时流量包，支持 Clash 通用订阅。美国样本下载 121.95Mbps、YouTube 4K 与 Netflix 实际播放可用；部分节点超时，机房 IP 风险库结论分歧，DNS/WebRTC 需排查，适合先小额按量备用。
 

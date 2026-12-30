@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-28
+// 更新时间: 2026-12-30
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-28",
+  "version": "2026-12-30",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -1899,6 +1899,13 @@
   ],
   "defunct": [
     {
+      "name": "新华云",
+      "defunctDate": "2026-12-30",
+      "lineType": "隧道中转（历史）",
+      "note": "2026-10-13 曾因登录异常暂停收录；2026-12-30 重置密码进入后台并同步实测通用订阅（Hysteria2 / AnyTLS / TUIC）：① 后台原有推广邀请码与邀请注册记录已被清空，10-13 与 10-27 两次系统提现工单均在无任何客服回复的情况下被直接关闭；② 订阅虽仍可拉取（未完全停服），但可见 52 个业务节点中 37 个返回 -1 不可达（超七成离线，含可见 TUIC 节点全灭及多数 1.0x 主力节点），仅 15 个节点有响应（310–783 ms）且多为 2.0x–2.5x 高倍率节点。综合后台结算异常与节点大面积失联，列入公开停止推荐记录，停止一切导流与 AFF 审计请求（暂不定性为已确认跑路）。",
+      "pricingWas": "¥3.99/月起（历史页面）"
+    },
+    {
       "name": "二猫云",
       "defunctDate": "2026-12-08",
       "lineType": "IEPL/IPLC页面口径",
@@ -1928,17 +1935,14 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-28",
+    "version": "2026-12-30",
     "added": [],
     "removed": [],
     "renamed": [],
-    "adjusted": [
-      "Happy Vless",
-      "拼好连",
-      "秒秒云",
-      "魔戒"
+    "adjusted": [],
+    "defunctAdded": [
+      "新华云"
     ],
-    "defunctAdded": [],
     "defunctRemoved": [],
     "notes": []
   }

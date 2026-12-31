@@ -28,7 +28,7 @@ jobs:
 
     steps:
       - name: Checkout this repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Check private VPSKnow sync config
         env:
@@ -47,7 +47,7 @@ jobs:
           echo "Astro path: $VPSKNOW_ASTRO_PATH"
 
       - name: Checkout VPSKnow source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.VPSKNOW_SOURCE_REPO }}
           ref: ${{ env.VPSKNOW_SOURCE_REF }}
@@ -56,7 +56,7 @@ jobs:
           token: ${{ secrets.VPSKNOW_SYNC_TOKEN }}
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 

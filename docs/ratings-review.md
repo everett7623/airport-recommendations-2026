@@ -16,15 +16,15 @@
 |---|---|---|---|---|---|
 | 69云 | 待评 | 低 | 待评 | 地区与套餐资料可供初筛，缺近期连续节点测试与售后证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 超级飞鱼 | 3/5 | 中 | 短期候选 | 已有节点样本；仍需长期稳定性和出口环境复查。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 二猫云 | 2/5 | 低 | 争议待核 | 存在节点超时反馈，缺后续恢复证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/8) |
-| 飞猫云 | 3/5 | 中 | 恢复观察 | 有晚间复测记录；历史不可用投诉尚需持续跟踪。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/18) |
+| 二猫云 | 2/5 | 低 | 争议待核 | 存在节点超时反馈，缺后续恢复证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/8) |
+| 飞猫云 | 3/5 | 中 | 恢复观察 | 有晚间复测记录；历史不可用投诉尚需持续跟踪。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/18) |
 | 光年梯 | 待评 | 低 | 待评 | 线路宣传不足以证明晚高峰和售后质量。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 光速云 | 2/5 | 低 | 争议待核 | 节点可用性及退款投诉未见充分后续复核。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/16) |
+| 光速云 | 2/5 | 低 | 争议待核 | 节点可用性及退款投诉未见充分后续复核。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/16) |
 | 环球梯 | 3/5 | 中 | 短期候选 | 首轮样本可用，长期稳定性与专线性质仍待验证。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 寰宇云 | 2/5 | 中 | 运营待核 | 更换运营方后旧口碑不能直接沿用。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/2) |
-| 极连云 | 2/5 | 低 | 争议待核 | 客户端限制和售后争议需核实，缺近期独立性能证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/6) |
+| 寰宇云 | 2/5 | 中 | 运营待核 | 更换运营方后旧口碑不能直接沿用。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/2) |
+| 极连云 | 2/5 | 低 | 争议待核 | 客户端限制和售后争议需核实，缺近期独立性能证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/6) |
 | 极速Cloud | 3/5 | 中 | 短期候选 | 有节点实测，失败节点和出口环境限制仍需复查。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 锦云 | 2/5 | 低 | 争议待核 | 首轮记录与后续不稳定投诉冲突，需重新测试。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/20) |
+| 锦云 | 2/5 | 低 | 争议待核 | 首轮记录与后续不稳定投诉冲突，需重新测试。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/20) |
 | 九云 | 2/5 | 中 | 体验受限 | 视频及流媒体样本存在限制，仅作为小额备用候选。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 可信云 | 1/5 | 中 | 暂停推荐 | 上游记录全节点超时，未见足以恢复推荐的复核。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 肯の机 | 待评 | 低 | 待评 | 协议和套餐已描述，但缺当前AI及流媒体实测。 | [来源1](https://vpsknow.com/airport-recommendations) |
@@ -36,9 +36,9 @@
 | 喵喵网络 | 3/5 | 中 | 备用候选 | 已核对一次性流量产品，节点及出口风险需持续跟踪。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 秒秒云 | 待评 | 低 | 待评 | 价格和协议信息可参考，缺可复核连续性能记录。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 魔戒 | 2/5 | 低 | 可用待核 | 按量定位适合备用，但公开状态探针异常需人工验证。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://jichang.gg/rankings/all) |
-| 拼好连 | 3/5 | 中 | 短期候选 | 已有测试与接入资料，试用下线且部分节点失败。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/9) |
+| 拼好连 | 3/5 | 中 | 短期候选 | 已有测试与接入资料，试用下线且部分节点失败。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/9) |
 | 轻语机场 | 4/5 | 中 | 短期候选 | 有首轮测试和套餐资料，长期稳定性仍未建立。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 全球云 | 2/5 | 低 | 争议待核 | 有用户不可用反馈，宣传不足以抵消可用性疑问。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/3) |
+| 全球云 | 2/5 | 低 | 争议待核 | 有用户不可用反馈，宣传不足以抵消可用性疑问。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/3) |
 | 山水云 | 3/5 | 中 | 短期候选 | 有近期样本，但部分地区节点表现不一致。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 闪电鼠 | 3/5 | 中 | 短期候选 | 近期测试可参考，出口环境和售后仍需跟踪。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 神行加速 | 2/5 | 中 | 体验受限 | 首轮视频样本带宽有限，缺长期节点和售后证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
@@ -50,16 +50,16 @@
 | 新华云 | 待评 | 低 | 待评 | 低价和节点宣传缺当前连续测试支持；无AFF不加分。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 星岛梦 | 2/5 | 中 | 体验受限 | 已有复测但性能表现偏弱，不作为主力高分推荐。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | 熊猫cloud | 4/5 | 中 | 短期候选 | 有节点测试与套餐复核，品牌变更及长期表现需跟踪。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 一翻云 | 2/5 | 低 | 争议待核 | 不可用和客服反馈缺后续解决证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/19) |
+| 一翻云 | 2/5 | 低 | 争议待核 | 不可用和客服反馈缺后续解决证据。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/19) |
 | 影子 | 2/5 | 中 | 节点差异 | 首轮不同节点结果差异较大，缺连续稳定性证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| 宇宙云 | 1/5 | 中 | 暂停推荐 | 多条付费用户可用性与售后反馈未获得明确恢复证据；不据此认定跑路。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/5)、[来源3](https://github.com/everett7623/airport-recommendations-2026/issues/21) |
+| 宇宙云 | 1/5 | 中 | 暂停推荐 | 多条付费用户可用性与售后反馈未获得明确恢复证据；不据此认定跑路。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/5)、[来源3](https://github.com/everett7623/airport-recommendations/issues/21) |
 | AmyTelecom | 2/5 | 低 | 可用待核 | 接入方式已核对，仍缺近期连续性能记录；历史社区异常不等于当前停服。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://linux.do/t/topic/2221355) |
 | ANDY CLOUD | 4/5 | 中 | 短期候选 | 有近期节点样本，低价不抵消持续稳定性证据缺口。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | Bitz Net | 待评 | 低 | 待评 | 试用入口及公开探针可参考，缺独立节点性能样本。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://jichang.gg/rankings/all) |
 | Bywave | 2/5 | 中 | 风险观察 | 历史断线和售后争议未被连续恢复证据充分覆盖。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | COCODUCK VPN | 4/5 | 中 | 短期候选 | 首轮测试提供参考，仍缺长期稳定性和售后证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | EdgeNova | 待评 | 低 | 待评 | 新品牌的专线宣传缺可复核长期节点表现。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| Fastlink | 3/5 | 中 | 恢复观察 | 近期复测提供恢复线索，但历史投诉需持续复查。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/12)、[来源3](https://github.com/everett7623/airport-recommendations-2026/issues/15) |
+| Fastlink | 3/5 | 中 | 恢复观察 | 近期复测提供恢复线索，但历史投诉需持续复查。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/12)、[来源3](https://github.com/everett7623/airport-recommendations/issues/15) |
 | FlowerCloud | 待评 | 低 | 待评 | 历史知名度不能替代当前节点及售后证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | Gatern | 待评 | 低 | 待评 | 订阅与一年期套餐已核对，缺独立连续性能记录。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://jichang.gg/rankings/all) |
 | ImmTelecom | 4/5 | 中 | 短期候选 | 有节点样本，社区历史故障与当前稳定性仍需复查。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://linux.do/t/topic/2221355) |
@@ -67,8 +67,8 @@
 | M78光之国 | 3/5 | 中 | 备用候选 | 有初步测试，部分节点异常和出口环境限制需注意。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | MESL | 4/5 | 中 | 升级待核 | 有样本及外部使用记录；升级兼容性与历史故障降低推荐确定性。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/xiaoming2028/MESL)、[来源3](https://linux.do/t/topic/2495546) |
 | Nexitally | 待评 | 低 | 待评 | 官方接入资料明确，但本次缺近期可审计连续测试。 | [来源1](https://vpsknow.com/airport-recommendations) |
-| Nice加速专线机场 | 2/5 | 低 | 争议待核 | 节点测试与封号工单投诉需分别核查，暂不高分。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/25) |
-| SKYLUMO | 1/5 | 中 | 暂停推荐 | 上游记录售后失联，另有用户节点异常投诉。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations-2026/issues/7) |
+| Nice加速专线机场 | 2/5 | 低 | 争议待核 | 节点测试与封号工单投诉需分别核查，暂不高分。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/25) |
+| SKYLUMO | 1/5 | 中 | 暂停推荐 | 上游记录售后失联，另有用户节点异常投诉。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/everett7623/airport-recommendations/issues/7) |
 | SsrDog | 2/5 | 中 | 风险观察 | 起付周期与历史异常需核实，缺近期连续恢复证据。 | [来源1](https://vpsknow.com/airport-recommendations) |
 | TAG | 4/5 | 中 | 优先短测 | 站内样本与外部长期使用记录相互补充；倍率和全线表现仍需自行验证。 | [来源1](https://vpsknow.com/airport-recommendations)、[来源2](https://github.com/xiaoming2028/PAC) |
 | TNTCloud | 1/5 | 中 | 暂停推荐 | 上游记录节点与售后风险，单次视频可用不足以抵消。 | [来源1](https://vpsknow.com/airport-recommendations) |

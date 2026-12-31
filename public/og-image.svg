@@ -36,13 +36,13 @@
 
   <!-- Subtitle -->
   <text x="120" y="370" font-family="system-ui,-apple-system,sans-serif" font-size="22" fill="#64748b">
-    2026 年精选 | 60+ 机场实测 | 每日更新 | 支持关键词搜索
+    精选索引 · 实测追踪 · 风险观察 · 每日更新
   </text>
 
   <!-- Bottom bar -->
   <rect x="0" y="560" width="1200" height="70" fill="#1a1a2e" opacity="0.8"/>
   <text x="600" y="602" font-family="system-ui,-apple-system,sans-serif" font-size="18" fill="#64748b" text-anchor="middle">
-    github.com/everett7623/airport-recommendations-2026  ·  vpsknow.com
+    github.com/everett7623/airport-recommendations  ·  vpsknow.com
   </text>
 
   <!-- Decorative dots -->

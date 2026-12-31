@@ -72,6 +72,8 @@ When adding, removing, or modifying airports:
 
 - Language: Simplified Chinese for all user-facing content
 - Dates: `YYYY-MM-DD` format (matching `version` in JSON)
+- `scripts/generate-readme.js` derives the display year dynamically from `data.version` (minimum `2027`), uses the evergreen repo path `everett7623/airport-recommendations`, and preserves `visitor-badge` `page_id=everett7623.airport-recommendations-2026` to retain historical view counts.
+- Rating stars live in `data/ratings.json` (read by `scripts/airport-ratings.js`), documented in `docs/ratings-review.md`.
 - Prices: `¥` prefix, `¥xx/月` or `¥xx/年` format
 - Affiliate links: All wrapped through `go.uukk.de` shortener
 - SVG logos: Inline `data:image/svg+xml;charset=UTF-8,...` — keep them small (< 1 KB), `viewBox="0 0 100 100"`, rounded-rect background with a single letter or simple icon

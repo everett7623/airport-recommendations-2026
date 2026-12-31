@@ -1,8 +1,9 @@
-# 🚀 2026 最新稳定高速机场推荐 | 科学上网梯子指南
+# 🚀 2027 最新稳定高速机场推荐 | 科学上网梯子指南
 
-![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations-2026)
-![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations-2026?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations)
+![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
+![Data](https://img.shields.io/badge/Data-2026-12-31-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 
 > **⚠️ 前言：** 本项目为科研、外贸、开发人员提供网络加速服务推荐。请遵守当地法律法规。**机场有跑路风险，建议优先月付。**
@@ -10,7 +11,7 @@
 > 📖 **完整版（62 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)
 >
 > 🔄 **数据同步：** 2026-12-31 已同步 VPSKnow，当前收录 62 个推荐条目。
-> 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) · [查看已核实下架名单](docs/blacklist.md)
+> 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations/issues/new?template=delist-report.md) · [查看已核实下架名单](docs/blacklist.md)
 > ⛔ **下架记录：** 新华云、二猫云、SKYLUMO、Sogo云、OneStep（详见 [风险控制指南](docs/blacklist.md)）。
 
 ---
@@ -119,8 +120,8 @@
 - **Android:** [Clash Meta](https://github.com/MetaCubeX/ClashMetaForAndroid)
 - **iOS:** Shadowrocket（美区）/ Quantumult X
 - **详细教程：** [docs/client-setup.md](docs/client-setup.md) | [VPSKnow 指导中心](https://www.vpsknow.com/guides)
-- **服务问题：** [提交机场问题/故障](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)
-- **疑似跑路：** [提交跑路/下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md) | [已核实下架名单](docs/blacklist.md)
+- **服务问题：** [提交机场问题/故障](https://github.com/everett7623/airport-recommendations/issues/new?template=service-issue.md)
+- **疑似跑路：** [提交跑路/下架报告](https://github.com/everett7623/airport-recommendations/issues/new?template=delist-report.md) | [已核实下架名单](docs/blacklist.md)
 
 ---
 
@@ -150,4 +151,4 @@ VPSKnow 上游机场数据、第三方 Logo/商标、机场名称与外部链接
   📖 <a href="README.md">查看完整版（62机场详细评测）</a> | 🌐 <a href="https://www.vpsknow.com/airport-recommendations">VPSKnow 实时榜单</a>
 </p>
 
-**关键词：** `机场推荐` `VPN推荐` `科学上网` `梯子` `SS机场` `V2Ray` `Trojan` `IPLC专线` `流媒体解锁` `Netflix` `ChatGPT` `2026`
+**关键词：** `机场推荐` `VPN推荐` `科学上网` `梯子` `SS机场` `V2Ray` `Trojan` `IPLC专线` `流媒体解锁` `Netflix` `ChatGPT` `2027`

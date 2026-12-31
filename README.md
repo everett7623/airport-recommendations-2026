@@ -1,9 +1,10 @@
-# 机场推荐清单（2026）｜免费试用 / 性价比 / 专线 / 按量计费
+# 机场推荐清单（2027）｜免费试用 / 性价比 / 专线 / 按量计费
 
-![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations-2026)
-![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations-2026?style=social)
-![Forks](https://img.shields.io/github/forks/everett7623/airport-recommendations-2026?style=social)
+![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations)
+![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations?style=social)
+![Forks](https://img.shields.io/github/forks/everett7623/airport-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
+![Data](https://img.shields.io/badge/Data-2026-12-31-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
@@ -14,7 +15,7 @@
 
 ![OG Preview](public/og-image.svg)
 
-**关键词：** 机场推荐、VPN推荐、科学上网、翻墙工具、梯子推荐、SS机场、V2Ray机场、Trojan机场、IPLC专线、IEPL专线、流媒体解锁、Netflix机场、ChatGPT节点、稳定机场、高速机场、2026机场推荐
+**关键词：** 机场推荐、VPN推荐、科学上网、翻墙工具、梯子推荐、SS机场、V2Ray机场、Trojan机场、IPLC专线、IEPL专线、流媒体解锁、Netflix机场、ChatGPT节点、稳定机场、高速机场、2027机场推荐
 
 ---
 
@@ -42,11 +43,11 @@
 
 ## 🛡️ 风险反馈与下架记录
 
-遇到具体节点、订阅或客户端故障，请提交 [🛠️ 机场问题 / 故障反馈](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)；官网失联、退款失败或疑似停止运营，请提交 [🚨 疑似跑路 / 下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)。一次超时不等于跑路，未核实的 Issue 不代表项目结论。
+遇到具体节点、订阅或客户端故障，请提交 [🛠️ 机场问题 / 故障反馈](https://github.com/everett7623/airport-recommendations/issues/new?template=service-issue.md)；官网失联、退款失败或疑似停止运营，请提交 [🚨 疑似跑路 / 下架报告](https://github.com/everett7623/airport-recommendations/issues/new?template=delist-report.md)。一次超时不等于跑路，未核实的 Issue 不代表项目结论。
 
-- [提交服务问题](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=service-issue.md)
-- [提交疑似跑路/下架报告](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=delist-report.md)
-- [查看风险反馈 Issue](https://github.com/everett7623/airport-recommendations-2026/issues?q=is%3Aissue+label%3A%22%E2%9A%A0%EF%B8%8F+%E9%A3%8E%E9%99%A9%E5%8F%8D%E9%A6%88%22)
+- [提交服务问题](https://github.com/everett7623/airport-recommendations/issues/new?template=service-issue.md)
+- [提交疑似跑路/下架报告](https://github.com/everett7623/airport-recommendations/issues/new?template=delist-report.md)
+- [查看风险反馈 Issue](https://github.com/everett7623/airport-recommendations/issues?q=is%3Aissue+label%3A%22%E2%9A%A0%EF%B8%8F+%E9%A3%8E%E9%99%A9%E5%8F%8D%E9%A6%88%22)
 - [查看已核实下架名单](docs/blacklist.md)
 - [查看评分与证据规则](docs/methodology.md)
 
@@ -765,6 +766,7 @@ VPSKnow 上游机场数据、第三方 Logo/商标、机场名称与外部链接
 - [VPSKnow 官网](https://www.vpsknow.com)
 - [机场推荐详细页](https://www.vpsknow.com/airport-recommendations)
 - [VPS推荐](https://www.vpsknow.com/vps-recommendations)
+- [VPS 推荐清单（GitHub 同步仓库）](https://github.com/everett7623/vps-recommendations)
 - [IP工具箱](https://www.vpsknow.com/ip-check)
 
 ---
@@ -775,4 +777,4 @@ VPSKnow 上游机场数据、第三方 Logo/商标、机场名称与外部链接
 
 ---
 
-**关键词标签：** `机场推荐` `VPN推荐` `科学上网` `翻墙` `梯子推荐` `SS机场` `SSR机场` `V2Ray机场` `Trojan机场` `IPLC专线` `IEPL专线` `流媒体解锁` `Netflix机场` `Disney+机场` `ChatGPT节点` `TikTok解锁` `稳定机场` `高速机场` `性价比机场` `免费试用机场` `按量计费机场` `2026机场推荐`
+**关键词标签：** `机场推荐` `VPN推荐` `科学上网` `翻墙` `梯子推荐` `SS机场` `SSR机场` `V2Ray机场` `Trojan机场` `IPLC专线` `IEPL专线` `流媒体解锁` `Netflix机场` `Disney+机场` `ChatGPT节点` `TikTok解锁` `稳定机场` `高速机场` `性价比机场` `免费试用机场` `按量计费机场` `2027机场推荐`

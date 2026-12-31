@@ -7,7 +7,7 @@
 ## 📮 贡献方式
 
 ### 1. 推荐新机场
-如果你发现了一个质量不错但尚未收录的机场，请 [提交机场推荐 Issue](https://github.com/everett7623/airport-recommendations-2026/issues/new?template=airport-request.md)，提供公开来源、核验日期和独立使用证据。必须明确你与机场的关系，并确认来源**无 AFF、无推广、无返利**；带推广返利的推荐不进入评估。
+如果你发现了一个质量不错但尚未收录的机场，请 [提交机场推荐 Issue](https://github.com/everett7623/airport-recommendations/issues/new?template=airport-request.md)，提供公开来源、核验日期和独立使用证据。必须明确你与机场的关系，并确认来源**无 AFF、无推广、无返利**；带推广返利的推荐不进入评估。
 
 - 机场名称与官网链接（不粘贴完整订阅令牌）
 - 线路类型（IPLC / IEPL / 中转 / 直连）

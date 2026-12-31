@@ -1,10 +1,10 @@
 // 名称: Airport-recommendations (auto-synced from VPSKnow Astro source)
 // 来源: configured VPSKnow Astro source
-// 更新时间: 2026-12-30
+// 更新时间: 2026-12-31
 // 自动同步脚本: scripts/sync-from-astro.js
 // ─────────────────────────────────────────────────────────────────────────────
 {
-  "version": "2026-12-30",
+  "version": "2026-12-31",
   "tags_vocabulary": {
     "line_type": [
       "ANYCAST页面口径",
@@ -28,6 +28,7 @@
       "IPLC页面口径",
       "MPLS专线页面口径",
       "VLESS + XHTTP",
+      "VLESS/SS/AnyTLS",
       "VLESS/通用订阅",
       "VLESS节点",
       "VMess/AnyTLS/Hysteria2",
@@ -141,6 +142,7 @@
       "日常使用",
       "日本/美国节点",
       "晚间实测",
+      "晚高峰衰减",
       "暂停推荐",
       "暂未见跑路证据",
       "注意倍率",
@@ -371,35 +373,6 @@
           }
         },
         {
-          "name": "鲤云",
-          "url": "https://go.uukk.de/liyun",
-          "coupon": "优惠券: liyun888（8折）",
-          "logoSvg": "/logo/airports/liyun.webp",
-          "description": "鲤云当前面板提供可复制的通用订阅，未确认品牌专用客户端；套餐从 ¥7/月 50GB 起，另有 ¥90/年每月 128GB 与 ¥140/100GB 不限时流量包。Clash Verge 截图显示 24 个 VLESS / UDP / XUDP 地区节点，美国节点单次 Ookla 下载 130.72Mbps，AI、Netflix 与 YouTube 4K 首轮可用；但出口为 AS38136 机房 IP，WebRTC 与本地时区、语言环境需注意。",
-          "features": [
-            "首轮实测已补",
-            "¥7/月50GB起",
-            "24个VLESS节点",
-            "AI/4K首轮可用"
-          ],
-          "lineType": "VLESS节点",
-          "accessType": "universal",
-          "pricing": "¥7/月 50GB起",
-          "tags": [
-            "AI解锁",
-            "低价入门",
-            "短周期先试"
-          ],
-          "review": {
-            "title": "鲤云机场测评",
-            "url": "https://www.vpsknow.com/reviews/airports/liyun-airport-review/",
-            "status": "昼夜复测",
-            "verdict": "低价备选谨慎观察",
-            "updated": "2026-12-24",
-            "reviewCount": 2
-          }
-        },
-        {
           "name": "秒秒云",
           "url": "https://go.uukk.de/miaomiaoyun",
           "coupon": "优惠券: j4u5eVFw（8折）",
@@ -425,35 +398,6 @@
             "status": "昼夜复测",
             "verdict": "低价月付谨慎验证（晚高峰存活降半但存活节点稳 20M）",
             "updated": "2026-12-28",
-            "reviewCount": 2
-          }
-        },
-        {
-          "name": "山水云",
-          "url": "https://go.uukk.de/shanshuiyun",
-          "coupon": "优惠券: 2026888（8折）",
-          "logoSvg": "/logo/airports/shanshuiyun.png",
-          "description": "山水云已补首轮测评：通用订阅在 Clash Verge 可见约20+节点，覆盖港澳台、日韩、新加坡、欧美及东南亚。美国样本的 YouTube 4K、Claude、Cloudflare 与 IP 检测首轮可用，但日本、香港及部分欧美节点出现 Timeout；适合先月付验证，不把单次结果当作全节点或长期稳定承诺。",
-          "features": [
-            "首轮测评已补",
-            "通用订阅约20+节点",
-            "美国节点4K/AI首轮可用",
-            "部分节点需复查"
-          ],
-          "lineType": "VLESS/通用订阅",
-          "accessType": "universal",
-          "pricing": "¥12/月 100GB起（年付¥77起）",
-          "tags": [
-            "低价入门",
-            "通用订阅",
-            "短周期先试"
-          ],
-          "review": {
-            "title": "山水云机场测评",
-            "url": "https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/",
-            "status": "昼夜复测",
-            "verdict": "低价闲时可用、晚高峰谨慎观察",
-            "updated": "2026-12-24",
             "reviewCount": 2
           }
         }
@@ -816,6 +760,64 @@
   ],
   "directory_only": [
     {
+      "name": "鲤云",
+      "url": "https://go.uukk.de/liyun",
+      "coupon": "优惠券: liyun888（8折）",
+      "logoSvg": "/logo/airports/liyun.webp",
+      "description": "鲤云于 2026-12-30 依据 2026-12 昼夜复测结果撤出入门经济型分类精选卡，保留完整榜单收录与实测入口。复测通用订阅 5/5 UA 返回 23 节点（17 入口），台湾 0.5x 家宽实测 AS3462 HiNet 原生住宅 IP（IPPure 18% 纯净）；但国内 NAS 存活仅早间 3/23（13.04%）/ 晚高峰 1/23（4.35%，仅 SS 过线），海外新加坡/美国初级节点昼夜失联，当前仅作低价备选观察，不建议作为国内主力。",
+      "features": [
+        "2026-12 复测已补",
+        "¥7/月50GB起",
+        "台湾0.5x HiNet家宽",
+        "国内可用率偏低"
+      ],
+      "lineType": "VLESS/SS/AnyTLS",
+      "accessType": "universal",
+      "pricing": "¥7/月 50GB起",
+      "tags": [
+        "总榜收录",
+        "通用订阅",
+        "短周期先试"
+      ],
+      "review": {
+        "title": "鲤云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/liyun-airport-review/",
+        "status": "昼夜复测",
+        "verdict": "低价备选谨慎观察",
+        "updated": "2026-12-24",
+        "reviewCount": 2
+      }
+    },
+    {
+      "name": "山水云",
+      "url": "https://go.uukk.de/shanshuiyun",
+      "coupon": "优惠券: 2026888（8折）",
+      "logoSvg": "/logo/airports/shanshuiyun.png",
+      "description": "山水云于 2026-12-30 依据 2026-12 昼夜复测结果撤出入门经济型分类精选卡，保留完整榜单收录与实测入口。复测 5/5 UA 返回 27–28 个 VLESS-Reality 节点（0% 跳过证书校验），早间国内 NAS 存活 24/28（85.71%、2.8 MB/s）；但晚高峰骤降至 9/28（32.14%、1.3 MB/s，美国 0 过线），全订阅仅 3 个独立入口且全落 AS38136 机房段（港/台 IPPure 87%），仅适合闲时低频备用，不建议作为晚高峰主力。",
+      "features": [
+        "2026-12 复测已补",
+        "5/5 UA通用订阅",
+        "早85.7%→晚32.1%",
+        "3入口/AS38136机房"
+      ],
+      "lineType": "VLESS/通用订阅",
+      "accessType": "universal",
+      "pricing": "¥12/月 100GB起（年付¥77起）",
+      "tags": [
+        "总榜收录",
+        "通用订阅",
+        "晚高峰衰减"
+      ],
+      "review": {
+        "title": "山水云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/shanshuiyun-airport-review/",
+        "status": "昼夜复测",
+        "verdict": "低价闲时可用、晚高峰谨慎观察",
+        "updated": "2026-12-24",
+        "reviewCount": 2
+      }
+    },
+    {
       "name": "百变小樱",
       "url": "https://go.uukk.de/bbxy",
       "coupon": "",
@@ -867,10 +869,10 @@
       "review": {
         "title": "智连机场测评",
         "url": "https://www.vpsknow.com/reviews/airports/zhilian-airport-review/",
-        "status": "首轮实测",
-        "verdict": "首轮晚间实测可连，先月付短周期验证；开业日浅、美国机房与 DNS/WebRTC 需复查",
-        "updated": "2026-12-04",
-        "reviewCount": 1
+        "status": "2026-12 昼夜复测",
+        "verdict": "白天国内可用率高（88.9%、22.4 Mbps），但晚高峰国内 NAS 0/63 离线；仅先月付短周期验证",
+        "updated": "2026-12-30",
+        "reviewCount": 2
       }
     },
     {
@@ -897,10 +899,10 @@
       "review": {
         "title": "BoostNet 机场测评",
         "url": "https://www.vpsknow.com/reviews/airports/boostnet-airport-review/",
-        "status": "首轮实测，单源观察备注",
-        "verdict": "首轮晚间实测可连，先月付短周期验证；12-24 单源全线超时反馈未核实，先别年付或加钱",
-        "updated": "2026-12-25",
-        "reviewCount": 1
+        "status": "2026-12 昼夜复测",
+        "verdict": "晚高峰国内 70.3% 可连但均速偏低（5.6 Mbps）且单入口集中；先短周期验证，勿长周期预付",
+        "updated": "2026-12-30",
+        "reviewCount": 2
       }
     },
     {
@@ -1352,7 +1354,15 @@
         "运营变更",
         "总榜收录",
         "短周期测试"
-      ]
+      ],
+      "review": {
+        "title": "寰宇云机场测评",
+        "url": "https://www.vpsknow.com/reviews/airports/huanyuyun-airport-review/",
+        "status": "2026-12 首轮实测，大面积离线",
+        "verdict": "昼夜国内仅 1/27（3.7%）存活、海外 5/6 代表节点失败，暂不建议购买",
+        "updated": "2026-12-30",
+        "reviewCount": 1
+      }
     },
     {
       "name": "YToo",
@@ -1935,14 +1945,18 @@
     }
   ],
   "last_sync_changes": {
-    "version": "2026-12-30",
+    "version": "2026-12-31",
     "added": [],
     "removed": [],
     "renamed": [],
-    "adjusted": [],
-    "defunctAdded": [
-      "新华云"
+    "adjusted": [
+      "BoostNet",
+      "寰宇云",
+      "山水云",
+      "智连",
+      "鲤云"
     ],
+    "defunctAdded": [],
     "defunctRemoved": [],
     "notes": []
   }

@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-10-07",
+  "reviewedAt": "2026-12-16",
   "method": "推荐度与证据可信度分别展示；资料不足待评，不按低分处理。1星暂停推荐；2星实质限制或风险待核；3星适合特定场景或短期观察；4星有公开样本支持的较优候选；5星需近期长期多网络与售后证据。非本次节点实测。",
   "airports": {
     "69云": {
@@ -31,38 +31,38 @@
       "confidence": "低"
     },
     "飞猫云": {
-      "stars": 3,
-      "status": "恢复观察",
-      "reason": "有晚间复测记录；历史不可用投诉尚需持续跟踪。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 移入暂停推荐区：充值不到账为单源反馈、尚未独立核实。暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
         "https://github.com/everett7623/airport-recommendations-2026/issues/18"
       ],
-      "confidence": "中"
+      "confidence": "低"
     },
     "光年梯": {
-      "stars": null,
-      "status": "待评",
-      "reason": "线路宣传不足以证明晚高峰和售后质量。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 同簇连带观察：入口与客服正常、暂无投诉。仍暂停新购与续费，不作跑路定性。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "低"
     },
     "光速云": {
-      "stars": 2,
-      "status": "争议待核",
-      "reason": "节点可用性及退款投诉未见充分后续复核。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 高危观察：复测大面积超时且面板仍在售，已撤出分类推荐。收款未坐实，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
         "https://github.com/everett7623/airport-recommendations-2026/issues/16"
       ],
-      "confidence": "低"
+      "confidence": "中"
     },
     "环球梯": {
-      "stars": 3,
-      "status": "短期候选",
-      "reason": "首轮样本可用，长期稳定性与专线性质仍待验证。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 六个面板前端正常，但公开 API 返回 502，与闪电鼠疑同源故障。未满 72 小时不判跑路，暂停新购与续费。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
@@ -135,9 +135,9 @@
       "confidence": "低"
     },
     "快狸": {
-      "stars": null,
-      "status": "待评",
-      "reason": "客户端与线路资料不能替代长期服务证据。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 同簇连带观察：旧面板域返回 521，官网监测正常，更像入口轮换。暂停新购与续费，不作跑路定性。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
@@ -153,31 +153,31 @@
       "confidence": "中"
     },
     "灵猫网络": {
-      "stars": 3,
-      "status": "短期候选",
-      "reason": "首轮测试提供参考，出口属性和长期稳定性待查。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 同簇连带观察：面板与公开 API 正常、暂无投诉。仍暂停新购与续费，不作跑路定性。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
-      "confidence": "中"
+      "confidence": "低"
     },
     "榴莲云": {
-      "stars": 2,
-      "status": "体验受限",
-      "reason": "最新样本暴露视频表现及地区可用性限制。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 商家公告后台升级并暂停服务，预计约 48 小时恢复。暂停新购与续费；超期无恢复再升级，当前不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "中"
     },
     "龙猫云": {
-      "stars": 2,
-      "status": "证据有限",
-      "reason": "单节点视频结果不能支持全线稳定或全解锁推荐。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 上游静默移出推荐目录，未写入已确认下架名单。不再推荐，也不据此认定跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
-      "confidence": "中"
+      "confidence": "低"
     },
     "喵喵网络": {
       "stars": 3,
@@ -227,14 +227,14 @@
       "confidence": "中"
     },
     "全球云": {
-      "stars": 2,
-      "status": "争议待核",
-      "reason": "有用户不可用反馈，宣传不足以抵消可用性疑问。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-13 专用客户端 API 全部主机不可用，官网入口仅剩线路检测页，已撤出分类推荐。不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
         "https://github.com/everett7623/airport-recommendations-2026/issues/3"
       ],
-      "confidence": "低"
+      "confidence": "中"
     },
     "山水云": {
       "stars": 3,
@@ -246,22 +246,22 @@
       "confidence": "中"
     },
     "闪电鼠": {
-      "stars": 3,
-      "status": "短期候选",
-      "reason": "近期测试可参考，出口环境和售后仍需跟踪。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 公开接口异常，与环球梯疑同源故障。单源未充分核实且未满 72 小时，不判跑路，暂停新购与续费。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "中"
     },
     "神行加速": {
-      "stars": 2,
-      "status": "体验受限",
-      "reason": "首轮视频样本带宽有限，缺长期节点和售后证据。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 同簇连带观察：面板与短链仍正常，暂未见跑路实据。仍暂停新购与续费。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
-      "confidence": "中"
+      "confidence": "低"
     },
     "瞬云": {
       "stars": null,
@@ -291,18 +291,18 @@
       "confidence": "中"
     },
     "微风网络": {
-      "stars": 2,
-      "status": "体验受限",
-      "reason": "首轮存在上传及目标服务限制，需要更多样本。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 维持高危观察：旧入口无解析、订阅关闭，多位用户反馈全超时。暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "中"
     },
     "唯兔云": {
-      "stars": null,
-      "status": "待评",
-      "reason": "低价及线路资料可参考，缺近期独立服务表现证据。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 多条不可用与不退费投诉，但面板监测仍正常。维持暂缓观察，暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
@@ -357,7 +357,7 @@
     "宇宙云": {
       "stars": 1,
       "status": "暂停推荐",
-      "reason": "多条付费用户可用性与售后反馈未获得明确恢复证据；不据此认定跑路。",
+      "reason": "2026-12-15 维持高危观察：多用户全超时与退款失联，跳转面板仍在售。未定性为已确认跑路，暂停新购与续费。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
         "https://github.com/everett7623/airport-recommendations-2026/issues/5",
@@ -411,15 +411,6 @@
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "中"
-    },
-    "EdgeNova": {
-      "stars": null,
-      "status": "待评",
-      "reason": "新品牌的专线宣传缺可复核长期节点表现。",
-      "sources": [
-        "https://vpsknow.com/airport-recommendations"
-      ],
-      "confidence": "低"
     },
     "Fastlink": {
       "stars": 3,
@@ -521,8 +512,8 @@
     },
     "SsrDog": {
       "stars": 2,
-      "status": "风险观察",
-      "reason": "起付周期与历史异常需核实，缺近期连续恢复证据。",
+      "status": "观察中",
+      "reason": "2026-12-15 多个独立反馈有节点全红与客服争议。上游维持观察中并保留官网，明确不升为暂停推荐；未做账号内实测，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
@@ -541,16 +532,16 @@
     "TNTCloud": {
       "stars": 1,
       "status": "暂停推荐",
-      "reason": "上游记录节点与售后风险，单次视频可用不足以抵消。",
+      "reason": "节点不稳与客服失联记录仍在，继续留在风险尾部。仅建议小额短周期验证，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
       "confidence": "中"
     },
     "U1S1": {
-      "stars": null,
-      "status": "待评",
-      "reason": "解锁承诺与节点数量主要为宣传，缺近期独立测试。",
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 旧面板域失效，现行官网监测仍正常，另有未核实的客户端单源反馈。暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],
@@ -580,6 +571,24 @@
       "stars": null,
       "status": "待评",
       "reason": "地区覆盖和历史资料不足以支持当前高星推荐。",
+      "sources": [
+        "https://vpsknow.com/airport-recommendations"
+      ],
+      "confidence": "低"
+    },
+    "无忧链接": {
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 高危观察：原入口已断，公开反馈自 11-28 起全节点超时，首月展示期满未恢复。收款状态未核实，不定性为跑路。",
+      "sources": [
+        "https://vpsknow.com/airport-recommendations"
+      ],
+      "confidence": "中"
+    },
+    "边缘节点": {
+      "stars": 1,
+      "status": "暂停推荐",
+      "reason": "2026-12-15 频发全失效为单源反馈，尚未独立核实。暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations"
       ],

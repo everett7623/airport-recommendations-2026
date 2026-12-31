@@ -28,7 +28,7 @@
 
   <!-- Title -->
   <text x="120" y="240" font-family="system-ui,-apple-system,sans-serif" font-size="56" font-weight="800" fill="white">
-    机场推荐清单
+    机场推荐清单 2027
   </text>
   <text x="120" y="300" font-family="system-ui,-apple-system,sans-serif" font-size="36" font-weight="600" fill="#94a3b8">
     免费试用 · 性价比 · 专线 · 按量计费
@@ -36,7 +36,7 @@
 
   <!-- Subtitle -->
   <text x="120" y="370" font-family="system-ui,-apple-system,sans-serif" font-size="22" fill="#64748b">
-    精选索引 · 实测追踪 · 风险观察 · 每日更新
+    2027 年精选 · 实测追踪 · 风险观察 · 每日更新
   </text>
 
   <!-- Bottom bar -->

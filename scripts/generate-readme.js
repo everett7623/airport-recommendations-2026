@@ -830,11 +830,19 @@ function main() {
   const fullReadme = generateFullReadme(data);
   const simpleReadme = generateSimpleReadme(data);
   const blacklist = generateBlacklist(data);
+  const displayYear = resolveDisplayYear(data.version);
+  const ogPath = join(ROOT, 'public', 'og-image.svg');
+  const ogContent = existsSync(ogPath)
+    ? readFileSync(ogPath, 'utf-8')
+        .replace(/机场推荐清单 \d{4}/g, `机场推荐清单 ${displayYear}`)
+        .replace(/\d{4} 年精选/g, `${displayYear} 年精选`)
+    : null;
 
   const outputs = [
     [join(ROOT, 'README.md'), fullReadme],
     [join(ROOT, 'README-SIMPLE.md'), simpleReadme],
     [join(ROOT, 'docs', 'blacklist.md'), blacklist],
+    ...(ogContent ? [[ogPath, ogContent]] : []),
   ];
 
   if (check) {
@@ -868,6 +876,11 @@ function main() {
 
   writeFileSync(join(ROOT, 'docs', 'blacklist.md'), blacklist);
   log(`Wrote docs/blacklist.md (${blacklist.length} bytes)`, 'ok');
+
+  if (ogContent) {
+    writeFileSync(ogPath, ogContent);
+    log(`Synced public/og-image.svg year -> ${displayYear}`, 'ok');
+  }
 
   log('\n✅ Derived documentation generation complete!', 'ok');
 }

@@ -50,7 +50,7 @@
 
 ### 2026-12-31 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** BoostNet、寰宇云、山水云、智连、鲤云 的资料、分类或运营状态已更新。
+- 🔄 **调整：** 九云 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 新华云、二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -623,7 +623,7 @@
 | **Fastlink** | 首轮实测 | 短周期验证后可用 | 2026-11-24 | [看测评](https://www.vpsknow.com/reviews/airports/fastlink-airport-review/) | [直达](https://go.uukk.de/fastlink) |
 | **寰宇云** | 2026-12 首轮实测，大面积离线 | 昼夜国内仅 1/27（3.7%）存活、海外 5/6 代表节点失败，暂不建议购买 | 2026-12-30 | [看测评](https://www.vpsknow.com/reviews/airports/huanyuyun-airport-review/) | [直达](https://go.uukk.de/huanyuyunvip) |
 | **锦云** | 昼夜复测 | 低价月付谨慎推荐 | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/jinyun-airport-review/) | [直达](https://go.uukk.de/jinyun) |
-| **九云** | 首轮实测 | 低价备用，先月付 | 2026-09-23 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
+| **九云** | 2026-12 昼夜复测 | 低价备用，先月付 | 2026-12-31 | [看测评](https://www.vpsknow.com/reviews/airports/jiuyun-airport-review/) | [直达](https://go.uukk.de/jiuyun) |
 | **魔戒** | 昼夜复测 | 小额按量备用（晚高峰稳速 21.6M，注意 34% 跳校验与弱加密） | 2026-12-28 | [看测评](https://www.vpsknow.com/reviews/airports/mojie-airport-review/) | [直达](https://go.uukk.de/mojie) |
 | **影子** | 昼夜复测 | 月付主力候选（按普通 / 家宽分层选点） | 2026-12-26 | [看测评](https://www.vpsknow.com/reviews/airports/yingzi-airport-review/) | [直达](https://go.uukk.de/yingzi) |
 | **Bywave** | 首轮实测 | 首轮晚间实测可用，已对照原入观察原因移出风险观察；先月付短周期验证，不建议年付 | 2026-11-07 | [看测评](https://www.vpsknow.com/reviews/airports/bywave-airport-review/) | [直达](https://go.uukk.de/ByWave) |

@@ -26,7 +26,7 @@
       "reason": "存在节点超时反馈，缺后续恢复证据。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/8"
+        "https://github.com/everett7623/airport-recommendations/issues/8"
       ],
       "confidence": "低"
     },
@@ -36,7 +36,7 @@
       "reason": "2026-12-15 移入暂停推荐区：充值不到账为单源反馈、尚未独立核实。暂停新购与续费，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/18"
+        "https://github.com/everett7623/airport-recommendations/issues/18"
       ],
       "confidence": "低"
     },
@@ -55,7 +55,7 @@
       "reason": "2026-12-15 高危观察：复测大面积超时且面板仍在售，已撤出分类推荐。收款未坐实，不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/16"
+        "https://github.com/everett7623/airport-recommendations/issues/16"
       ],
       "confidence": "中"
     },
@@ -74,7 +74,7 @@
       "reason": "更换运营方后旧口碑不能直接沿用。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/2"
+        "https://github.com/everett7623/airport-recommendations/issues/2"
       ],
       "confidence": "中"
     },
@@ -84,7 +84,7 @@
       "reason": "客户端限制和售后争议需核实，缺近期独立性能证据。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/6"
+        "https://github.com/everett7623/airport-recommendations/issues/6"
       ],
       "confidence": "低"
     },
@@ -103,7 +103,7 @@
       "reason": "首轮记录与后续不稳定投诉冲突，需重新测试。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/20"
+        "https://github.com/everett7623/airport-recommendations/issues/20"
       ],
       "confidence": "低"
     },
@@ -213,7 +213,7 @@
       "reason": "已有测试与接入资料，试用下线且部分节点失败。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/9"
+        "https://github.com/everett7623/airport-recommendations/issues/9"
       ],
       "confidence": "中"
     },
@@ -232,7 +232,7 @@
       "reason": "2026-12-13 专用客户端 API 全部主机不可用，官网入口仅剩线路检测页，已撤出分类推荐。不定性为跑路。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/3"
+        "https://github.com/everett7623/airport-recommendations/issues/3"
       ],
       "confidence": "中"
     },
@@ -341,7 +341,7 @@
       "reason": "不可用和客服反馈缺后续解决证据。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/19"
+        "https://github.com/everett7623/airport-recommendations/issues/19"
       ],
       "confidence": "低"
     },
@@ -360,8 +360,8 @@
       "reason": "2026-12-15 维持高危观察：多用户全超时与退款失联，跳转面板仍在售。未定性为已确认跑路，暂停新购与续费。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/5",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/21"
+        "https://github.com/everett7623/airport-recommendations/issues/5",
+        "https://github.com/everett7623/airport-recommendations/issues/21"
       ],
       "confidence": "中"
     },
@@ -418,8 +418,8 @@
       "reason": "近期复测提供恢复线索，但历史投诉需持续复查。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/12",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/15"
+        "https://github.com/everett7623/airport-recommendations/issues/12",
+        "https://github.com/everett7623/airport-recommendations/issues/15"
       ],
       "confidence": "中"
     },
@@ -496,7 +496,7 @@
       "reason": "节点测试与封号工单投诉需分别核查，暂不高分。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/25"
+        "https://github.com/everett7623/airport-recommendations/issues/25"
       ],
       "confidence": "低"
     },
@@ -506,7 +506,7 @@
       "reason": "上游记录售后失联，另有用户节点异常投诉。",
       "sources": [
         "https://vpsknow.com/airport-recommendations",
-        "https://github.com/everett7623/airport-recommendations-2026/issues/7"
+        "https://github.com/everett7623/airport-recommendations/issues/7"
       ],
       "confidence": "中"
     },

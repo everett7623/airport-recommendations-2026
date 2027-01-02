@@ -31,74 +31,71 @@ function resolveDisplayYear(version) {
   return /^\d{4}$/.test(year) && Number(year) >= 2027 ? year : '2027';
 }
 
-// 本期编辑推荐的排序与展示文案；直达链接从同步数据读取。
+function escapeShieldsValue(value) {
+  return encodeURIComponent(String(value || '').replace(/-/g, '--'));
+}
+
+// 本期编辑推荐的排序与展示文案；直达链接从同步数据读取，序号动态生成避免下架跳号。
 const FIXED_FEATURED_AIRPORTS = [
   {
     name: 'COCODUCK VPN',
-    positioning: 'No.1 性价比主力',
+    positioning: '性价比主力',
     lineType: 'IEPL 专线 / BGP',
     pricing: '**¥17/月**（100GB）',
     description: '专线月付门槛低，日常刷网页、看视频的首选中端主力。',
   },
   {
     name: '肯の机',
-    positioning: 'No.2 硬核直连主力',
+    positioning: '硬核直连主力',
     lineType: 'CN2 GIA / 9929 / CMIN2（VLESS）',
     pricing: '**¥35~40/月**（100GB）',
     description: '三网顶级优化直连，晚高峰延迟低、丢包少，适合游戏与代码玩家。',
   },
   {
     name: 'Fastlink',
-    positioning: 'No.3 亲民老牌',
+    positioning: '亲民老牌',
     lineType: 'BGP 入口 / IPLC',
     pricing: '**¥20/月**（100GB）',
     description: '老牌大厂，月付门槛亲民，适合预算有限但想要稳定日常过渡的用户。',
   },
   {
     name: '喵喵网络',
-    positioning: 'No.4 最佳防失联备用',
+    positioning: '最佳防失联备用',
     lineType: 'Hysteria2 协议直连',
     pricing: '**¥20 一次性**（100GB 不限时）',
     description: '新协议暴力抗封锁，流量永久不过期，强烈推荐作为防失联的第二备用。',
   },
   {
-    name: 'Viking Links',
-    positioning: 'No.5 大流量/家庭合租',
-    lineType: '专线 + 优化直连',
-    pricing: '**¥72/月**（500GB）或季付 ¥118',
-    description: '单月总价略高但给足 500GB，每 GB 均摊极便宜，适合 4K 影音与多设备。',
-  },
-  {
     name: 'MESL',
-    positioning: 'No.6 进阶专线',
+    positioning: '进阶专线',
     lineType: 'IEPL 纯专线',
     pricing: '**¥49~50/月**（120~200GB）',
     description: '正规高规格专线，晚高峰稳定性强，适合对画质与连通率有进阶要求的用户。',
   },
   {
     name: '网际快车',
-    positioning: 'No.7 超低门槛尝鲜',
+    positioning: '超低门槛尝鲜',
     lineType: 'Vless / Hysteria2',
     pricing: '**免费试用 / ¥6.8 起**（20GB）',
     description: '门槛极低支持试用，但节点与流量规格较小，仅适合轻度网页浏览。',
   },
   {
     name: 'TAG',
-    positioning: 'No.8 全球全能冷门库',
+    positioning: '全球全能冷门库',
     lineType: 'IEPL 专线（Shadowsocks）',
     pricing: '**¥114/月**（500GB）或季付 ¥185',
     description: '节点覆盖 190+ 国家和地区，流媒体与特殊地区首选，但价格昂贵适合极客。',
   },
   {
     name: 'ImmTelecom',
-    positioning: 'No.9 唯云系高品质专线',
+    positioning: '唯云系高品质专线',
     lineType: '唯云 IEPL/IPLC 专线',
     pricing: '**约 ¥70+/月**（500GB 起）',
     description: '线路品质优秀但基本以大容量起售，总支出较高，面向高端散客与小团队。',
   },
   {
     name: 'WgetCloud',
-    positioning: 'No.10 商务溢价机皇',
+    positioning: '商务溢价机皇',
     lineType: 'BGP 专线（Trojan/SS）',
     pricing: '**¥79~99/月**（基础版需长周期）',
     description: '线路稳定性顶尖，但无平价轻量包，普通个人用户自费购买意愿较低。',
@@ -448,7 +445,7 @@ function generateFullReadme(data) {
   lines.push(`![Stars](https://img.shields.io/github/stars/${REPO_PATH}?style=social)`);
   lines.push(`![Forks](https://img.shields.io/github/forks/${REPO_PATH}?style=social)`);
   lines.push(`![Included](https://img.shields.io/badge/Included-${allAirports.length}%20Airports-informational)`);
-  lines.push(`![Data](https://img.shields.io/badge/Data-${encodeURIComponent(dateStr)}-blue)`);
+  lines.push(`![Data](https://img.shields.io/badge/Data-${escapeShieldsValue(dateStr)}-blue)`);
   lines.push(`![Visitors](https://visitor-badge.laobi.icu/badge?page_id=${LEGACY_VISITOR_ID})`);
   lines.push('[![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)');
   lines.push('');
@@ -549,11 +546,13 @@ function generateFullReadme(data) {
   lines.push('| 排序与定位 | 机场名称 | 类型/协议 | 起步价与规格 | 核心特点与定位描述 | 链接 |');
   lines.push('|---|---|---|---|---|---|');
   const airportByName = new Map(allAirports.map(a => [String(a.name || '').trim().toLowerCase(), a]));
+  let featuredRank = 0;
   for (const featured of FIXED_FEATURED_AIRPORTS) {
     const a = airportByName.get(featured.name.trim().toLowerCase());
     if (!a) continue;
+    featuredRank += 1;
     const link = a.url ? `[直达](${a.url})` : '-';
-    lines.push(`| **${markdownCell(featured.positioning)}** | **${markdownCell(featured.name)}** | ${markdownCell(featured.lineType)} | ${markdownCell(featured.pricing)} | ${markdownCell(featured.description)} | ${link} |`);
+    lines.push(`| **No.${featuredRank} ${markdownCell(featured.positioning)}** | **${markdownCell(featured.name)}** | ${markdownCell(featured.lineType)} | ${markdownCell(featured.pricing)} | ${markdownCell(featured.description)} | ${link} |`);
   }
   lines.push('');
   lines.push('---');
@@ -752,7 +751,7 @@ function generateSimpleReadme(data) {
   lines.push(`![GitHub last commit](https://img.shields.io/github/last-commit/${REPO_PATH})`);
   lines.push(`![Stars](https://img.shields.io/github/stars/${REPO_PATH}?style=social)`);
   lines.push(`![Included](https://img.shields.io/badge/Included-${allAirports.length}%20Airports-informational)`);
-  lines.push(`![Data](https://img.shields.io/badge/Data-${encodeURIComponent(data.version || displayYear)}-blue)`);
+  lines.push(`![Data](https://img.shields.io/badge/Data-${escapeShieldsValue(data.version || displayYear)}-blue)`);
   lines.push(`![Visitors](https://visitor-badge.laobi.icu/badge?page_id=${LEGACY_VISITOR_ID})`);
   lines.push('');
   lines.push('> **⚠️ 前言：** 本项目为科研、外贸、开发人员提供网络加速服务推荐。请遵守当地法律法规。**机场有跑路风险，建议优先月付。**');

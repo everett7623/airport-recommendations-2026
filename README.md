@@ -4,7 +4,7 @@
 ![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations?style=social)
 ![Forks](https://img.shields.io/github/forks/everett7623/airport-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
-![Data](https://img.shields.io/badge/Data-2027-01-02-blue)
+![Data](https://img.shields.io/badge/Data-2027--01--02-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
@@ -90,11 +90,11 @@
 | **No.2 硬核直连主力** | **肯の机** | CN2 GIA / 9929 / CMIN2（VLESS） | **¥35~40/月**（100GB） | 三网顶级优化直连，晚高峰延迟低、丢包少，适合游戏与代码玩家。 | [直达](https://go.uukk.de/kendeji) |
 | **No.3 亲民老牌** | **Fastlink** | BGP 入口 / IPLC | **¥20/月**（100GB） | 老牌大厂，月付门槛亲民，适合预算有限但想要稳定日常过渡的用户。 | [直达](https://go.uukk.de/fastlink) |
 | **No.4 最佳防失联备用** | **喵喵网络** | Hysteria2 协议直连 | **¥20 一次性**（100GB 不限时） | 新协议暴力抗封锁，流量永久不过期，强烈推荐作为防失联的第二备用。 | [直达](https://go.uukk.de/vpnmiao) |
-| **No.6 进阶专线** | **MESL** | IEPL 纯专线 | **¥49~50/月**（120~200GB） | 正规高规格专线，晚高峰稳定性强，适合对画质与连通率有进阶要求的用户。 | [直达](https://go.uukk.de/mesl) |
-| **No.7 超低门槛尝鲜** | **网际快车** | Vless / Hysteria2 | **免费试用 / ¥6.8 起**（20GB） | 门槛极低支持试用，但节点与流量规格较小，仅适合轻度网页浏览。 | [直达](https://go.uukk.de/wjkc) |
-| **No.8 全球全能冷门库** | **TAG** | IEPL 专线（Shadowsocks） | **¥114/月**（500GB）或季付 ¥185 | 节点覆盖 190+ 国家和地区，流媒体与特殊地区首选，但价格昂贵适合极客。 | [直达](https://go.uukk.de/tag) |
-| **No.9 唯云系高品质专线** | **ImmTelecom** | 唯云 IEPL/IPLC 专线 | **约 ¥70+/月**（500GB 起） | 线路品质优秀但基本以大容量起售，总支出较高，面向高端散客与小团队。 | [直达](https://go.uukk.de/immtele) |
-| **No.10 商务溢价机皇** | **WgetCloud** | BGP 专线（Trojan/SS） | **¥79~99/月**（基础版需长周期） | 线路稳定性顶尖，但无平价轻量包，普通个人用户自费购买意愿较低。 | [直达](https://go.uukk.de/wgetcloud) |
+| **No.5 进阶专线** | **MESL** | IEPL 纯专线 | **¥49~50/月**（120~200GB） | 正规高规格专线，晚高峰稳定性强，适合对画质与连通率有进阶要求的用户。 | [直达](https://go.uukk.de/mesl) |
+| **No.6 超低门槛尝鲜** | **网际快车** | Vless / Hysteria2 | **免费试用 / ¥6.8 起**（20GB） | 门槛极低支持试用，但节点与流量规格较小，仅适合轻度网页浏览。 | [直达](https://go.uukk.de/wjkc) |
+| **No.7 全球全能冷门库** | **TAG** | IEPL 专线（Shadowsocks） | **¥114/月**（500GB）或季付 ¥185 | 节点覆盖 190+ 国家和地区，流媒体与特殊地区首选，但价格昂贵适合极客。 | [直达](https://go.uukk.de/tag) |
+| **No.8 唯云系高品质专线** | **ImmTelecom** | 唯云 IEPL/IPLC 专线 | **约 ¥70+/月**（500GB 起） | 线路品质优秀但基本以大容量起售，总支出较高，面向高端散客与小团队。 | [直达](https://go.uukk.de/immtele) |
+| **No.9 商务溢价机皇** | **WgetCloud** | BGP 专线（Trojan/SS） | **¥79~99/月**（基础版需长周期） | 线路稳定性顶尖，但无平价轻量包，普通个人用户自费购买意愿较低。 | [直达](https://go.uukk.de/wgetcloud) |
 
 ---
 

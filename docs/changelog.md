@@ -338,7 +338,7 @@
 
 如有任何建议或发现错误，欢迎通过以下方式反馈：
 
-- **GitHub Issues：** [提交Issue](https://github.com/everett7623/airport-recommendations-2026/issues)
+- **GitHub Issues：** [提交Issue](https://github.com/everett7623/airport-recommendations/issues)
 - **Email：** feedback@vpsknow.com
 - **网站：** [VPSKnow官网](https://www.vpsknow.com)
 

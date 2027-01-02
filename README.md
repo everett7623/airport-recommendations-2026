@@ -4,7 +4,7 @@
 ![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations?style=social)
 ![Forks](https://img.shields.io/github/forks/everett7623/airport-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
-![Data](https://img.shields.io/badge/Data-2026-12-31-blue)
+![Data](https://img.shields.io/badge/Data-2027-01-02-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 [![许可证：CC BY-NC-SA 4.0](https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)
 
@@ -48,9 +48,9 @@
 
 ## 📢 最新活动与公告
 
-### 2026-12-31 更新
+### 2027-01-02 更新
 - ✅ **同步：** 与 [VPSKnow.com](https://www.vpsknow.com/airport-recommendations) 机场推荐数据同步更新。
-- 🔄 **调整：** 九云 的资料、分类或运营状态已更新。
+- 🔄 **调整（2026-12-31）：** 九云 的资料、分类或运营状态已更新。
 - ⛔ **当前正式下架记录：** 新华云、二猫云、SKYLUMO、Sogo云、OneStep。
 
 👉 **查看完整评测与详细图文教程：[VPSKnow 机场推荐榜单](https://www.vpsknow.com/airport-recommendations)**（实时更新，内容更全）
@@ -61,7 +61,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-31；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2027-01-02；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|

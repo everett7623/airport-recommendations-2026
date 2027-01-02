@@ -3,14 +3,14 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/everett7623/airport-recommendations)
 ![Stars](https://img.shields.io/github/stars/everett7623/airport-recommendations?style=social)
 ![Included](https://img.shields.io/badge/Included-62%20Airports-informational)
-![Data](https://img.shields.io/badge/Data-2026-12-31-blue)
+![Data](https://img.shields.io/badge/Data-2027-01-02-blue)
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=everett7623.airport-recommendations-2026)
 
 > **⚠️ 前言：** 本项目为科研、外贸、开发人员提供网络加速服务推荐。请遵守当地法律法规。**机场有跑路风险，建议优先月付。**
 >
 > 📖 **完整版（62 家机场详细评测）：** [README.md](README.md) | 🌐 **实时测速与图文详解：** [VPSKnow.com](https://www.vpsknow.com/airport-recommendations)
 >
-> 🔄 **数据同步：** 2026-12-31 已同步 VPSKnow，当前正常收录 40 家；风险观察 22 家；正式下架 5 家。
+> 🔄 **数据同步：** 2027-01-02 已同步 VPSKnow，当前正常收录 40 家；风险观察 22 家；正式下架 5 家。
 > 🛡️ **风险反馈：** [提交服务问题](https://github.com/everett7623/airport-recommendations/issues/new?template=service-issue.md) · [提交疑似跑路/下架](https://github.com/everett7623/airport-recommendations/issues/new?template=delist-report.md) · [风险观察](#risk-watch) · [下架记录](#defunct-list) · [完整名单](docs/blacklist.md)
 
 ---
@@ -19,7 +19,7 @@
 
 **按使用场景初筛，先核对套餐再试用：**
 
-> 数据版本：2026-12-31；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
+> 数据版本：2027-01-02；代表机场与价格随 VPSKnow 每日同步更新，按源分类顺序展示。
 
 | 使用场景 | 推荐类型 | 参考价格（逐家对应） | 代表机场 | 详情 |
 |---------|---------|---------|---------|---------|
